@@ -8,27 +8,27 @@
 
 ## Check these first
 
-| Block | Line | Note |
-|---|---|---|
-| ^0-1 | 34 | title of the root text, treated in the introduction (the title is only named, not the wording of the root title line) |
-| ^2-10, ^2-11, ^2-12 | 220 | 2-10 l1-2 (three obstacles each) are treated only later at line 130, merged into this unit to keep root order |
-| ^3-1, ^3-2 | 290 | 3-2 l4 is stated first and the ten items follow in order, so 3-1 and 3-2 are one unit |
-| ^3-21 | 394 | 3-22 l1-2 repeat the samudaya line and are merged here |
-| ^3-22 | 398 | 3-22 l1-2 repeat the samudaya line and are merged here |
-| ^4-1 | 414 | 4-1 l3-4 are glossed first, then l1-2 item by item, so one unit |
-| ^4-10 | 464 | 4-10 l4 is stated together with 4-11 l3-4 later but stays in this unit for root order |
-| ^4-11 | 468 | 4-10 l4 is stated together with 4-11 l3-4 later but stays in this unit for root order |
-| ^4-13 | 476 | quoted run of three lines then glossed item by item in one paragraph |
-| ^4-17 | 502 | 4-18 l1 (in order) is the frame sentence already stated at the start of 258 |
-| ^4-18 | 510 | 4-18 l1 (in order) is the frame sentence already stated at the start of 258 |
-| ^5-14 | 598 | 5-14 l3-4 and 5-15 l1-2 are stated together in one sentence |
-| ^5-15 | 602 | 5-14 l3-4 and 5-15 l1-2 are stated together in one sentence |
-| ^5-21 | 638 | 5-21 l3-4 and 5-22 l1-2 are stated in the reverse order in the text |
-| ^5-22 | 642 | 5-21 l3-4 and 5-22 l1-2 are stated in the reverse order in the text |
-| ^5-23 | 648 | order differs from the root: 5-24 l3 to 5-26 l2 are quoted first, 5-23 l3 to 5-24 l2 are treated later in the same stretch (from line 322) |
-| ^5-24, ^5-25, ^5-26 | 652 | order differs from the root: 5-24 l3 to 5-26 l2 are quoted first, 5-23 l3 to 5-24 l2 are treated later in the same stretch (from line 322) |
-| ^a-1 | 772 | not treated: the root colophon (author Maitreya) has no passage in the commentary; placed at the end of the treatise text (end-of-text statement) |
-| ^b-1 | 772 | not treated: the translators colophon has no passage in the commentary; placed with a-1 at the end of the treatise text |
+| Block               | Line | Note                                                                                                                                              |
+| ------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ^0-1                | 34   | title of the root text, treated in the introduction (the title is only named, not the wording of the root title line)                             |
+| ^2-10, ^2-11, ^2-12 | 220  | 2-10 l1-2 (three obstacles each) are treated only later at line 130, merged into this unit to keep root order                                     |
+| ^3-1, ^3-2          | 290  | 3-2 l4 is stated first and the ten items follow in order, so 3-1 and 3-2 are one unit                                                             |
+| ^3-21               | 394  | 3-22 l1-2 repeat the samudaya line and are merged here                                                                                            |
+| ^3-22               | 398  | 3-22 l1-2 repeat the samudaya line and are merged here                                                                                            |
+| ^4-1                | 414  | 4-1 l3-4 are glossed first, then l1-2 item by item, so one unit                                                                                   |
+| ^4-10               | 464  | 4-10 l4 is stated together with 4-11 l3-4 later but stays in this unit for root order                                                             |
+| ^4-11               | 468  | 4-10 l4 is stated together with 4-11 l3-4 later but stays in this unit for root order                                                             |
+| ^4-13               | 476  | quoted run of three lines then glossed item by item in one paragraph                                                                              |
+| ^4-17               | 502  | 4-18 l1 (in order) is the frame sentence already stated at the start of 258                                                                       |
+| ^4-18               | 510  | 4-18 l1 (in order) is the frame sentence already stated at the start of 258                                                                       |
+| ^5-14               | 598  | 5-14 l3-4 and 5-15 l1-2 are stated together in one sentence                                                                                       |
+| ^5-15               | 602  | 5-14 l3-4 and 5-15 l1-2 are stated together in one sentence                                                                                       |
+| ^5-21               | 638  | 5-21 l3-4 and 5-22 l1-2 are stated in the reverse order in the text                                                                               |
+| ^5-22               | 642  | 5-21 l3-4 and 5-22 l1-2 are stated in the reverse order in the text                                                                               |
+| ^5-23               | 648  | order differs from the root: 5-24 l3 to 5-26 l2 are quoted first, 5-23 l3 to 5-24 l2 are treated later in the same stretch (from line 322)        |
+| ^5-24, ^5-25, ^5-26 | 652  | order differs from the root: 5-24 l3 to 5-26 l2 are quoted first, 5-23 l3 to 5-24 l2 are treated later in the same stretch (from line 322)        |
+| ^a-1                | 772  | not treated: the root colophon (author Maitreya) has no passage in the commentary; placed at the end of the treatise text (end-of-text statement) |
+| ^b-1                | 772  | not treated: the translators colophon has no passage in the commentary; placed with a-1 at the end of the treatise text                           |
 
 ## All placements
 
