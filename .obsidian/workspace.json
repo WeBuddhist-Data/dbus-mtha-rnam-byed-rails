@@ -226,15 +226,15 @@
     "type": "floating",
     "children": [
       {
-        "id": "dd466aac692851ea",
+        "id": "79013781df333ab3",
         "type": "window",
         "children": [
           {
-            "id": "45ba0d29890eabf5",
+            "id": "20b91ad9623ed28b",
             "type": "tabs",
             "children": [
               {
-                "id": "971fa5258645fe9c",
+                "id": "65494fcce73e7bb9",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
