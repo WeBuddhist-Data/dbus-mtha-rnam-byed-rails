@@ -1,0 +1,11 @@
+# source: 1-SOURCES\Commentaries\དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md
+# total_lines: 397
+# chunk_size: 110
+# overlap: 15
+# total_chunks: 5
+# columns: chunk_id	start_line	end_line  (1-based, inclusive; read with: sed -n 'START,ENDp' <source>)
+000	1	110
+001	96	205
+002	191	300
+003	286	395
+004	381	397
