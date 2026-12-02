@@ -11,10 +11,14 @@
             "id": "743181b07810a3e5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།"
             }
           }
         ]
@@ -233,8 +237,27 @@
       }
     ]
   },
-  "active": "743181b07810a3e5",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TOC-mchan-grel/w-tree",
+    "0-INBOX/temp/toc-enumerations-mchan-grel.md",
+    "0-INBOX/temp/toc-candidates-mchan-grel.md",
+    "0-INBOX/temp/TOC-mchan-grel/candidates/chunk_000.md",
+    "0-INBOX/temp/TOC-mchan-grel/w-a000",
+    "0-INBOX/temp/TOC-mchan-grel/candidates/chunk_001.md",
+    "0-INBOX/temp/TOC-mchan-grel/candidates/chunk_002.md",
+    "0-INBOX/temp/TOC-mchan-grel/w-a002",
+    "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_002.md",
+    "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_001.md",
+    "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_000.md",
+    "0-INBOX/temp/TOC-mchan-grel/w-b000",
+    "0-INBOX/temp/TOC-mchan-grel/w-a001",
+    "0-INBOX/temp/TOC-mchan-grel/enumerations",
+    "0-INBOX/temp/TOC-mchan-grel/candidates",
+    "0-INBOX/temp/TOC-mchan-grel",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།",
     "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
@@ -244,14 +267,6 @@
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/རྩ་བ། མི་ཕམ་དགོངས་རྒྱན་གྱི་དོན་མཚམས།.md",
     "0-INBOX/temp/TX-mipham/verify.py",
     "0-INBOX/temp/TX-mipham/placements.json",
-    "0-INBOX/temp/TX-mipham/final.py",
-    "0-INBOX/temp/TX-mipham/spec5.txt",
-    "0-INBOX/temp/TX-mipham/t1.py",
-    "0-INBOX/temp/TX-mipham/spec4.txt",
-    "0-INBOX/temp/TX-mipham/sedHp7LNf",
-    "0-INBOX/temp/TX-mipham/sedJUadAO",
-    "0-INBOX/temp/TX-mipham/spec3.txt",
-    "0-INBOX/temp/TX-mipham/sed9O0jxX",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
     "0-INBOX/temp/toc-tree-qc-source-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/toc-tree-qc-mipham-dgongs-rgyan.md",
@@ -259,17 +274,6 @@
     "0-INBOX/temp/toc-enumerations-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/toc-candidates-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_002.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_001.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_000.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_001.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_002.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_003.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_000.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_003.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད་བློ་བརྟན། གཏུབ་ཟིན།.md"
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_001.md"
   ]
 }
