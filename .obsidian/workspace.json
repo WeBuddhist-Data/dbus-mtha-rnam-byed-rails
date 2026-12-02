@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།"
+              "title": "མི་ཕམ་དགོངས་རྒྱན། TOC Tree"
             }
           }
         ]
@@ -198,8 +198,24 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "d613c684137c2f36",
   "lastOpenFiles": [
+    "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/sedHwCGIl",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/order.py",
+    "0-INBOX/temp/toc-tree-qc-source-mipham-dgongs-rgyan.md",
+    "4-SYSTEM/Skills/toc-generate/scripts/__pycache__/qc_check_tree.cpython-315.pyc",
+    "4-SYSTEM/Skills/toc-generate/scripts/__pycache__",
+    "0-INBOX/temp/toc-tree-qc-mipham-dgongs-rgyan.md",
+    "0-INBOX/temp/toc-tree-mipham-dgongs-rgyan.md",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/gen.py",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/plain.txt",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/head.py",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/ord.txt",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/ord.py",
+    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-tree/compact.txt",
     "0-INBOX/temp/toc-enumerations-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/toc-candidates-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_002.md",
@@ -207,34 +223,18 @@
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_000.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_002.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-b002",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates/chunk_003.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_000.md",
     "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations/chunk_003.md",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/w-b003",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/chunk-index.tsv",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/enumerations",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan/candidates",
-    "0-INBOX/temp/TOC-mipham-dgongs-rgyan",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།",
-    "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད་བློ་བརྟན། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་དབྱིག་གཉེན། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པའི་མཆན་འགྲེལ། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ། གཏུབ་ཟིན། (1).md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།_གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།_གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།_གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།_གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ། གཏུབ་ཟིན།.md"
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།_གཏུབ་ཟིན།.md"
   ]
 }
