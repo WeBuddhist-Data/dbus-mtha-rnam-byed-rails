@@ -6,6 +6,7 @@
       {
         "id": "4f1775b0e29f9bc2",
         "type": "tabs",
+        "dimension": 61.48648648648649,
         "children": [
           {
             "id": "90d961f3ee4f5e2a",
@@ -19,6 +20,27 @@
               },
               "icon": "lucide-file",
               "title": "མཆན་འགྲེལ།-transcluded"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a754ea552e2ac3b6",
+        "type": "tabs",
+        "dimension": 38.513513513513516,
+        "children": [
+          {
+            "id": "6e768a9807ac1dd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-review-notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "མཆན་འགྲེལ།-review-notes"
             }
           }
         ]
@@ -80,7 +102,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 408.06601333618164
+    "width": 274.91989517211914,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -182,7 +205,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -233,16 +257,50 @@
         "height": 610,
         "maximize": false,
         "zoom": 0
+      },
+      {
+        "id": "1a3c1493dfb39548",
+        "type": "window",
+        "children": [
+          {
+            "id": "365b7bced54492e7",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "fba9516203500f27",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 27,
+        "y": 0,
+        "width": 1026,
+        "height": 608,
+        "maximize": false,
+        "zoom": 0
       }
     ]
   },
-  "active": "90d961f3ee4f5e2a",
+  "active": "fba9516203500f27",
   "lastOpenFiles": [
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded.md",
+    "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded-དོན་མཚམས།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། དོན་མཚམས།-review-notes.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/རྩ་བ། མཆན་འགྲེལ་གྱི་དོན་མཚམས།.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded.md",
     "0-INBOX/temp/TX-mchan2/placements.json",
     "0-INBOX/temp/TX-mchan2/units.json",
     "0-INBOX/temp/TX-mchan2/place_ch5.json",
@@ -268,7 +326,6 @@
     "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_000.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
-    "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
