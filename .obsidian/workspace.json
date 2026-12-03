@@ -4,41 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "6137b5c85ee3b47a",
+        "id": "4f1775b0e29f9bc2",
         "type": "tabs",
         "children": [
           {
-            "id": "743181b07810a3e5",
+            "id": "90d961f3ee4f5e2a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། TOC Tree.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "མཆན་འགྲེལ། TOC Tree"
-            }
-          }
-        ]
-      },
-      {
-        "id": "d1003777ccef3738",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "590ded2fc459df6d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།"
+              "title": "New tab"
             }
           }
         ]
@@ -100,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 408.06601333618164,
-    "collapsed": true
+    "width": 408.06601333618164
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -258,10 +233,13 @@
       }
     ]
   },
-  "active": "590ded2fc459df6d",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། TOC Tree.md",
+    "0-INBOX/temp/TX-mchan/comview.txt",
+    "0-INBOX/temp/TX-mchan/parse.py",
+    "0-INBOX/temp/TX-mchan",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། TOC Tree.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
     "0-INBOX/temp/TOC-mchan-grel/w-tree/sedDCk8OI",
     "0-INBOX/temp/TOC-mchan-grel/w-tree/sed8173DE",
@@ -282,8 +260,6 @@
     "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-mchan-grel/enumerations/chunk_000.md",
     "0-INBOX/temp/TOC-mchan-grel/w-b000",
-    "0-INBOX/temp/TOC-mchan-grel/w-a001",
-    "0-INBOX/temp/TOC-mchan-grel/enumerations",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
     "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-review-notes.md",
@@ -294,7 +270,6 @@
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/རྩ་བ། མི་ཕམ་དགོངས་རྒྱན་གྱི་དོན་མཚམས།.md",
     "0-INBOX/temp/toc-tree-qc-source-mipham-dgongs-rgyan.md",
     "0-INBOX/temp/toc-tree-qc-mipham-dgongs-rgyan.md",
-    "0-INBOX/temp/toc-tree-mipham-dgongs-rgyan.md",
-    "0-INBOX/temp/toc-enumerations-mipham-dgongs-rgyan.md"
+    "0-INBOX/temp/toc-tree-mipham-dgongs-rgyan.md"
   ]
 }
