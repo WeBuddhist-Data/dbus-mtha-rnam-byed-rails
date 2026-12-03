@@ -25,7 +25,7 @@ def oldnum(bid):
     if not m: return None
     c,n,s=m.groups(); n=int(n); off=0
     if s=='b': off=2
-    if bid=='5-18b': pass
+    if bid=='5-18b': off=0
     return int(c),n,off
 verse_lines={}  # chapter -> list of (c,n,l)
 blk_len={b:len(ls) for b,ls in blocks}

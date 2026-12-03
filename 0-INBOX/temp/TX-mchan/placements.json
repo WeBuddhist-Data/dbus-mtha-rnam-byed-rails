@@ -1,0 +1,1266 @@
+[
+ {
+  "blocks": [
+   "0-1"
+  ],
+  "line": 15,
+  "phrase": null,
+  "toc": "",
+  "evidence": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་འདི་འཆད་པ་ལ།",
+  "note": "title line; the commentary opens by naming the treatise and announcing the four parts (mtshan don, bsgyur phyag, gzhung don, jug don); placed at the start of that opening paragraph, before the title-gloss of 0-2"
+ },
+ {
+  "blocks": [
+   "0-2"
+  ],
+  "line": 15,
+  "phrase": "དང་པོ། རྒྱ་གར་སྐད་དུ།",
+  "toc": "",
+  "evidence": "བོད་སྐད་དུ། དབུས་མཐའ།",
+  "note": "the Sanskrit and Tibetan title glossed word by word"
+ },
+ {
+  "blocks": [
+   "0-3"
+  ],
+  "line": 17,
+  "phrase": null,
+  "toc": "",
+  "evidence": "འཕགས་པ་འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ། །ཞེས་པས་བསྟན།",
+  "note": "homage line, quoted in the second part of the outline"
+ },
+ {
+  "blocks": [
+   "1-1"
+  ],
+  "line": 17,
+  "phrase": "དང་པོ། མཚན་ཉིད་སྒྲིབ་པ་སོགས་",
+  "toc": "",
+  "evidence": "ཐོག་མར་ཤེས་པར་བྱ་བ་ཀུན་བྱང་གི་མཚན་ཉིད་བསྟན་ལ།",
+  "note": "opens at the announcement of the single stanza; l1 = kun byang mtshan nyid, sgrib pa, de kho na nyid"
+ },
+ {
+  "blocks": [
+   "1-2"
+  ],
+  "line": 19,
+  "phrase": "དང་པོ་ཡང་དག་མ་ཡིན་ཀུན་རྟོག་ཡོད།",
+  "toc": "1.1",
+  "evidence": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་ཙམ་རྫས་སུ་ཡོད་ཅེས་བྱ་སྟེ",
+  "note": "opens at the announcement (line 19) that quotes 1-2 through 1-3; the l1 gloss itself is in line 21"
+ },
+ {
+  "blocks": [
+   "1-3"
+  ],
+  "line": 23,
+  "phrase": "དེ་བས་ན་ཀུན་རྟོག་རྫས་སུ་ཡོད་པའམ་",
+  "toc": "1.1",
+  "evidence": "དེ་བས་ན་ཀུན་རྟོག་རྫས་སུ་ཡོད་པའམ་ཐ་སྙད་དུ་མི་བསླུ་བར་ཡོད་པས་སྟོང་པ་ཁོ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-4"
+  ],
+  "line": 29,
+  "phrase": null,
+  "toc": "1.1",
+  "evidence": "གཟུགས་སོགས་ཕྱི་རོལ་གྱི་དོན་དུ་སྣང་བ་",
+  "note": "l1 (don, sems can, bdag, rnam rig) and l2 (snang ba'i rnam shes) form one run of examples ending in 'rnam par shes pa ni'; kept together"
+ },
+ {
+  "blocks": [
+   "1-5"
+  ],
+  "line": 29,
+  "phrase": "དེ་ལྟར་གཟུང་འཛིན་གཉིས་སུ་སྣང་བ་ཡོད་ཀྱང་",
+  "toc": "1.1",
+  "evidence": "དེ་ལྟར་གཟུང་འཛིན་གཉིས་སུ་སྣང་བ་ཡོད་ཀྱང་གཉིས་སུ་གྲུབ་པ་མེད་པ་དེའི་ཕྱིར་",
+  "note": "l1 and l2 are glossed by one sentence that runs on into line 31 (rabbit-horn argument)"
+ },
+ {
+  "blocks": [
+   "1-6"
+  ],
+  "line": 33,
+  "phrase": null,
+  "toc": "1.1",
+  "evidence": "ཀུན་ཏུ་རྟོག་པ་དེ་ལ་མཚན་ཉིད་གསུམ་གྱིས་རྣམ་པར་དབྱེ་བ་བཞག་ཏུ་ཡོད་དེ།",
+  "note": "l1-l2 name the three natures"
+ },
+ {
+  "blocks": [
+   "1-7"
+  ],
+  "line": 35,
+  "phrase": null,
+  "toc": "1.1.5",
+  "evidence": "དོན་དུ་སྣང་བ་ཉིད་ནང་གི་བག་ཆགས་སྨིན་པའི་བདག་ཉིད་དུ་དམིགས་པའམ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-8"
+  ],
+  "line": 35,
+  "phrase": "དེ་ཡི་ཕྱིར་ན་ཕྱི་དོན་ཉིད་མ་གྲུབ་པར་",
+  "toc": "1.1.5",
+  "evidence": "དེ་ཡི་ཕྱིར་ན་ཕྱི་དོན་ཉིད་མ་གྲུབ་པར་རྨི་ལམ་གྱི་ཡུལ་ལྟར་ནང་བློ་ཡི་བདག་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-9"
+  ],
+  "line": 37,
+  "phrase": "དང་པོ། ཡང་དག་མ་ཡིན་སོགས་ཚིགས་བཅད་གཉིས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "1.1",
+  "evidence": "དེ་ལ་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་ཅེས་བྱ་བ་གང་ཡིན་ན།",
+  "note": "announces the two stanzas 1-9 and 1-10"
+ },
+ {
+  "blocks": [
+   "1-10"
+  ],
+  "line": 39,
+  "phrase": null,
+  "toc": "1.1",
+  "evidence": "དེ་ལ་གཙོ་སེམས་རྣམ་པར་ཤེས་པ་དེ་ལ་དབྱེ་ན་ཚོགས་བརྒྱད་དུ་ཡོད་པ་ལས་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-11"
+  ],
+  "line": 41,
+  "phrase": null,
+  "toc": "1.1",
+  "evidence": "མ་རིག་པས་འགྲོ་བ་རྣམས་ཉོན་མོངས་པར་བྱེད་དེ།",
+  "note": "the paragraph opens with the announcement of the stanza; l1 (ma rig pa, 'du byed) is glossed with the first two of the twelve links"
+ },
+ {
+  "blocks": [
+   "1-12"
+  ],
+  "line": 43,
+  "phrase": "ལེན་པས་ཡང་སྲིད་ལ་མངོན་དུ་སྦྱོར་བའི་ཕྱིར་དང་།",
+  "toc": "1.1.9",
+  "evidence": "ལེན་པས་ཡང་སྲིད་ལ་མངོན་དུ་སྦྱོར་བའི་ཕྱིར་དང་། སྲིད་པས་སྐྱེ་བ་ཕྱི་མ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-13"
+  ],
+  "line": 49,
+  "phrase": null,
+  "toc": "1.2",
+  "evidence": "དེ་ཡང་རྒྱུ་ལས་དང་ཉོན་མོངས་པ་དང་།",
+  "note": "opens with the announcement 'gnyis pa rnam byang gi mtshan nyid la mdor bstan dang rgyas bshad gnyis'"
+ },
+ {
+  "blocks": [
+   "1-14"
+  ],
+  "line": 51,
+  "phrase": null,
+  "toc": "1.2.1",
+  "evidence": "གཟུང་འཛིན་གཉིས་ཀྱི་དངོས་པོར་མེད་པ་དང་།",
+  "note": "l1 and l2 are glossed by one sentence (non-existence of the two and the existence of that non-existence = mtshan nyid of emptiness)"
+ },
+ {
+  "blocks": [
+   "1-15"
+  ],
+  "line": 53,
+  "phrase": null,
+  "toc": "1.2.2",
+  "evidence": "སྟོང་པ་ཉིད་ཀྱི་མིང་ནི་མདོར་བསྡུ་ན།",
+  "note": "only the announcement and 'mdor bsdu na' gloss l1"
+ },
+ {
+  "blocks": [
+   "1-16"
+  ],
+  "line": 53,
+  "phrase": "གསུམ་པ། གཞན་མིན་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "1.2.3",
+  "evidence": "གཞན་དུ་འགྱུར་བ་མིན་པའི་ཕྱིར་ན་",
+  "note": "l1 = de bzhin nyid and yang dag pa'i mtha'"
+ },
+ {
+  "blocks": [
+   "1-17"
+  ],
+  "line": 55,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "ཀུན་ནས་ཉོན་མོངས་པ་དང་བཅས་པ་དྲི་བཅས་ཀྱི་དེ་བཞིན་ཉིད་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-18"
+  ],
+  "line": 57,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "ཕྱི་རོལ་གྱི་ཡུལ་ལ་ལོངས་སྤྱོད་པ་པོའམ།",
+  "note": "the paragraph opens with the announcement; the sixteen emptinesses begin"
+ },
+ {
+  "blocks": [
+   "1-19"
+  ],
+  "line": 61,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "འདུས་བྱས་སྟོང་པ་ཉིད་དང་འདུས་མ་བྱས་སྟོང་པ་ཉིད་གཉིས་ནི།",
+  "note": "opens with the announcement of the two stanzas 1-19 and 1-20"
+ },
+ {
+  "blocks": [
+   "1-20"
+  ],
+  "line": 65,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "རང་བཞིན་གནས་རིགས་ལ་རང་བཞིན་ཞེས་བྱ་ཞིང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-21"
+  ],
+  "line": 65,
+  "phrase": "དེ་ལྟར་སྟོང་ཉིད་བཅུ་བཞིར་གསུངས་པ་དེ་དག་ཀྱང་གཉིས་སུ་འདུ་སྟེ།",
+  "toc": "1.2.4",
+  "evidence": "གང་ཟག་གི་བདག་དང་ནི་དེ་ལས་གཞན་པའི་ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ་མེད་པ་",
+  "note": "l1-l2 glossed by one sentence (dngos po med pa'i stong nyid)"
+ },
+ {
+  "blocks": [
+   "1-22"
+  ],
+  "line": 67,
+  "phrase": "ལྔ་པ་སྒྲུབ་པ་ནི།",
+  "toc": "1.2.5",
+  "evidence": "གལ་ཏེ་གློ་བུར་གྱི་ཉོན་མོངས་པ་དང་བཅས་པའི་གནས་སྐབས་སུ་སྟོང་ཉིད་དེ་མ་གྱུར་པ་ཞིག་ན།",
+  "note": "the announcement is at the end of line 67; the l1 gloss is at the start of line 69"
+ },
+ {
+  "blocks": [
+   "1-23"
+  ],
+  "line": 69,
+  "phrase": "དེས་ན་དེ་བཞིན་ཉིད་ཀྱི་ངོ་བོ་རང་བཞིན་གྱི་འོད་གསལ་བས་ན་",
+  "toc": "1.2.5",
+  "evidence": "དེས་ན་དེ་བཞིན་ཉིད་ཀྱི་ངོ་བོ་རང་བཞིན་གྱི་འོད་གསལ་བས་ན་གནས་ཚུལ་ལ་ཉོན་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-a"
+  ],
+  "line": 69,
+  "phrase": "ལེའུའི་མཚན་ནི།",
+  "toc": "",
+  "evidence": "ཀུན་བྱང་གི་མཚན་ཉིད་ཀྱི་ཚིག་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་དང་པོའི་འགྲེལ་པའོ།",
+  "note": "chapter colophon, glossed as the chapter title (the commentary names it ཀུན་བྱང་གི་མཚན་ཉིད་, not མཚན་ཉིད་ཀྱི་, in its own recension)"
+ },
+ {
+  "blocks": [
+   "2-1"
+  ],
+  "line": 71,
+  "phrase": null,
+  "toc": "2.1",
+  "evidence": "ཁྱབ་པའི་སྒྲིབ་པ་ཞེས་བཤད་དེ།",
+  "note": "l1 holds khyab, nyi tshe and lhag pa (TOC 2.1-2.3); the paragraph opens with the heading 'spang bya sgrib pa'"
+ },
+ {
+  "blocks": [
+   "2-2"
+  ],
+  "line": 75,
+  "phrase": "དེ་ལྟ་བུའི་ཉོན་མོངས་པའི་མཚན་ཉིད་ཅན་མ་རིག་པ་ལ་སོགས་པ་",
+  "toc": "2.6",
+  "evidence": "དེ་ལྟ་བུའི་ཉོན་མོངས་པའི་མཚན་ཉིད་ཅན་མ་རིག་པ་ལ་སོགས་པ་དེ་ལ་ཀུན་ཏུ་སྦྱོར་",
+  "note": "includes the list of the nine kun sbyor"
+ },
+ {
+  "blocks": [
+   "2-3"
+  ],
+  "line": 77,
+  "phrase": "ལྟ་བས་ནི་འགོག་བདེན་མངོན་དུ་བྱེད་པ་ལ་སྒྲིབ་སྟེ།",
+  "toc": "2.6",
+  "evidence": "ལྟ་བས་ནི་འགོག་བདེན་མངོན་དུ་བྱེད་པ་ལ་སྒྲིབ་སྟེ། ཇི་ལྟར་ན་བདག་ཏུ་ལྟ་བ་",
+  "note": "l1 = 'gog (lta ba), lam (mchog 'dzin, line 79), dkon mchog (the tshom)"
+ },
+ {
+  "blocks": [
+   "2-4"
+  ],
+  "line": 81,
+  "phrase": "གཉིས་པ་ལ། སྒྲིབ་བྱེད་སུམ་ཅུ།",
+  "toc": "2.7",
+  "evidence": "སྦྱོར་བ་མེད་དང་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "note": "l1 = sbyor ba med pa and skye mched min (the sources of virtue)"
+ },
+ {
+  "blocks": [
+   "2-5"
+  ],
+  "line": 85,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "ཡང་ཐེག་ཆེན་གྱི་རིགས་དང་མི་ལྡན་པ་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-6"
+  ],
+  "line": 87,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "རང་གི་སྒོ་གསུམ་གྱི་གནས་ངན་ལེན་ཤས་ཆེར་སྤྱོད་པ་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-7"
+  ],
+  "line": 89,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "སྲིད་པ་ཕུང་པོ་ལྔ་ལ་ཞེན་པ་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-8"
+  ],
+  "line": 91,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "ཆོས་ལ་གཅེས་སྤྲས་མེད་པས་དམ་པའི་ཆོས་གཙོ་བོར་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-9"
+  ],
+  "line": 91,
+  "phrase": "གཉིས་པ། དགེ་དང་བྱང་ཆུབ་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "2.7.2",
+  "evidence": "བྱང་ཆུབ་ཀྱི་རྒྱུར་གྱུར་པའི་དགེ་བ་དང་པོར་སྐྱེ་བ་དང་།",
+  "note": "the thirty obscurations are matched with the ten stages from dge ba to dbang bcu; the gloss is in line 93"
+ },
+ {
+  "blocks": [
+   "2-10"
+  ],
+  "line": 95,
+  "phrase": null,
+  "toc": "2.7.2",
+  "evidence": "གསུམ་གསུམ་དག་ཏུ་སྦྱར་བ་ཤེས་པར་བྱ་དགོས་ཏེ",
+  "note": "l1-l2 (gsum gsum dag tu shes par bya) = the thirty obscurations assigned three to each of the ten; opens with 'gsum pa de dag gi ni sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "2-11",
+   "2-12"
+  ],
+  "line": 95,
+  "phrase": "དེའི་རྗེས་སུ་བྱེད་རྒྱུ་བཅུ་ནི་ཞེས་སོགས་",
+  "toc": "2.7.1",
+  "evidence": "བྱེད་པའི་རྒྱུ་བཅུ་ཡོད་པ་ནི་གང་ཞེ་ན།",
+  "note": "the ten byed rgyu are explained together with their ten examples (mig, zas, sa, mar me, me, zor ba, bzo shes, du ba, rgyu, lam), one cause with its example at a time, which interleaves 2-10 l3-l4, 2-11 l1-l4 and 2-12 l1-l2; only as a whole (lines 95-99; the commentary says these two stanzas are not root words but Vasubandhu's insertion)"
+ },
+ {
+  "blocks": [
+   "2-13"
+  ],
+  "line": 101,
+  "phrase": "གཉིས་པ་ལ། བྱང་ཕྱོགས་དང་། ཕར་ཕྱིན་དང་།",
+  "toc": "2.8",
+  "evidence": "དྲན་པ་ཉེ་བར་བཞག་པ་བཞི་ལ་སྒྲིབ་བོ།",
+  "note": "the l1 gloss runs on into line 103"
+ },
+ {
+  "blocks": [
+   "2-14"
+  ],
+  "line": 103,
+  "phrase": "གཉིས་པ། ཕྱུག་པོ་དང་ནི་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "2.9",
+  "evidence": "སེར་སྣས་སྦྱིན་པ་ལ་སྒྲིབ་ཅིང་",
+  "note": "l1 = phyug po (dana) and bde 'gro (sila); the gloss is in line 105"
+ },
+ {
+  "blocks": [
+   "2-15"
+  ],
+  "line": 105,
+  "phrase": "ཤེས་འཆལ་གྱིས་ཤེས་རབ་ཀྱི་སྒོ་ནས་ཆོས་བསྟན་པས་",
+  "toc": "2.9",
+  "evidence": "ཤེས་འཆལ་གྱིས་ཤེས་རབ་ཀྱི་སྒོ་ནས་ཆོས་བསྟན་པས་གདུལ་བྱ་རྒྱུད་གྲོལ་བར་བྱེད་",
+  "note": "l1 = grol bar byed (shes rab) and mi zad (thabs)"
+ },
+ {
+  "blocks": [
+   "2-16"
+  ],
+  "line": 107,
+  "phrase": null,
+  "toc": "2.10.1",
+  "evidence": "ཇི་ལྟར་ན་ས་དང་པོར་ཆོས་དབྱིངས་མངོན་སུམ་དུ་མཐོང་བའི་ཚེ་",
+  "note": "opens with 'gsum pa kun tu 'gro don sogs kyis bstan te'; l1 covers the first and second stage (kun 'gro'i don, mchog gi don), the second stage in line 109"
+ },
+ {
+  "blocks": [
+   "2-17"
+  ],
+  "line": 113,
+  "phrase": null,
+  "toc": "2.10.6",
+  "evidence": "ས་དྲུག་པར་རྟེན་འབྲེལ་ཟབ་མོའི་དོན་མཐོང་བས་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-18"
+  ],
+  "line": 117,
+  "phrase": "དེ་ལྟར་ན་ཆོས་ཀྱི་དབྱིངས་ཀྱི་རང་བཞིན་ཇི་ལྟ་བར་མཐོང་བ་ལ་སྒྲིབ་པའི་མ་རིག་པ་",
+  "toc": "2.10",
+  "evidence": "དེ་ལྟར་ན་ཆོས་ཀྱི་དབྱིངས་ཀྱི་རང་བཞིན་ཇི་ལྟ་བར་མཐོང་བ་ལ་སྒྲིབ་པའི་མ་རིག་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "2-19"
+  ],
+  "line": 117,
+  "phrase": "གསུམ་པ་དོན་བསྡུ་ཉོན་མོངས་པ་ཡི་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "2.11",
+  "evidence": "ཉོན་མོངས་པ་ཡི་སྒྲིབ་པ་དང་།",
+  "note": "the l1 gloss is in line 119"
+ },
+ {
+  "blocks": [
+   "2-a"
+  ],
+  "line": 121,
+  "phrase": "བསྟན་བཅོས་དབུས་མཐའ་རྣམ་འབྱེད་ལས་སྒྲིབ་པའི་ལེའུར་བཅད་པའི་འགྲེལ་བའོ།",
+  "toc": "",
+  "evidence": "སྒྲིབ་པའི་ལེའུར་བཅད་པའི་འགྲེལ་བའོ།",
+  "note": "chapter colophon, paraphrased as the end of the chapter commentary"
+ },
+ {
+  "blocks": [
+   "3-1"
+  ],
+  "line": 123,
+  "phrase": null,
+  "toc": "3",
+  "evidence": "ཤེས་པར་བྱ་བ་ནི་ཤེས་བྱ་མཐའ་དག་",
+  "note": "opens with the announcement 'gsum pa rtogs bya de kho na nyid bshad pa la' and the ten de kho na nyid; l1 = rtsa ba and mtshan nyid"
+ },
+ {
+  "blocks": [
+   "3-2"
+  ],
+  "line": 123,
+  "phrase": "དེ་གསུམ་ལ་གྲགས་པའི་དེ་ཁོ་ན་ཉིད་",
+  "toc": "3",
+  "evidence": "དེ་གསུམ་ལ་གྲགས་པའི་དེ་ཁོ་ན་ཉིད་རྣམ་པར་བཞག་པ་དང་། དེ་གསུམ་ལ་རྣམ་པར་དག་",
+  "note": "l1 = grags pa and rnam par dag pa'i yul"
+ },
+ {
+  "blocks": [
+   "3-3"
+  ],
+  "line": 125,
+  "phrase": "གཉིས་པ་རྒྱས་པར་བཤད་པ་ལ།",
+  "toc": "3.1",
+  "evidence": "ཡོད་མ་མྱོང་བ་ལ་ནི་ཀུན་ཏུ་བརྟགས་པ་ཞེས་བྱ་བའོ།",
+  "note": "opens with the outline of the detailed explanation ('gnyis pa rgyas par bshad pa la') and 'dang po ngo bo nyid gsum sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-4",
+   "3-5"
+  ],
+  "line": 127,
+  "phrase": null,
+  "toc": "3.2",
+  "evidence": "ཀུན་བརྟགས་གང་གི་རང་བཞིན་ཤེས་ན་ཆོས་དང་གང་ཟག་རྫས་སུ་ཡོད་པར་སྒྲོ་འདོགས་པ་",
+  "note": "3-4 (l1-l4) and 3-5 l1-l2 are glossed only as a whole: one sentence per nature (kun brtags, gzhan dbang, yongs grub), each applying the entire sentence 'chos dang gang zag ... sgro 'dogs dang skur 'debs ... gang shes nas mi 'byung ba de de kho na'i mtshan nyid' to that nature (lines 127-129); no line-by-line gloss"
+ },
+ {
+  "blocks": [
+   "3-6"
+  ],
+  "line": 133,
+  "phrase": "ཡོངས་གྲུབ་ནི་སྔར་དྲི་བཅས་དང་། ཕྱིས་དྲི་མ་མེད་པའི་",
+  "toc": "3.3",
+  "evidence": "ཡོངས་གྲུབ་ནི་སྔར་དྲི་བཅས་དང་། ཕྱིས་དྲི་མ་མེད་པའི་གནས་སྐབས་ཀྱི་དོན་ཅན་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "3-7"
+  ],
+  "line": 135,
+  "phrase": null,
+  "toc": "3.3",
+  "evidence": "དེ་བཞིན་དུ་ཀུན་བརྟགས་ནི་རང་གི་དངོས་པོ་ཉིད་དུ་མེད་པའི་ཕྱིར་སྟོང་པ་དང་།",
+  "note": "l1 = kun brtags and gzhan dbang (dngos med, dngos ma yin)"
+ },
+ {
+  "blocks": [
+   "3-8"
+  ],
+  "line": 135,
+  "phrase": "ཡོངས་གྲུབ་ནི་རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པར་བསྟན་ཏེ།",
+  "toc": "3.3",
+  "evidence": "ཡོངས་གྲུབ་ནི་རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པར་བསྟན་ཏེ། སྟོང་པ་ཉིད་ཀྱི་རང་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "3-9"
+  ],
+  "line": 137,
+  "phrase": "ཀུན་བརྟགས་ངོ་བོ་ཉིད་ཀྱིས་མི་སྐྱེ་བའི་ཕྱིར་དང་།",
+  "toc": "3.4",
+  "evidence": "ཀུན་བརྟགས་ངོ་བོ་ཉིད་ཀྱིས་མི་སྐྱེ་བའི་ཕྱིར་དང་། གཞན་དབང་ལ་གཟུང་འཛིན་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "3-10"
+  ],
+  "line": 139,
+  "phrase": null,
+  "toc": "3.4",
+  "evidence": "ངོ་བོ་ཉིད་འདི་གསུམ་ལ་ལམ་གྱི་བདེན་པ་ཡིན་པར་ཡང་དག་པར་བཤད་དེ།",
+  "note": "3-9 l3-l4 and 3-10 l1 are glossed as a whole: the sentence on 'lam gyi bden pa yang dag bshad' comes first, then the details (yongs su shes pa, spang ba, thob par mngon sum bya) under it"
+ },
+ {
+  "blocks": [
+   "3-11"
+  ],
+  "line": 143,
+  "phrase": null,
+  "toc": "3.5",
+  "evidence": "དོན་དམ་པ་ཞེས་པ་དེ་བཞིན་ཉིད་དེ་",
+  "note": "opens with 'gnyis pa don dang thob dang sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-12"
+  ],
+  "line": 145,
+  "phrase": null,
+  "toc": "3.6",
+  "evidence": "ཀུན་བརྟགས་གཅིག་པུའི་ཆ་ལས་འཇིག་རྟེན་གྱི་གྲགས་པ་",
+  "note": "opens with 'bzhi pa gcig gis 'jig rten sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-13"
+  ],
+  "line": 149,
+  "phrase": null,
+  "toc": "3.8",
+  "evidence": "ཐེག་པ་ཆེན་པོ་མཐའ་དག་གི་དོན་བསྡུས་པའི་སྡོམ་ནི་དངོས་པོ་ལྔའམ་ཆོས་ལྔར་གསུངས་ཏེ།",
+  "note": "l1-l2 are glossed by one sentence at line 151 (rgyu mtshan, rnam rtog, ming gathered into gzhan dbang and kun btags); opens with 'drug pa rgyu dang rnam par sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-14"
+  ],
+  "line": 151,
+  "phrase": "བདུན་པ། འཇུག་དེ་ཁོ་ན་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "3.9",
+  "evidence": "འཇུག་པའི་དེ་ཁོ་ན་ཉིད་ནི་ཀུན་བརྟགས་དང་གཞན་དབང་རྣམ་པ་གཉིས་ལས་དབྱེ་སྟེ",
+  "note": "first the seven de bzhin nyid are listed (lines 151-153), then the division from the three natures at line 155"
+ },
+ {
+  "blocks": [
+   "3-15"
+  ],
+  "line": 157,
+  "phrase": null,
+  "toc": "3.10",
+  "evidence": "བདག་གཅིག་པུར་ལྟ་བ་དང་། བདག་རྒྱུར་ལྟ་བ་སོགས་བཅུ་སྟེ།",
+  "note": "opens with the outline of the eighth rnam gzhag ('brgyad pa mkhas pa'i de kho na nyid') and 'dang po gcig dang rgyu dang sogs kyis bstan te'; l1 = bdag gcig, rgyu, za ba (views 1-3, glossed against phung po, khams, skye mched in line 159)"
+ },
+ {
+  "blocks": [
+   "3-16"
+  ],
+  "line": 163,
+  "phrase": "བདག་རྣལ་འབྱོར་ཅན་དུ་འཛིན་པ་ནི་ཐེག་པ་ལ་མཁས་པས་སྤོང་སྟེ།",
+  "toc": "3.10",
+  "evidence": "བདག་རྣལ་འབྱོར་ཅན་དུ་འཛིན་པ་ནི་ཐེག་པ་ལ་མཁས་པས་སྤོང་སྟེ། ཐེག་པ་གསུམ་གྱི་",
+  "note": "l1 = rnal 'byor can and ma grol grol (views 9-10)"
+ },
+ {
+  "blocks": [
+   "3-17"
+  ],
+  "line": 167,
+  "phrase": null,
+  "toc": "3.10.1",
+  "evidence": "འདུས་བྱས་ཀྱིས་བསྡུས་པའི་ཆོས་ཀྱི་བྱེ་བྲག་རང་མཚན་ཐ་དད་པ་དུ་མ་ཉིད་དུ་དབྱེ་བ་ཡོད་པ་དང་ནི།",
+  "note": "opens with 'gnyis pa rgyas bshad la ... dang po phung po la mkhas pa ni thog mar du ma sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-18"
+  ],
+  "line": 173,
+  "phrase": null,
+  "toc": "3.10.3",
+  "evidence": "ཚོར་བ་ཉེ་བར་སྤྱོད་པའི་འབྱུང་སྒོའམ་སྐྱེ་སྒོ་ཡིན་ཏེ།",
+  "note": "opens with 'gsum pa tshor dang don rnams sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-19"
+  ],
+  "line": 185,
+  "phrase": null,
+  "toc": "3.10.5",
+  "evidence": "རྒྱུ་གང་ལས་འབྲས་བུ་གང་འབྱུང་བ་དང་མི་འབྱུང་བ།",
+  "note": "opens with 'lnga pa mi 'dod 'dod dang sogs kyis bstan te'; l1 = mi 'dod, 'dod, rnam dag (examples in line 187)"
+ },
+ {
+  "blocks": [
+   "3-20"
+  ],
+  "line": 191,
+  "phrase": null,
+  "toc": "3.10.6",
+  "evidence": "དབང་པོ་ཉེར་གཉིས་སུ་གསུངས་ཏེ།",
+  "note": "opens with 'drug pa 'dzin dang gnas dang sogs kyis bstan te'; l1 = 'dzin, gnas, rgyun mi 'chad (line 193)"
+ },
+ {
+  "blocks": [
+   "3-21"
+  ],
+  "line": 199,
+  "phrase": null,
+  "toc": "3.10.8",
+  "evidence": "ཟག་བཅས་ཀྱི་ཚོར་བ་གང་ཞིག་སྡུག་བསྔལ་གསུམ་དང་ཅི་རིགས་པར་ལྡན་པ་",
+  "note": "opens with 'brgyad pa tshor ba rgyu dang sogs tshigs bcad gcig gis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-22",
+   "3-23"
+  ],
+  "line": 201,
+  "phrase": null,
+  "toc": "3.10.9",
+  "evidence": "དེ་ལ་ཐེག་པ་ཞེས་བྱ་བ་ནི།",
+  "note": "3-22 l1-l2 repeat 3-21 l2 and are glossed at line 199 as part of 3-21; l3-l4 and 3-23 l1 are treated here, so the block is placed at this position (together with 3-23); 3-22 l3-l4 and 3-23 l1 are glossed as a whole: the commentary defines theg pa and the three vehicles (nyan thos from others, rang sangs by oneself, theg chen non-conceptual) interleaving the three lines; opens with 'dgu pa yon tan skyon dang sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "3-a"
+  ],
+  "line": 209,
+  "phrase": "དབུས་མཐའ་རྣམ་འབྱེད་ཀྱི་དེ་ཁོ་ན་ཉིད་ཀྱི་ལེའུའི་འགྲེལ་པའི་སྐབས་སོ།",
+  "toc": "",
+  "evidence": "དེ་ཁོ་ན་ཉིད་ཀྱི་ལེའུའི་འགྲེལ་པའི་སྐབས་སོ།",
+  "note": "chapter-end formula of the commentary, not a quotation of the colophon"
+ },
+ {
+  "blocks": [
+   "4-1"
+  ],
+  "line": 211,
+  "phrase": null,
+  "toc": "4.1.1",
+  "evidence": "ལུས་ནི་གནས་ངན་ལེན་གྱི་གཞི་སྟེ།",
+  "note": "opens with the outline of the second part (nyams su len pa) and 'dang po gnas ngan len phyir sogs kyis bstan te'; l1 = lus and tshor ba (gnas ngan len, sred pa'i rgyu)"
+ },
+ {
+  "blocks": [
+   "4-2"
+  ],
+  "line": 215,
+  "phrase": null,
+  "toc": "4.1.2",
+  "evidence": "སྤང་བྱ་མི་མཐུན་ཕྱོགས་དང་སློང་བྱེད་གཉེན་པོ་རྣམས་རྣམ་པ་ཐམས་ཅད་དུ་ཡོངས་སུ་ཤེས་ན།",
+  "note": "l1-l2 are one clause"
+ },
+ {
+  "blocks": [
+   "4-3"
+  ],
+  "line": 217,
+  "phrase": null,
+  "toc": "4.1.3",
+  "evidence": "དེ་ལྟར་བརྩོན་འགྲུས་བརྩམས་པའི་སྒོ་ནས་ཡུལ་དེར་རྩེ་གཅིག་ཏུ་གནས་ནས་",
+  "note": "opens with 'gsum pa la dgos pa dang bcas te rdzu 'phrul rkang pa bskyed tshul' and 'dang po der gnas las su rung sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "4-4"
+  ],
+  "line": 217,
+  "phrase": "གཉིས་པ་ལ། སྤང་བྱ་ཉེས་པ་ལྔ།",
+  "toc": "4.1.3.1",
+  "evidence": "ལེ་ལོའི་དབང་གིས་བརྩོན་པ་ལ་མི་འཇུག་པ་དང་། ཏིང་ངེ་འཛིན་གྱི་གདམས་ངག་རྣམས་",
+  "note": "the gloss is in line 219 ('dang po le lo dang ni sogs kyis bstan te')"
+ },
+ {
+  "blocks": [
+   "4-5"
+  ],
+  "line": 221,
+  "phrase": null,
+  "toc": "4.1.3.2",
+  "evidence": "རྩོལ་བའི་གནས་ནི་ཏིང་འཛིན་དེ་མངོན་པར་འདོད་པའི་འདུན་པ་དང༌།",
+  "note": "opens with 'gnyis pa gnas dang de la sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "4-6"
+  ],
+  "line": 221,
+  "phrase": "སེམས་པས་བྱིང་རྒོད་ཀྱི་ཉེས་པ་དེ་སྤོང་བའི་",
+  "toc": "4.1.3.2",
+  "evidence": "སེམས་པས་བྱིང་རྒོད་ཀྱི་ཉེས་པ་དེ་སྤོང་བའི་གཉེན་པོ་མངོན་པར་འདུ་བྱེད་པ་དང་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "4-7"
+  ],
+  "line": 223,
+  "phrase": "དྲན་པས་དམིགས་པ་བརྗེད་པར་མ་གྱུར་བ་དང་།",
+  "toc": "4.1.4",
+  "evidence": "དྲན་པས་དམིགས་པ་བརྗེད་པར་མ་གྱུར་བ་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "4-8"
+  ],
+  "line": 225,
+  "phrase": "གཉིས་པ། དབང་པོ་རྣམས་དང་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "4.1.5",
+  "evidence": "དབང་པོ་ལྔ་པོ་རྣམས་དང་། སྟོབས་ལྔ་པོ་རྣམས་ཀྱི་གནས་སྐབས་ལ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "4-9"
+  ],
+  "line": 227,
+  "phrase": "བཞི་པ་དགའ་བ་ཕན་ཡོན་གྱི་ཡན་ལག་",
+  "toc": "4.1.6",
+  "evidence": "བཞི་པ་དགའ་བ་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་ཏེ་ལམ་དེ་དག་ལས་ཐོབ་པའི་ཡོན་ཏན་ནོ། །",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "4-10"
+  ],
+  "line": 229,
+  "phrase": null,
+  "toc": "4.1.7",
+  "evidence": "འདི་ལྟར་ཡང་དག་པའི་ལྟ་བ་དང༌། རྟོག་པ་དང་། ངག་དང་།",
+  "note": "opens with 'bdun pa yongs su gcod dang sogs kyis bstan te'; l1 = lta ba (yongs gcod), rtog pa and ngag (go byed)"
+ },
+ {
+  "blocks": [
+   "4-11"
+  ],
+  "line": 231,
+  "phrase": null,
+  "toc": "4.1.7",
+  "evidence": "ངག་ལས་མཐའ་འཚོ་བ་རྣམ་པ་གསུམ་ནི།",
+  "note": "4-10 l2-l4 and 4-11 are glossed interleaved: the three (ngag, las mtha', 'tsho ba) convince others (4-10 l2; 4-11 l1-l2), then rtsol ba, ting 'dzin and dran pa are the antidotes (4-10 l3; 4-11 l3-l4), and the eight limbs are closed off last (4-10 l4); only as a whole"
+ },
+ {
+  "blocks": [
+   "4-12"
+  ],
+  "line": 233,
+  "phrase": null,
+  "toc": "4.1.8",
+  "evidence": "ཚོགས་སྦྱོར་བས་དྲན་ཉེར་སོགས་ཀྱི་སྒོ་ནས་ལམ་བསྒོམ་པ་ནི།",
+  "note": "opens with 'gnyis pa gnas skabs gsum du dbye ba ni rjes su mthun pa sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "4-13"
+  ],
+  "line": 235,
+  "phrase": null,
+  "toc": "4.1.8",
+  "evidence": "བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ལམ་དྲན་ཉེ་སོགས་སྒོམ་པ་ནི།",
+  "note": "opens with 'gsum pa byang chub sems dpa' sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "4-14"
+  ],
+  "line": 237,
+  "phrase": "སྦྱོར་བ་ཞེས་པ་སེམས་བསྐྱེད་ནས་ས་དང་པོ་མ་ཐོབ་བར་དུ་",
+  "toc": "4.2",
+  "evidence": "སྦྱོར་བ་ཞེས་པ་སེམས་བསྐྱེད་ནས་ས་དང་པོ་མ་ཐོབ་བར་དུ་དང་། འབྲས་བུ་ཉིད་",
+  "note": "l1 = sbyor ba and 'bras bu brjod pa"
+ },
+ {
+  "blocks": [
+   "4-15"
+  ],
+  "line": 239,
+  "phrase": "གཉིས་པ་ནས་བདུན་པའི་བར་དུ་འབད་པའི་སྒོ་ནས་",
+  "toc": "4.2",
+  "evidence": "གཉིས་པ་ནས་བདུན་པའི་བར་དུ་འབད་པའི་སྒོ་ནས་སྤང་བྱ་ལས་ངེས་པར་འབྱུང་བ་དང་།",
+  "note": "l1 = nges par 'byung and lung bstan"
+ },
+ {
+  "blocks": [
+   "4-16"
+  ],
+  "line": 241,
+  "phrase": null,
+  "toc": "4.5",
+  "evidence": "ཆོས་ཀྱི་དབྱིངས་ལ་གནས་པའི་གང་ཟག་གི་གནས་སྐབས་རྣམ་པ་གསུམ་སྟེ།",
+  "note": "opens with 'gnyis pa chos kyi dbyings la sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "4-17"
+  ],
+  "line": 241,
+  "phrase": "ཇི་ལྟར་ན་གོང་དུ་བཤད་པའི་གནས་སྐབས་དགུ་ཚན་གཉིས་པོ་འདི་ལས་",
+  "toc": "4.5",
+  "evidence": "ཇི་ལྟར་ན་གོང་དུ་བཤད་པའི་གནས་སྐབས་དགུ་ཚན་གཉིས་པོ་འདི་ལས་ཇི་ལྟར་འོས་འོས་",
+  "note": "4-16 l4 ('di las ji ltar 'os 'os su') and 4-17 l1 ('gang zag rnam par gzhag par 'dod') are one sentence, followed by the matching of the nine stages to the three persons and the critical remark of line 245; only as a whole"
+ },
+ {
+  "blocks": [
+   "4-18"
+  ],
+  "line": 249,
+  "phrase": null,
+  "toc": "4.6",
+  "evidence": "དེ་ཡང་སྔ་མ་སྔ་མ་ལས་ཕྱི་མ་ཕྱི་མ་འགྱུར་བའི་ཚུལ་གྱིས་གོ་རིམ་བཞིན་ཡིན་ནོ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "4-19"
+  ],
+  "line": 251,
+  "phrase": null,
+  "toc": "4.6",
+  "evidence": "དེ་ཡང་ཕྱི་མ་ཕྱི་མ་ནི་རྗེས་སུ་མཐུན་པའི་འབྲས་བུ་ཞེས་བྱ་སྟེ།",
+  "note": "l1 = rjes mthun and mi mthun phyogs"
+ },
+ {
+  "blocks": [
+   "4-a"
+  ],
+  "line": 251,
+  "phrase": "དབུས་མཐའ་རྣམ་འབྱེད་ཀྱི་གཉེན་པོ་བསྒོམ་པའི་ལེའུའི་འགྲེལ་པའོ།",
+  "toc": "",
+  "evidence": "གཉེན་པོ་བསྒོམ་པའི་ལེའུའི་འགྲེལ་པའོ།",
+  "note": "chapter-end formula of the commentary"
+ },
+ {
+  "blocks": [
+   "5-1"
+  ],
+  "line": 253,
+  "phrase": null,
+  "toc": "5",
+  "evidence": "ཐེག་པ་བླ་ན་མེད་པ་ཉིད་ནི་འདི་ལྟར་སྒྲུབ་པ་བླ་ན་མེད་པ་དང་།",
+  "note": "opens with 'gnyis pa thun min theg pa chen po'i lam bshad pa la' and 'dang po bla med nyid ni sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "5-2"
+  ],
+  "line": 253,
+  "phrase": "སྒྲུབ་པ་བླ་ན་མེད་པ་དག་ནི་རྣམ་པ་དྲུག་སྟེ།",
+  "toc": "5.1",
+  "evidence": "སྒྲུབ་པ་དྲུག་གང་ཞེ་ན།",
+  "note": "5-1 l4-l5 and 5-2 l1-l3 are glossed as one run: the commentary states that the sgrub pa are six, adds that their object is the ten phar phyin (l5), then lists the six (dam pa, yid byed, rjes mthun, mtha' gnyis spang, khyad par can, khyad par med) which are the words of 5-2 l1-l3; no line-by-line gloss"
+ },
+ {
+  "blocks": [
+   "5-3"
+  ],
+  "line": 255,
+  "phrase": "གང་ཞེ་ན་རྒྱ་ཆེ་བ་དམ་པ་",
+  "toc": "5.1.1",
+  "evidence": "གང་ཞེ་ན་རྒྱ་ཆེ་བ་དམ་པ་འཇིག་རྟེན་གྱི་ཕུན་ཚོགས་མི་འདོད་པར་འཇིག་རྟེན་ལས་",
+  "note": "l1 = rgya che ba and yun ring ba"
+ },
+ {
+  "blocks": [
+   "5-4"
+  ],
+  "line": 257,
+  "phrase": null,
+  "toc": "5.1.1",
+  "evidence": "ཚུལ་དེ་ལྟ་བུ་དང་ལྡན་པའི་སྒྲུབ་པ་དེ་དག་ས་མཚམས་ཀྱིས་དབྱེ་ན་རྩོམ་པ་དམ་པ་",
+  "note": "l1 = rtsom pa, 'thob pa and rgyu mthun pa"
+ },
+ {
+  "blocks": [
+   "5-5"
+  ],
+  "line": 259,
+  "phrase": null,
+  "toc": "5.1.1",
+  "evidence": "མ་ཆགས་པར་གཏོང་བའི་སྦྱིན་པ་དང་།",
+  "note": "opens with 'gnyis pa la ngo bo dang byed las gnyis; dang po sbyin dang tshul khrims sogs kyis bstan te'; l1 = sbyin pa, tshul khrims, bzod pa, brtson 'grus"
+ },
+ {
+  "blocks": [
+   "5-6"
+  ],
+  "line": 261,
+  "phrase": null,
+  "toc": "5.1.1",
+  "evidence": "སྦྱིན་པས་སེམས་ཅན་ཚིམ་པར་བྱས་ཏེ་རྗེས་སུ་འཛིན་པར་བྱེད་པ་དང་།",
+  "note": "opens with 'gnyis pa las ni rjes su sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "5-7"
+  ],
+  "line": 261,
+  "phrase": "བསྔོ་བ་སོགས་ཐབས་མཁས་ཀྱིས་དགེ་རྩ་མི་ཟད་པ་ཉིད་དུ་བྱེད་པ་དང་།",
+  "toc": "5.1.1",
+  "evidence": "བསྔོ་བ་སོགས་ཐབས་མཁས་ཀྱིས་དགེ་རྩ་མི་ཟད་པ་ཉིད་དུ་བྱེད་པ་དང་། སྨོན་ལམ་",
+  "note": "l1 = thabs (mi zad) and smon lam (rtag 'jug)"
+ },
+ {
+  "blocks": [
+   "5-8"
+  ],
+  "line": 263,
+  "phrase": "ཚུལ་ཇི་ལྟར་ན་དམིགས་པ་ཟབ་ཅིང་རྒྱ་ཆེ་བའི་ཆོས་ཀྱི་དོན་དེ་དག་ལ་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ནི་དུས་རྟག་པར་ཡང་",
+  "toc": "5.1.2",
+  "evidence": "ཚུལ་ཇི་ལྟར་ན་དམིགས་པ་ཟབ་ཅིང་རྒྱ་ཆེ་བའི་ཆོས་ཀྱི་དོན་དེ་དག་ལ་བྱང་ཆུབ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-9"
+  ],
+  "line": 265,
+  "phrase": "གཉིས་པ་ལ། མདོར་བསྟན་རྒྱས་བཤད་གཉིས།",
+  "toc": "5.1.2",
+  "evidence": "ཆོས་སྤྱོད་རྣམ་པ་བཅུ་དང་ཡང་དག་པ་ལྡན་པར་ཤེས་པར་བྱ་སྟེ།",
+  "note": "l1-l2 are one sentence"
+ },
+ {
+  "blocks": [
+   "5-10"
+  ],
+  "line": 267,
+  "phrase": "ཚིག་གི་དོན་གཞན་ལ་འཆད་པ་དང་།",
+  "toc": "5.1.2",
+  "evidence": "ཚིག་གི་དོན་གཞན་ལ་འཆད་པ་དང་། བློ་ལ་བླངས་ཟིན་པ་ཁ་ཏོན་དུ་བྱེད་པ་དང་།",
+  "note": "l1 = 'chad pa and kha ton"
+ },
+ {
+  "blocks": [
+   "5-11"
+  ],
+  "line": 269,
+  "phrase": null,
+  "toc": "5.1.2",
+  "evidence": "ཐེག་པ་ཆེན་པོའི་ལམ་ནི་ཉན་ཐོས་ཀྱི་ལམ་ལས་ཁྱད་པར་འཕགས་པའི་ཕྱིར་དང་།",
+  "note": "opens with 'gnyis pa khyad par phyir dang sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "5-12"
+  ],
+  "line": 273,
+  "phrase": null,
+  "toc": "5.1.3.1",
+  "evidence": "ངོ་བོ་ཉིད་ཀྱི་གཡེང་བ་མིག་ཤེས་སོགས་ཚོགས་ལྔ་སྟེ།",
+  "note": "opens with 'gnyis pa la mi g.yeng ba zhi gnas dang ... dang po ldang dang yul la sogs kyis bstan te'; l1 = ldang and yul la 'jug pa"
+ },
+ {
+  "blocks": [
+   "5-13a"
+  ],
+  "line": 275,
+  "phrase": null,
+  "toc": "5.1.3.1",
+  "evidence": "ཡིད་ལ་བྱེད་པའི་གཡེང་བ་ནི་ཐེག་པ་ཆུང་ངུའི་སེམས་",
+  "note": "5-13 l1-l2 (the sixth distraction, theg dman yid byed, and 'blo ldan rnams kyis shes par bya') form one passage whose closing words are the l2 line; kept together"
+ },
+ {
+  "blocks": [
+   "5-13b"
+  ],
+  "line": 275,
+  "phrase": "གཉིས་པ་ལ། མདོར་བསྟན། རྒྱས་བཤད་གཉིས།",
+  "toc": "5.1.3.2",
+  "evidence": "ཐེག་པ་ཆེན་པོའི་ལྷག་མཐོང་ནི་ཇི་ལྟ་བ་དང་ཇི་སྙེད་པའི་དོན་མ་ནོར་བར་རྟོགས་པ་ཡིན་ལ།",
+  "note": "l3 (yi ge, don, yid byed) is the start of the list of ten phyin ci ma log pa in line 277"
+ },
+ {
+  "blocks": [
+   "5-14"
+  ],
+  "line": 277,
+  "phrase": "དག་མ་དག་དག་དང་། གློ་བུར་བ་དང་།",
+  "toc": "5.1.3.2",
+  "evidence": "དག་མ་དག་དག་དང་། གློ་བུར་བ་དང་།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-15"
+  ],
+  "line": 281,
+  "phrase": null,
+  "toc": "5.1.3.2.1",
+  "evidence": "དེས་ན་འདྲིས་འབྲེལ་གཉིས་ལས་བརྡ་དེ་དོན་ཡོད་པ་དང་།",
+  "note": "5-14 l4 (ma 'brel, ma 'dris) and 5-15 l1 (don yod pa, don med pa) are one sentence in which the don yod clause comes first; kept together"
+ },
+ {
+  "blocks": [
+   "5-16"
+  ],
+  "line": 281,
+  "phrase": "དེ་ལྟར་རྟོགས་པ་ནི་དོན་ལ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱ་སྟེ།",
+  "toc": "5.1.3.2.1",
+  "evidence": "དེ་ལྟར་རྟོགས་པ་ནི་དོན་ལ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱ་སྟེ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-17a"
+  ],
+  "line": 283,
+  "phrase": "དེ་ལ་དེའི་གནས་སམ་གཞི་གང་ཞེ་ན།",
+  "toc": "5.1.3.2.1",
+  "evidence": "དེ་ལ་དེའི་གནས་སམ་གཞི་གང་ཞེ་ན། གཉིས་སུ་སྣང་བའི་རྒྱུ་ཀུན་གཞིའི་རྣམ་ཤེས་",
+  "note": "5-17a (l1-l2): the basis of the mind-attention is the ground consciousness as cause"
+ },
+ {
+  "blocks": [
+   "5-17b"
+  ],
+  "line": 283,
+  "phrase": "བཞི་པ། དོན་གྱིས་མེད་དང་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "5.1.3.2.1",
+  "evidence": "རང་གི་ངོ་བོ་ཉིད་ཀྱིས་སམ་དོན་རང་གི་རང་བཞིན་གྱིས་མེད་པ་དང༌།",
+  "note": "5-17b (l3-l4)"
+ },
+ {
+  "blocks": [
+   "5-18b"
+  ],
+  "line": 283,
+  "phrase": "དེ་ལ་ནི་མི་འཕྲོ་བ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱ་སྟེ།",
+  "toc": "5.1.3.2.1",
+  "evidence": "དེ་ལ་ནི་མི་འཕྲོ་བ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱ་སྟེ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-19"
+  ],
+  "line": 285,
+  "phrase": "དེ་ལྟར་ཤེས་ན་རང་གི་མཚན་ཉིད་ལ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱའོ།",
+  "toc": "5.1.3.2.1",
+  "evidence": "དེ་ལྟར་ཤེས་ན་རང་གི་མཚན་ཉིད་ལ་ཕྱིན་ཅི་མ་ལོག་པ་ཞེས་བྱའོ། །དེ་ཡང་འཇིག་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-20"
+  ],
+  "line": 287,
+  "phrase": "ཆོས་ཐམས་ཅད་ཆོས་ཀྱི་དབྱིངས་ཀྱི་རང་བཞིན་དུ་གྱུར་པ་དེ་ཡི་ཕྱིར་",
+  "toc": "5.1.3.2.1",
+  "evidence": "ཆོས་ཐམས་ཅད་ཆོས་ཀྱི་དབྱིངས་ཀྱི་རང་བཞིན་དུ་གྱུར་པ་དེ་ཡི་ཕྱིར་ཆོས་དབྱིངས་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-21"
+  ],
+  "line": 287,
+  "phrase": "གང་ཟག་དེ་ནི་རིམ་པ་ལྟར་མ་དག་པ་དང་རྣམ་པར་དག་པ་ཞེས་བྱ་སྟེ།",
+  "toc": "5.1.3.2.1",
+  "evidence": "གང་ཟག་དེ་ནི་རིམ་པ་ལྟར་མ་དག་པ་དང་རྣམ་པར་དག་པ་ཞེས་བྱ་སྟེ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-22"
+  ],
+  "line": 289,
+  "phrase": "སླར་མ་དག་པ་དང་ཕྱིས་དག་པ་གཉིས་ནི་",
+  "toc": "5.1.3.2.1",
+  "evidence": "སླར་མ་དག་པ་དང་ཕྱིས་དག་པ་གཉིས་ནི་སྣང་ཚུལ་ཙམ་གྱི་ངོར་གློ་བུར་བྱུང་བ་སྟེ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-23"
+  ],
+  "line": 289,
+  "phrase": "འདི་ལྟར་ཆགས་སོགས་ཀུན་ཉོན་ཕྱོགས་འཕེལ་བས་སྐྲག་པ་དང་།",
+  "toc": "5.1.3.2.1",
+  "evidence": "འདི་ལྟར་ཆགས་སོགས་ཀུན་ཉོན་ཕྱོགས་འཕེལ་བས་སྐྲག་པ་དང་། དད་སོགས་རྣམ་བྱང་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-24"
+  ],
+  "line": 291,
+  "phrase": null,
+  "toc": "5.1.3.2.1.4",
+  "evidence": "ཕྱིན་ཅི་མ་ལོག་པ་དེ་བཅུའི་སྡོམ་མམ་ལུས་མདོར་བསྟན་པ་དང༌།",
+  "note": "5-23 l3-l4 and 5-24 l1 are glossed as one run: the long passage (lines 291-302) on the dmigs pa, rnam par mi rtog pa, brgal ba and lan, with the quotation of the four lines (297-300), then the gloss 'gang la 'khrul, gang zhig, gang las, ma 'khrul, gang la, 'khrul ba'i 'bras bu' in line 302; opens with 'gang la gang zhig sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "5-25",
+   "5-26"
+  ],
+  "line": 306,
+  "phrase": null,
+  "toc": "5.1.3.2.1",
+  "evidence": "དེ་ལྟ་བུའི་ཕྱིན་ཅི་མ་ལོག་པ་བཅུ་པོ་དེ་ལ་རྡོ་རྗེའི་ཚིག་བཅུ་ཞེས་བྱ་སྟེ།",
+  "note": "5-24 l3 to 5-26 l2 are glossed only as one list of the ten rdo rje'i tshig in root order (yod med, phyin ci ma log, gnas, sgyu ma, rnam mi rtog, rang bzhin 'od gsal, kun nyon rnam byang, nam mkha', 'grib med, lhag med) with the closing sentence; no separate gloss per line"
+ },
+ {
+  "blocks": [
+   "5-27"
+  ],
+  "line": 310,
+  "phrase": "གང་ཟག་དང་ཆོས་ལ་དེའི་ངོ་བོ་ཉིད་ཡོད་པར་སྒྲོ་འདོགས་པ་དང་།",
+  "toc": "5.1.4",
+  "evidence": "གང་ཟག་དང་ཆོས་ལ་དེའི་ངོ་བོ་ཉིད་ཡོད་པར་སྒྲོ་འདོགས་པ་དང་། ཐ་སྙད་སྣང་ཙམ་",
+  "note": "l1-l2 (sgro 'dogs and skur 'debs, two each) are glossed in one sentence; the antidotes follow in line 312"
+ },
+ {
+  "blocks": [
+   "5-28"
+  ],
+  "line": 314,
+  "phrase": "ཡང་གཟུང་འཛིན་གཉིས་ཀྱི་མཐའ་དང་།",
+  "toc": "5.1.4",
+  "evidence": "ཡང་གཟུང་འཛིན་གཉིས་ཀྱི་མཐའ་དང་། ཀུན་ཉོན་དང་རྣམ་བྱང་གཉིས་ཀྱི་མཐའ་སྟེ་",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "5-29"
+  ],
+  "line": 320,
+  "phrase": "གཉིས་པ་དངོས་ཡོད་དངོས་མེད་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "toc": "5.1.4",
+  "evidence": "དངོས་པོ་ཡོད་པར་རྣམ་པར་རྟོག་པ་ཡང་མཐའ་ཡིན་ལ།",
+  "note": "l1 = dngos yod, dngos med and zhi bya"
+ },
+ {
+  "blocks": [
+   "5-30"
+  ],
+  "line": 332,
+  "phrase": null,
+  "toc": "5.1.4",
+  "evidence": "སྐྱེས་ཀྱང་སྤང་བྱ་དེ་མ་ཐག་ཏུ་འགག་མི་ནུས་པས་",
+  "note": "l1 = skye ba med and mnyam pa'i dus; the lamp simile runs on to line 334"
+ },
+ {
+  "blocks": [
+   "5-31"
+  ],
+  "line": 338,
+  "phrase": null,
+  "toc": "5.2",
+  "evidence": "ད་ནི་གཉིས་པ་དམིགས་པ་བླ་ན་མེད་པ་ནི། རྣམ་པར་བཞག་དང་སོགས་ཀྱིས་བསྟན་ཏེ།",
+  "note": "opens with 'gnyis pa dmigs pa bla na med pa ni rnam par bzhag dang sogs kyis bstan te'; l1 = rnam par bzhag and de bzhin dbyings (the first two of the four dmigs pa by essence)"
+ },
+ {
+  "blocks": [
+   "5-32"
+  ],
+  "line": 342,
+  "phrase": "ས་བདུན་པ་དེ་ཉིད་ལ་མདོ་སྡེ་ལ་སོགས་པའི་",
+  "toc": "5.2",
+  "evidence": "ས་བདུན་པ་དེ་ཉིད་ལ་མདོ་སྡེ་ལ་སོགས་པའི་ཆོས་ཀུན་ཁོང་དུ་ཆུད་ཅིང་སྲིད་ཞིའི་",
+  "note": "l1 = rnam par rtog and rnal 'dug (seventh and eighth stage)"
+ },
+ {
+  "blocks": [
+   "5-33"
+  ],
+  "line": 359,
+  "phrase": "ས་དང་པོར་འཇིག་རྟེན་ལས་འདས་པ་ཡང་དག་པའི་ཆོས་འཕགས་ལམ་བསྐྱེད་པ་",
+  "toc": "5.3",
+  "evidence": "ས་དང་པོར་འཇིག་རྟེན་ལས་འདས་པ་ཡང་དག་པའི་ཆོས་འཕགས་ལམ་བསྐྱེད་པ་སྐྱོན་མེད་",
+  "note": "l1 = yang dag skyed and 'phel ba"
+ },
+ {
+  "blocks": [
+   "5-34"
+  ],
+  "line": 363,
+  "phrase": null,
+  "toc": "5.4",
+  "evidence": "མཐའ་དང་བྲལ་བའི་དབུས་གང་ཡིན་པ་དབུ་མའི་ལམ་སྟོན་པས་ན།",
+  "note": "opens with 'bzhi pa mjug gi don la ...' and 'dang po dbus rnam 'byed pa'i sogs kyis bstan te'"
+ },
+ {
+  "blocks": [
+   "5-a"
+  ],
+  "line": 363,
+  "phrase": "བསྟན་བཅོས་དབུས་མཐའ་རྣམ་འབྱེད་ཀྱི་ཐེག་པ་བླ་ན་མེད་པའི་ལེའུའི་འགྲེལ་པའི་སྐབས་སོ།",
+  "toc": "",
+  "evidence": "ཐེག་པ་བླ་ན་མེད་པའི་ལེའུའི་འགྲེལ་པའི་སྐབས་སོ།",
+  "note": "chapter-end formula of the commentary"
+ },
+ {
+  "blocks": [
+   "a-1"
+  ],
+  "line": 365,
+  "phrase": null,
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ཞེས་བྱ་བའི་ཚིག་ལེའུར་བྱས་པ་འཕགས་པ་བྱམས་པས་མཛད་པ་རྫོགས་སོ།",
+  "note": "quoted in full after the heading ཞེས་པ་མཛད་བྱང་ནི། (the sentence opens with གཉིས་པ་མཛད་བྱང་ནི།)"
+ },
+ {
+  "blocks": [
+   "b-1"
+  ],
+  "line": 367,
+  "phrase": "འགྱུར་བྱང་ནི།",
+  "toc": "",
+  "evidence": "རྒྱ་གར་གྱི་མཁན་པོ་ཛཱི་ན་མི་ཏྲ་དང་།",
+  "note": "translator colophon quoted after འགྱུར་བྱང་ནི།"
+ }
+]
