@@ -1,0 +1,1293 @@
+[
+ {
+  "blocks": [
+   "0-1"
+  ],
+  "line": 1,
+  "phrase": null,
+  "toc": "",
+  "evidence": "༄༅། །དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ་བཞུགས་སོ། །",
+  "note": "Commentary's own title line: it embeds the root title but wraps it (dbus dang mtha' rnam par 'byed pa'i tshig le'ur byas pa zhes bya ba'i mchan 'grel bzhugs so). Not verbatim; only a near-quote of root 0-1 (... tshig le'ur byas pa bzhugs so)."
+ },
+ {
+  "blocks": [
+   "0-2"
+  ],
+  "line": 3,
+  "phrase": null,
+  "toc": "",
+  "evidence": "རྒྱ་གར་སྐད་དུ། མདྷྱཱནྟ་བི་བྷཾ་ག་ཀཱ་རི་ཀཱ། བོད་སྐད་དུ། དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།",
+  "note": "Near-verbatim quotation of the root's Sanskrit and Tibetan title; spelling variant of the Sanskrit (མདྷྱཱནྟ vs root མ་དྷྱཱནྟ), otherwise identical."
+ },
+ {
+  "blocks": [
+   "0-3"
+  ],
+  "line": 3,
+  "phrase": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ",
+  "toc": "",
+  "evidence": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ།",
+  "note": "Verbatim quotation of the homage; follows 0-2 in the same line."
+ },
+ {
+  "blocks": [
+   "1-1"
+  ],
+  "line": 5,
+  "phrase": null,
+  "toc": "",
+  "evidence": "ཐོག་མ་ཁོ་ནར་བསྟན་བཅོས་ཀྱི་ལུས་རྣམ་པར་བཞག་པ་ནི",
+  "note": "unit 1.1.1–1.1.4; Whole stanza kept as one unit: one enumerating sentence (body of the treatise = characteristic, obscuration, reality, antidotes, cultivation, its basis, result, unsurpassed vehicle) that echoes the four lines in order without glossing any separately."
+ },
+ {
+  "blocks": [
+   "1-2"
+  ],
+  "line": 5,
+  "phrase": "མཚན་ཉིད་ལས་བརྩམས་ཏེ་བཤད་པ་ནི",
+  "toc": "1.1.1",
+  "evidence": "མཚན་ཉིད་ལས་བརྩམས་ཏེ་བཤད་པ་ནི་ཡང་དག་པ་མ་ཡིན་པའ",
+  "note": "unit 1.2.1–1.2.1; Opens with the announcement that the explanation starts from the characteristic (toc node 1)."
+ },
+ {
+  "blocks": [
+   "1-3"
+  ],
+  "line": 7,
+  "phrase": null,
+  "toc": "1.1",
+  "evidence": "སྟོང་པ་ཉིད་དང་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ",
+  "note": "unit 1.3.1–1.3.1"
+ },
+ {
+  "blocks": [
+   "1-4"
+  ],
+  "line": 9,
+  "phrase": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་རང་གི",
+  "toc": "1.1.3",
+  "evidence": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་རང་གི་མཚན་ཉིད",
+  "note": "unit 1.4.1–1.4.2; Lines 1-2 together: the appearing as object/sentient being/self/consciousness is one run ending in the six consciousnesses; not separable."
+ },
+ {
+  "blocks": [
+   "1-5"
+  ],
+  "line": 9,
+  "phrase": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ནི་དེ་ལྟར་སྣང་བ",
+  "toc": "1.1.3",
+  "evidence": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ནི་དེ་ལྟར་",
+  "note": "unit 1.5.1–1.5.2; Line 1 is only the subject of line 2's predicate in the commentary (one clause)."
+ },
+ {
+  "blocks": [
+   "1-6"
+  ],
+  "line": 11,
+  "phrase": "ངོ་བོ་ཉིད་གསུམ་དུ་ཇི་ལྟར",
+  "toc": "1.1.4",
+  "evidence": "ངོ་བོ་ཉིད་གསུམ་དུ་ཇི་ལྟར་བསྡུ་བབར་འགྱུར་བའི་བ",
+  "note": "unit 1.6.1–1.6.2; The three natures are named in one list (lines 1-2)."
+ },
+ {
+  "blocks": [
+   "1-7"
+  ],
+  "line": 13,
+  "phrase": null,
+  "toc": "1.1.5",
+  "evidence": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པ་ཀུན་ཏུ་རྟོག་པ་དེ་ཉིད་ཀྱི",
+  "note": "unit 1.7.1–1.7.2; First half of the 'entry into non-existence' (external object not apprehended)."
+ },
+ {
+  "blocks": [
+   "1-8"
+  ],
+  "line": 13,
+  "phrase": "དམིགས་བྱའི་དོན་མེད་པ་དེ་ཡི་ཕྱིར་ན",
+  "toc": "1.1.5",
+  "evidence": "དམིགས་བྱའི་དོན་མེད་པ་དེ་ཡི་ཕྱིར་ན་དམིགས་པའི་བ",
+  "note": "unit 1.8.1–1.8.2"
+ },
+ {
+  "blocks": [
+   "1-9"
+  ],
+  "line": 15,
+  "phrase": null,
+  "toc": "1.1.6",
+  "evidence": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པའི་དབྱེ་བའི་མཚ",
+  "note": "unit 1.9.1–1.9.2; First sentence: imagination of the unreal is included in mind and mental factors of the three realms."
+ },
+ {
+  "blocks": [
+   "1-10"
+  ],
+  "line": 15,
+  "phrase": "འཇུག་པའི་མཚན་ཉིད་ཀྱང་གཅིག་ཀུན་གཞིའི",
+  "toc": "1.1.8",
+  "evidence": "འཇུག་པའི་མཚན་ཉིད་ཀྱང་གཅིག་ཀུན་གཞིའི་རྣམ་པར་ཤེ",
+  "note": "unit 1.10.1–1.10.1"
+ },
+ {
+  "blocks": [
+   "1-11"
+  ],
+  "line": 17,
+  "phrase": null,
+  "toc": "1.1.9",
+  "evidence": "ཀུན་ནས་ཉོན་མོངས་པའི་མཚན་ཉིད་ནི་མ་རིག་པས་ཡང་དག",
+  "note": "unit 1.11.1–1.11.1; Reasons 1-2 of the eleven (ignorance obscures; formations sow)."
+ },
+ {
+  "blocks": [
+   "1-12"
+  ],
+  "line": 17,
+  "phrase": "ལེན་པས་རྣམ་པར་ཤེས་པ་སྐྱེ་བ་དང་མཐུན",
+  "toc": "1.1.9",
+  "evidence": "ལེན་པས་རྣམ་པར་ཤེས་པ་སྐྱེ་བ་དང་མཐུན་པར་འདོད་པ་",
+  "note": "unit 1.12.1–1.12.1; Reasons 9-10 (grasping; becoming)."
+ },
+ {
+  "blocks": [
+   "1-13"
+  ],
+  "line": 21,
+  "phrase": "ད་ནི་སྟོང་པ་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་བ་དེ་སྟོན་ཏེ",
+  "toc": "1.2",
+  "evidence": "ད་ནི་སྟོང་པ་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་བ་དེ་སྟོན་ཏེ",
+  "note": "unit 1.13.1–1.13.2; Announcing sentence; lines 1-2 are then quoted verbatim on lines 23-24 (the embed sits before the announcement, not before the quotation)."
+ },
+ {
+  "blocks": [
+   "1-14"
+  ],
+  "line": 26,
+  "phrase": "མཚན་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན",
+  "toc": "1.2.1",
+  "evidence": "མཚན་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གཟུང་འཛིན་གཉིས་",
+  "note": "unit 1.14.1–1.14.2"
+ },
+ {
+  "blocks": [
+   "1-15"
+  ],
+  "line": 28,
+  "phrase": null,
+  "toc": "1.2.2",
+  "evidence": "རྣམ་གྲངས་ཇི་ལྟར་རིག་པར་བྱ་ཞེ་ན། སྟོང་པ་ཉིད་ནི",
+  "note": "unit 1.15.1–1.15.1; Question plus verbatim quotation of the line."
+ },
+ {
+  "blocks": [
+   "1-16"
+  ],
+  "line": 28,
+  "phrase": "རྣམ་གྲངས་ཀྱི་དོན་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན",
+  "toc": "1.2.3",
+  "evidence": "རྣམ་གྲངས་ཀྱི་དོན་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གཞན་མི",
+  "note": "unit 1.16.1–1.16.1; Covers both items of the line (gzhan min, phyin ci log ma yin)."
+ },
+ {
+  "blocks": [
+   "1-17"
+  ],
+  "line": 30,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "སྟོང་པ་ཉིད་ཀྱི་རབ་ཏུ་དབྱེ་བ་ཇི་ལྟར་ཤེས་པར་བྱ་",
+  "note": "unit 1.17.1–1.17.1"
+ },
+ {
+  "blocks": [
+   "1-18"
+  ],
+  "line": 32,
+  "phrase": null,
+  "toc": "1.2.4",
+  "evidence": "གཞན་ཡང་སྟོང་པ་ཉིད་བཅུ་དྲུག་པོ་འདི་དག་དབྱེ་བ་ཡ",
+  "note": "unit 1.18.1–1.18.1; Opening sentence on the sixteen emptinesses frames 1-18 onward."
+ },
+ {
+  "blocks": [
+   "1-19"
+  ],
+  "line": 32,
+  "phrase": "འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དགེ་བ་གཉིས",
+  "toc": "1.2.4",
+  "evidence": "འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དགེ་བ་གཉིས་ཐོབ་པར་",
+  "note": "unit 1.19.1–1.19.1"
+ },
+ {
+  "blocks": [
+   "1-20"
+  ],
+  "line": 34,
+  "phrase": "རང་བཞིན་དུ་གནས་པ་ནི་རང་བཞིན་ཏེ",
+  "toc": "1.2.4",
+  "evidence": "རང་བཞིན་དུ་གནས་པ་ནི་རང་བཞིན་ཏེ་དེའི་སྟོང་པ་ཉི",
+  "note": "unit 1.20.1–1.20.1"
+ },
+ {
+  "blocks": [
+   "1-21"
+  ],
+  "line": 34,
+  "phrase": "གང་ཟག་དང་ནི་ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ",
+  "toc": "1.2.4",
+  "evidence": "གང་ཟག་དང་ནི་ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ་མེད་པ",
+  "note": "unit 1.21.1–1.21.2"
+ },
+ {
+  "blocks": [
+   "1-22"
+  ],
+  "line": 36,
+  "phrase": null,
+  "toc": "1.2.5",
+  "evidence": "སྒྲུབ་པ་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གལ་ཏེ་གཉེན་པོ་མ",
+  "note": "unit 1.22.1–1.22.2; First condition and its consequence in one sentence."
+ },
+ {
+  "blocks": [
+   "1-23"
+  ],
+  "line": 36,
+  "phrase": "དེ་ལྟ་ན་སེམས་ནི་རང་བཞིན་གྱིས་འོད་གསལ་བས",
+  "toc": "1.2.5",
+  "evidence": "དེ་ལྟ་ན་སེམས་ནི་རང་བཞིན་གྱིས་འོད་གསལ་བས་ཉོན་མ",
+  "note": "unit 1.23.1–1.23.1"
+ },
+ {
+  "blocks": [
+   "1-a"
+  ],
+  "line": 38,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་དང་པོའོ",
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་དང་པོའོ།།",
+  "note": "Verbatim closing formula of chapter 1, last sentence of line 38 (after the recap of the chapter)."
+ },
+ {
+  "blocks": [
+   "2-1"
+  ],
+  "line": 40,
+  "phrase": null,
+  "toc": "2.1",
+  "evidence": "ཁྱབ་པ་ནི་བྱང་ཆུབ་སེམས་དཔའི་རིགས་ཅན",
+  "note": "unit 2.1.1–2.1.1; Three items (ཁྱབ, ཉི་ཚེ, ལྷག་པ) taken in order."
+ },
+ {
+  "blocks": [
+   "2-2"
+  ],
+  "line": 42,
+  "phrase": "དེ་དག་ཀྱང་ཀུན་ཏུ་སྦྱོར་བ་རྣམས་སྒྲིབ་པ་ཡིན་ནོ",
+  "toc": "2.6",
+  "evidence": "ཀུན་ཏུ་སྦྱོར་བ་རྣམས་སྒྲིབ་པ་ཡིན་ནོ",
+  "note": "unit 2.2.1–2.2.1"
+ },
+ {
+  "blocks": [
+   "2-3"
+  ],
+  "line": 42,
+  "phrase": "ལྟ་བའི་ཀུན་ཏུ་སྦྱོར་བ་ནི་འགོག་པའི",
+  "toc": "2.6",
+  "evidence": "འགོག་པའི་བདེན་པ་ཡོངས་སུ་ཤེས་པ་ལ་སྒྲིབ",
+  "note": "unit 2.3.1–2.3.1; One verse line, three items (འགོག, ལམ, དཀོན་མཆོག) in order."
+ },
+ {
+  "blocks": [
+   "2-4"
+  ],
+  "line": 44,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "དགེ་བ་ལ་སྦྱོར་བ་མེད་པ་དང་སྐྱེ་མཆེད་མིན་པ",
+  "note": "unit 2.4.1–2.4.1; Unit opens at the line start, which is the lead-in question for the whole list of ten."
+ },
+ {
+  "blocks": [
+   "2-5"
+  ],
+  "line": 44,
+  "phrase": "རིགས་དང་མི་ལྡན་པ་དང་དགེ་བའི་བཤེས་གཉེན",
+  "toc": "2.7",
+  "evidence": "དགེ་བའི་བཤེས་གཉེན་དང་མི་ལྡན་པ",
+  "note": "unit 2.5.1–2.5.1"
+ },
+ {
+  "blocks": [
+   "2-6"
+  ],
+  "line": 44,
+  "phrase": "རང་གི་གནས་ངན་ལེན་དང་ཉོན་མོངས་པ་དང་ལས་དང",
+  "toc": "2.7",
+  "evidence": "རང་གི་གནས་ངན་ལེན་དང་ཉོན་མོངས་པ་དང་ལས་དང་རྣམ་སྨིན་གྱི་སྒྲིབ་པ་གསུམ",
+  "note": "unit 2.6.1–2.6.1"
+ },
+ {
+  "blocks": [
+   "2-7"
+  ],
+  "line": 44,
+  "phrase": "བླ་ན་མེད་པ་རྫོགས་པའི་བྱང་ཆུབ་ཏུ་ཡོངས་སུ་མི་བསྔོ་བར",
+  "toc": "2.7",
+  "evidence": "སྲིད་པ་ལ་ཆགས་པ་དང་ལོངས་སྤྱོད་ལ་ཆགས་པ",
+  "note": "unit 2.7.1–2.7.1"
+ },
+ {
+  "blocks": [
+   "2-8"
+  ],
+  "line": 44,
+  "phrase": "དམ་པའི་ཆོས་ལ་ཆེད་ཆེར་མི་འཛིན་པ",
+  "toc": "2.7",
+  "evidence": "དམ་པའི་ཆོས་ལ་ཆེད་ཆེར་མི་འཛིན་པ",
+  "note": "unit 2.8.1–2.8.1"
+ },
+ {
+  "blocks": [
+   "2-9"
+  ],
+  "line": 46,
+  "phrase": null,
+  "toc": "2.7",
+  "evidence": "བྱང་ཆུབ་ཀྱི་རྒྱུར་གྱུར་པའི་དགེ་བ་དང་བྱང་ཆུབ",
+  "note": "unit 2.9.1–2.9.1"
+ },
+ {
+  "blocks": [
+   "2-10"
+  ],
+  "line": 46,
+  "phrase": "དགེ་སོགས་འདི་དག་གང་ལ་སྒྲིབ་པ",
+  "toc": "2.7",
+  "evidence": "སྒྲིབ་པ་གསུམ་གསུམ་དག་ཏུ་ཤེས་པར་བྱའོ",
+  "note": "unit 2.10.1–2.10.2; The two lines form one sentence that the commentary treats as a whole (question plus answer: three obstacles for each of the ten)."
+ },
+ {
+  "blocks": [
+   "2-11"
+  ],
+  "line": 48,
+  "phrase": "འགྱུར་བའི་བྱེད་རྒྱུ་ནི་དཔེར་ན་བཙོ་བ",
+  "toc": "2.7.1",
+  "evidence": "འབྲལ་བའི་བྱེད་རྒྱུ་ནི་དཔེར་ན་བརྔ་བར་བྱ་བ",
+  "note": "unit 2.11.1–2.11.1; One verse line, three causes (འགྱུར, འབྲལ, གཞན་དུ) in order."
+ },
+ {
+  "blocks": [
+   "2-12"
+  ],
+  "line": 48,
+  "phrase": "ཐོར་བ་དང་བཟོ་ཤེས་པ",
+  "toc": "2.7.1",
+  "evidence": "ཐོར་བ་དང་བཟོ་ཤེས་པ་དང་དུ་བ་དང",
+  "note": "unit 2.12.1–2.12.1"
+ },
+ {
+  "blocks": [
+   "2-13"
+  ],
+  "line": 52,
+  "phrase": "དེ་ཡང་བྱང་ཆུབ་ཀྱི་ཕྱོགས་ཀྱི་ཆོས་རྣམས",
+  "toc": "2.8",
+  "evidence": "གཞི་ལ་མི་མཁས་པས་དྲན་པ་ཉེ་བར་བཞག་པ་རྣམས་ལ་སྒྲིབ་པ",
+  "note": "unit 2.13.1–2.13.1; One verse line, two items (གཞི་ལ་མི་མཁས, ལེ་ལོ) in order."
+ },
+ {
+  "blocks": [
+   "2-14"
+  ],
+  "line": 54,
+  "phrase": null,
+  "toc": "2.9",
+  "evidence": "སྦྱིན་པའི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་འབྲས་བུ་ཕྱུག་པོ་དང་ནི་ཚུལ་ཁྲིམས་ཀྱི་འབྲས་བུ་བདེ་འགྲོ",
+  "note": "unit 2.14.1–2.14.1"
+ },
+ {
+  "blocks": [
+   "2-15"
+  ],
+  "line": 54,
+  "phrase": "ཤེས་རབ་ཀྱི་འབྲས་བུ་རྣམ་པར་གྲོལ་བར",
+  "toc": "2.9",
+  "evidence": "རྣམ་པར་གྲོལ་བར་བྱེད་པ་དང་ཐབས་ཀྱི་འབྲས་བུ་སྦྱིན་སོགས་མི་ཟད་པ",
+  "note": "unit 2.15.1–2.15.1"
+ },
+ {
+  "blocks": [
+   "2-16"
+  ],
+  "line": 56,
+  "phrase": null,
+  "toc": "2.10.1",
+  "evidence": "ས་དང་པོ་ལ་ནི་ཆོས་དབྱིངས་ཀུན་ཏུ་འགྲོ་བའི་དོན་ཏུ་རྟོགས",
+  "note": "unit 2.16.1–2.16.1; One verse line covers the first and second bhūmi (ཀུན་དུ་འགྲོ་དོན་ + མཆོག་གི་དོན), glossed in order; kept as one unit."
+ },
+ {
+  "blocks": [
+   "2-17"
+  ],
+  "line": 58,
+  "phrase": "དྲུག་པ་ལ་ཆོས་དབྱིངས་ཀུན་ནས",
+  "toc": "2.10.6",
+  "evidence": "ཆོས་དབྱིངས་ཀུན་ནས་ཉོན་མོངས་པ་དང་རྣམ་པར་དག་པ་མིན་པའི་དོན་དུ་རྟོགས",
+  "note": "unit 2.17.1–2.17.1"
+ },
+ {
+  "blocks": [
+   "2-18"
+  ],
+  "line": 58,
+  "phrase": "དེ་ལྟ་བས་ན་ཆོས་ཀྱི་དབྱིངས་ལ",
+  "toc": "2.10",
+  "evidence": "ཆོས་ཀྱི་དབྱིངས་ལ་མ་རིག་པ་ཉོན་མོངས་པ་ཅན་མིན་པའི་སྒྲིབ་པ་བཅུ་ཡོད་པ",
+  "note": "unit 2.18.1–2.18.2; Near-verbatim restatement in one sentence; no word-level gloss. Split after the first clause."
+ },
+ {
+  "blocks": [
+   "2-19"
+  ],
+  "line": 60,
+  "phrase": null,
+  "toc": "2.11",
+  "evidence": "ཉོན་མོངས་པ་ཡི་སྒྲིབ་པ་དང་། ཤེས་བྱའི་སྒྲིབ་པ་ཉིད་དུ་བསྟན",
+  "note": "unit 2.19.1–2.19.2; Quoted verbatim in one clause with interpolation; the pair is taken together."
+ },
+ {
+  "blocks": [
+   "2-a"
+  ],
+  "line": 60,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། སྒྲིབ་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་གཉིས་པའོ།",
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། སྒྲིབ་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་གཉིས་པའོ།",
+  "note": "Verbatim closing formula of the chapter (same wording as root ^2-a), not a paraphrase."
+ },
+ {
+  "blocks": [
+   "3-1"
+  ],
+  "line": 62,
+  "phrase": null,
+  "toc": "3.1",
+  "evidence": "དེ་ཁོ་ན་ཉིད་ཀྱི་དབང་དུ་མཛད་ནས་རྩ་བའི་དེ་ཁོ་ན་ཉིད་དང་མཚན་ཉིད་ཀྱི་དེ་ཁོ",
+  "note": "unit 3.1.1–3.1.1; Announcement list of the chapter's ten topics (also 3.2.x); each clause of this sentence glossed separately."
+ },
+ {
+  "blocks": [
+   "3-2"
+  ],
+  "line": 62,
+  "phrase": "གྲགས་པའི་དེ་ཁོ་ན་ཉིད་དང་རྣམ་པར་དག་པའི་སྤྱོད་ཡུལ་གྱི་དེ་ཁོ་ན་ཉིད་དང་",
+  "toc": "3.6",
+  "evidence": "གྲགས་པའི་དེ་ཁོ་ན་ཉིད་དང་རྣམ་པར་དག་པའི་སྤྱོད་ཡུལ་གྱི་དེ་ཁོ་ན་ཉིད་དང",
+  "note": "unit 3.2.1–3.2.1; Line holds two topics (grags pa / rnam dag spyod yul = TOC 3.6 and 3.7); the commentary names both in one clause; kept as one unit."
+ },
+ {
+  "blocks": [
+   "3-3"
+  ],
+  "line": 64,
+  "phrase": "དེ་ལ་རྩ་བའི་དེ་ཁོ་ན་ཉིད་ངོ་བོ་ཉིད་གསུམ་སྟེ་",
+  "toc": "3.1",
+  "evidence": "དེ་ལ་རྩ་བའི་དེ་ཁོ་ན་ཉིད་ངོ་བོ་ཉིད་གསུམ་སྟེ",
+  "note": "unit 3.3.1–3.3.1"
+ },
+ {
+  "blocks": [
+   "3-4"
+  ],
+  "line": 66,
+  "phrase": null,
+  "toc": "3.2",
+  "evidence": "མཚན་ཉིད་ནི་དེ་ཁོ་ན་ཉིད་གང་ཞེ་ན་འདི་ལ་གང་ཤེས་ནས་ཆོས་དང་གང་ཟག་གཉིས་ལ",
+  "note": "unit 3.4.1–3.4.1"
+ },
+ {
+  "blocks": [
+   "3-5"
+  ],
+  "line": 66,
+  "phrase": "གང་ཤེས་ནས་ནི་མི་འབྱུང་བ་དེ་ཡོངས་སུ་གྲུབ་པའི་",
+  "toc": "3.2",
+  "evidence": "གང་ཤེས་ནས་ནི་མི་འབྱུང་བ་དེ་ཡོངས་སུ་གྲུབ་པའི",
+  "note": "unit 3.5.1–3.5.2; The refrain 'gang shes nas ... mi 'byung ba, de ... mtshan nyid' is repeated for each of the three natures in the commentary; only the third occurrence continues in root order, so the unit sits there; the closing sentence 'rtsa ba'i de kho na la phyin ci ma log pa ...' is inside it."
+ },
+ {
+  "blocks": [
+   "3-6"
+  ],
+  "line": 66,
+  "phrase": "དྲི་མ་དང་བཅས་ཤིང་དྲི་མ་མེད་པའི་དོན་ཏེ་",
+  "toc": "3.3",
+  "evidence": "དྲི་མ་དང་བཅས་ཤིང་དྲི་མ་མེད་པའི་དོན་ཏེ",
+  "note": "unit 3.6.1–3.6.1"
+ },
+ {
+  "blocks": [
+   "3-7"
+  ],
+  "line": 68,
+  "phrase": "ཡང་སྟོང་པ་ཉིད་གསུམ་ནི་",
+  "toc": "3.3",
+  "evidence": "ཡང་སྟོང་པ་ཉིད་གསུམ་ནི",
+  "note": "unit 3.7.1–3.7.1; Line 1 (dngos med, dngos ma yin) glossed by the first two natures in one run."
+ },
+ {
+  "blocks": [
+   "3-8"
+  ],
+  "line": 70,
+  "phrase": "ཡོངས་སུ་གྲུབ་པ་ནི་ངོ་བོ་ཉིད་ཀྱིས་བདག་མེད་པས་",
+  "toc": "3.3",
+  "evidence": "ཡོངས་སུ་གྲུབ་པ་ནི་ངོ་བོ་ཉིད་ཀྱིས་བདག་མེད་པས",
+  "note": "unit 3.8.1–3.8.1"
+ },
+ {
+  "blocks": [
+   "3-9"
+  ],
+  "line": 74,
+  "phrase": null,
+  "toc": "3.4",
+  "evidence": "འགོག་པ་རྣམ་པ་གསུམ་གྱིས་འགོག་པའི་བདེན་པ་སྟེ་ངོ་བོ་ཉིད་ཀྱིས་མ་སྐྱེ་བ་དང",
+  "note": "unit 3.9.1–3.9.1"
+ },
+ {
+  "blocks": [
+   "3-10"
+  ],
+  "line": 74,
+  "phrase": "ལམ་གྱི་བདེན་པ་ཡང་དག་པར་བཤད་དོ",
+  "toc": "3.4",
+  "evidence": "ལམ་གྱི་བདེན་པ་ཡང་དག་པར་བཤད་དོ",
+  "note": "unit 3.10.1–3.10.1"
+ },
+ {
+  "blocks": [
+   "3-11"
+  ],
+  "line": 76,
+  "phrase": "དེ་ལ་དམིགས་པ་དོན་དམ་ནི་",
+  "toc": "3.5",
+  "evidence": "དེ་ལ་དམིགས་པ་དོན་དམ་ནི",
+  "note": "unit 3.11.1–3.11.1; Glosses don / thob / sgrub (dmigs pa, thob pa, sgrub pa don dam)."
+ },
+ {
+  "blocks": [
+   "3-12"
+  ],
+  "line": 78,
+  "phrase": null,
+  "toc": "3.6",
+  "evidence": "གྲགས་པའི་དེ་ཁོ་ན་ཉིད་རྩ་བའི་དེ་ཁོ་ན་ལ་བློ་ཇི་ལྟར་བཞག་ཅེ་ན། ཀུན་བརྟགས",
+  "note": "unit 3.12.1–3.12.1"
+ },
+ {
+  "blocks": [
+   "3-13"
+  ],
+  "line": 80,
+  "phrase": null,
+  "toc": "3.8",
+  "evidence": "བསྡུ་བའི་དེ་ཁོ་ན་རྩ་བའི་དེ་ཁོ་ནར་ཇི་ལྟར་རིག་པར་བྱ་ཞེ་ན། དངོས་པོ་ལྔ་ལས",
+  "note": "unit 3.13.1–3.13.1"
+ },
+ {
+  "blocks": [
+   "3-14"
+  ],
+  "line": 80,
+  "phrase": "རབ་ཏུ་དབྱེ་བའི་དེ་ཁོ་ན་ཉིད་རྩ་བའི་དེ་ཁོ་ནར་",
+  "toc": "3.9",
+  "evidence": "རབ་ཏུ་དབྱེ་བའི་དེ་ཁོ་ན་ཉིད་རྩ་བའི་དེ་ཁོ་ནར",
+  "note": "unit 3.14.1–3.14.1"
+ },
+ {
+  "blocks": [
+   "3-15"
+  ],
+  "line": 82,
+  "phrase": null,
+  "toc": "3.10",
+  "evidence": "མཁས་པའི་དེ་ཁོ་ན་ཉིད་བཅུ་ཕུང་པོ་སོགས་ལ་བདག་ཏུ་ལྟ་བ་རྣམ་པ་བཅུའི་གཉེན་པོ",
+  "note": "unit 3.15.1–3.15.1"
+ },
+ {
+  "blocks": [
+   "3-16"
+  ],
+  "line": 82,
+  "phrase": "རྣལ་འབྱོར་ཅན་དུ་འཛིན་པ་དང་",
+  "toc": "3.10",
+  "evidence": "རྣལ་འབྱོར་ཅན་དུ་འཛིན་པ་དང",
+  "note": "unit 3.16.1–3.16.1"
+ },
+ {
+  "blocks": [
+   "3-17"
+  ],
+  "line": 84,
+  "phrase": null,
+  "toc": "3.10.1",
+  "evidence": "ཇི་ལྟར་བདག་ཏུ་ལྟ་བ་རྣམ་པ་བཅུའི་གཉེན་པོར་ཕུང་པོ་སོགས་ལ་མཁས་པ་འདི་བཤད་ན",
+  "note": "unit 3.17.1–3.17.1; Starts at the opening sentence that introduces the aggregates' three senses; 'du ma'i don' glosses line 1."
+ },
+ {
+  "blocks": [
+   "3-18"
+  ],
+  "line": 84,
+  "phrase": "སྐྱེ་མཆེད་ལས་ནང་གི་སྐྱེ་མཆེད་དག་ནི་",
+  "toc": "3.10.3",
+  "evidence": "སྐྱེ་མཆེད་ལས་ནང་གི་སྐྱེ་མཆེད་དག་ནི",
+  "note": "unit 3.18.1–3.18.2; Kept whole: 'nyer spyod' and the 'door of arising of consciousness' are said of the inner and outer sources in one sentence, so lines 1-2 are interleaved."
+ },
+ {
+  "blocks": [
+   "3-19"
+  ],
+  "line": 86,
+  "phrase": null,
+  "toc": "3.10.5",
+  "evidence": "གནས་དང་གནས་མ་ཡིན་པ་ནི་གཞན་གྱི་དབང་རྣམ་པ་བདུན་གྱིས་རིག་པ་བྱ་སྟེ་མི",
+  "note": "unit 3.19.1–3.19.1; Opens the seven 'gzhan dbang' of gnas / gnas ma yin pa; line 1 holds mi 'dod, 'dod, rnam dag."
+ },
+ {
+  "blocks": [
+   "3-20"
+  ],
+  "line": 88,
+  "phrase": null,
+  "toc": "3.10.6",
+  "evidence": "དབང་པོ་ནི་རྣམ་པ་ཉེར་གཉིས་ཏེ་གཟུགས་ལ་སོགས་པའི་ཡུལ་དྲུག་འཛིན་པ་ལ་མིག",
+  "note": "unit 3.20.1–3.20.1"
+ },
+ {
+  "blocks": [
+   "3-21"
+  ],
+  "line": 88,
+  "phrase": "བདེན་པ་བཤད་པ་ལ་ཟག་བཅས་ཀྱི་",
+  "toc": "3.10.8",
+  "evidence": "བདེན་པ་བཤད་པ་ལ་ཟག་བཅས་ཀྱི",
+  "note": "unit 3.21.1–3.21.1"
+ },
+ {
+  "blocks": [
+   "3-22"
+  ],
+  "line": 88,
+  "phrase": "སྡུག་བསྔལ་དེ་ཡི་རྒྱུ་ལས་དང་",
+  "toc": "3.10.8",
+  "evidence": "སྡུག་བསྔལ་དེ་ཡི་རྒྱུ་ལས་དང",
+  "note": "unit 3.21.2–3.22.2; Kept whole and out of order: the root repeats 'de yi rgyu ni sgrub pa yin' (3.21.2 and 3.22.1) and adds 'kun 'byung ba yi bden pa ste' (3.22.2); the commentary has one sentence 'the cause of that suffering ... is the origin truth; those two ceasing ... the path truth', in which the 3.22.1-2 content comes before 3.21.3-4. The three-line sequence cannot be cut in commentary order."
+ },
+ {
+  "blocks": [
+   "3-23"
+  ],
+  "line": 90,
+  "phrase": "ངེས་པར་འབྱུང་བའི་ཕྱིར་བྱང་ཆུབ་",
+  "toc": "3.10.9",
+  "evidence": "ངེས་པར་འབྱུང་བའི་ཕྱིར་བྱང་ཆུབ",
+  "note": "unit 3.23.1–3.23.1"
+ },
+ {
+  "blocks": [
+   "3-a"
+  ],
+  "line": 92,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། དེ་ཁོ་ནའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་གསུམ་པའོ",
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། དེ་ཁོ་ནའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་གསུམ་པའོ",
+  "note": "The commentary's closing formula for chapter 3: near-verbatim of the root colophon ^3-a (root has 'ཞེས་བྱ་སྟེ', commentary 'ཞེས་བྱ་བ་སྟེ', one syllable more); it follows the paragraph on the summarised meaning of de kho na (mirror-like and appearing de kho na, line 92), which has no verse lines of its own in the root and is left unplaced."
+ },
+ {
+  "blocks": [
+   "4-1"
+  ],
+  "line": 94,
+  "phrase": "དེ་ལས་དྲན་པ་ཉེ་བར་བཞག་པ་ལས",
+  "toc": "4.1.1",
+  "evidence": "ལུས་ཀྱི་ནི་གནས་ངན་ལེན་རབ་ཏུ་སྟོན་ཏེ",
+  "note": "unit 4.1.1–4.1.1; Opens at the lead-in sentence that names the four establishments of mindfulness (after the 4 / 4.1 headings 'gnyen po bsgom pa ni, byang chub kyi phyogs bsgom pa'); the verse's own words (body: gnas ngan len; feeling: srid rgyu) begin at 'lus kyi ni'. Treats both halves of the line (body, feeling)."
+ },
+ {
+  "blocks": [
+   "4-2"
+  ],
+  "line": 96,
+  "phrase": null,
+  "toc": "4.1.2",
+  "evidence": "དེའི་འོག་ཏུ་ཡང་དག་པར་སྤོང་བ་རྣམས་སྟོན་ཏེ",
+  "note": "unit 4.2.1–4.2.1; Unit opens with the announcing sentence of the right abandonments; the line's own words (mi mthun phyogs, gnyen po) follow in 'mi mthun pa'i phyogs dang gnyen po rnams'."
+ },
+ {
+  "blocks": [
+   "4-3"
+  ],
+  "line": 96,
+  "phrase": "དེ་སྤང་བའི་ཕྱིར་བརྩོན་འགྲུས་རྩོམ་པ་ན",
+  "toc": "4.1.3",
+  "evidence": "དེར་སེམས་གནས་པ་ལས་སུ་རུང་བ་ཉིད་ནི་རྫུ་འཕྲུལ་གྱི་རྐང་པ་བཞི་པོ་དག་སྟེ",
+  "note": "unit 4.3.1–4.3.1"
+ },
+ {
+  "blocks": [
+   "4-4"
+  ],
+  "line": 98,
+  "phrase": null,
+  "toc": "4.1.3.1",
+  "evidence": "ཏིང་ངེ་འཛིན་བསྒོམས་པ་ལ་ལེ་ལོ་དང་ནི་བསྒོམ་ཚུལ་གྱི་གདམས་ངག་རྣམས",
+  "note": "unit 4.4.1–4.4.1; Opens with the question 'nyes pa lnga po de dag gang zhe na'. Both laziness and the instructions are in this one line."
+ },
+ {
+  "blocks": [
+   "4-5"
+  ],
+  "line": 98,
+  "phrase": "དེ་དག་གི་གཉེན་པོར་སྤོང་བའི་འདུ་བྱེད་བརྒྱད་ཇི་ལྟར་རྣམ་པར་བཞག་ཅེ་ན",
+  "toc": "4.1.3.2",
+  "evidence": "རྩོལ་བའི་གནས་འདུན་པ་དང་འདུན་པ་དེ་ལ་གནས་པ་རྩོལ་བ་དང་",
+  "note": "unit 4.5.1–4.5.1; Opens with the question introducing the eight formations."
+ },
+ {
+  "blocks": [
+   "4-6"
+  ],
+  "line": 100,
+  "phrase": "དེ་སྤོང་བའི་ཕྱིར་མངོན་པར་འདུ་བྱེད་པའི་སེམས་པ",
+  "toc": "",
+  "evidence": "དེ་སྤོང་བའི་ཕྱིར་མངོན་པར་འདུ་བྱེད་པའི་སེམས་པ",
+  "note": "unit 4.6.1–4.6.1"
+ },
+ {
+  "blocks": [
+   "4-7"
+  ],
+  "line": 100,
+  "phrase": "དྲན་པས་དེའི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་ལ་དབང་བྱེད་པ",
+  "toc": "",
+  "evidence": "དྲན་པས་དེའི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་ལ་དབང་བྱེད་པ",
+  "note": "unit 4.7.1–4.7.1"
+ },
+ {
+  "blocks": [
+   "4-8"
+  ],
+  "line": 100,
+  "phrase": "དབང་པོ་རྣམས་དང་སྟོབས་རྣམས་ལ་དྲོ་བར་གྱུར་པ",
+  "toc": "",
+  "evidence": "དབང་པོ་རྣམས་དང་སྟོབས་རྣམས་ལ་དྲོ་བར་གྱུར་པ",
+  "note": "unit 4.8.1–4.8.1; The sentence also names heat, peak, patience, supreme dharma (which belong to the next line's 'nges 'byed cha mthun'); split taken at the closing clause."
+ },
+ {
+  "blocks": [
+   "4-9"
+  ],
+  "line": 102,
+  "phrase": "བཞི་པ་དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་པ",
+  "toc": "",
+  "evidence": "བཞི་པ་དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་པ",
+  "note": "unit 4.9.1–4.9.1"
+ },
+ {
+  "blocks": [
+   "4-10"
+  ],
+  "line": 104,
+  "phrase": null,
+  "toc": "4.1.7",
+  "evidence": "ཡང་དག་པའི་ལྟ་བ་ནི་ཡོངས་སུ་གཅོད་པའི་ཡན་ལག་སྟེ",
+  "note": "unit 4.10.1–4.10.1; Opens with 'de'i 'og tu bsgom pa'i lam gyi tshe lam gyi yan lag rnams te...'. The line has two items (yongs su gcod, go byed); both are treated here (lta ba / rtog pa; ngag)."
+ },
+ {
+  "blocks": [
+   "4-11"
+  ],
+  "line": 106,
+  "phrase": null,
+  "toc": "",
+  "evidence": "དེའང་ཡང་དག་པའི་ངག་གིས་ལྟ་བ་དང་",
+  "note": "unit 4.11.1–4.11.1"
+ },
+ {
+  "blocks": [
+   "4-12"
+  ],
+  "line": 108,
+  "phrase": null,
+  "toc": "4.1.8",
+  "evidence": "གཉེན་པོ་བསྒོམ་པ་དེ་མདོར་བསྡུ་ན་རྣམ་པ་གསུམ་དུ་རིག་པར་བྱ་སྟེ",
+  "note": "unit 4.12.1–4.12.1"
+ },
+ {
+  "blocks": [
+   "4-13"
+  ],
+  "line": 108,
+  "phrase": "ཉན་ཐོས་དང་རང་སངས་རྒྱས་རྣམས་ནི་རང་གི་རྒྱུད་དུ་གཏོགས་པའི",
+  "toc": "",
+  "evidence": "ལུས་ལ་སོགས་པ་ལ་དམིགས་ལ་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ནི",
+  "note": "unit 4.13.1–4.13.2; KEPT WHOLE (two lines): line 1 is only the subject 'byang chub sems dpa' rnams kyi ni'; the commentary treats it inside the Hearers/Bodhisattvas contrast for dmigs, then for yid la byed pa, so the two lines are interleaved."
+ },
+ {
+  "blocks": [
+   "4-14"
+  ],
+  "line": 110,
+  "phrase": "སྦྱོར་བའི་གནས་ནི་སེམས་བསྐྱེད་འབྲས་བུ་མ་ཐོབ",
+  "toc": "",
+  "evidence": "སྦྱོར་བའི་གནས་ནི་སེམས་བསྐྱེད་འབྲས་བུ་མ་ཐོབ་ཚུན་ཆད",
+  "note": "unit 4.14.1–4.14.1"
+ },
+ {
+  "blocks": [
+   "4-15"
+  ],
+  "line": 110,
+  "phrase": "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་འོག་ས་དྲུག་པོ",
+  "toc": "",
+  "evidence": "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་འོག་ས་དྲུག་པོ་དག་དང་ལུང་བསྟན་པའི་གནས་ནི་ས་བརྒྱད་པ",
+  "note": "unit 4.15.1–4.15.1; Covers 'nges par 'byung ba' and 'lung bstan'."
+ },
+ {
+  "blocks": [
+   "4-16"
+  ],
+  "line": 112,
+  "phrase": null,
+  "toc": "",
+  "evidence": "ཆོས་ཀྱི་དབྱིངས་ལ་རྣམ་པ་གསུམ་སྟེ",
+  "note": "unit 4.16.1–4.16.1"
+ },
+ {
+  "blocks": [
+   "4-17"
+  ],
+  "line": 112,
+  "phrase": "འདི་ནི་རིགས་ལ་གནས་པའོ་འདི་ནི་ཞུགས་པའོ",
+  "toc": "",
+  "evidence": "འདི་ནི་རིགས་ལ་གནས་པའོ་འདི་ནི་ཞུགས་པའོ་ཞེས་གང་ཟག་རྣམ་པར་གཞག་པར་འདོད་དོ",
+  "note": "unit 4.17.1–4.17.1"
+ },
+ {
+  "blocks": [
+   "4-18"
+  ],
+  "line": 112,
+  "phrase": "དེ་དག་འབྲས་བུ་ལྔ་དང་གོ་རིམ་བཞིན",
+  "toc": "",
+  "evidence": "དེ་དག་འབྲས་བུ་ལྔ་དང་གོ་རིམ་བཞིན་དང་",
+  "note": "unit 4.18.1–4.18.1"
+ },
+ {
+  "blocks": [
+   "4-19"
+  ],
+  "line": 114,
+  "phrase": null,
+  "toc": "",
+  "evidence": "རྗེས་སུ་མཐུན་པའི་འབྲས་བུ་ནི་རྒྱུའི་དངོས་པོའི་ཕྱི་མ་ཕྱི་མ",
+  "note": "unit 4.19.1–4.19.1; Covers 'rjes su mthun' and 'mi mthun phyogs'."
+ },
+ {
+  "blocks": [
+   "4-a"
+  ],
+  "line": 118,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། གཉེན་པོ་བསྒོམ་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་སྟེ་བཞི་པའོ",
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། གཉེན་པོ་བསྒོམ་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་སྟེ་བཞི་པའོ།། །།",
+  "note": "Verbatim identical to the root colophon of chapter 4 (not a paraphrase); closes line 118, after the bsdus don paragraphs. Unit 4.19.4 ends here."
+ },
+ {
+  "blocks": [
+   "5-1"
+  ],
+  "line": 120,
+  "phrase": null,
+  "toc": "5",
+  "evidence": "སྒྲུབ་པ་བླ་ན་མེད་པ་དང་དམིགས་པ་བླ་ན་མེད་པ་དང་ནི་ཡང་དག་པར་འགྲུབ་པ་བླ་ན་མེད་པ་བསྟན་པ་ཡིན་པར་འདོད་པའོ",
+  "note": "unit 5.1.1–5.1.3; Kept whole: 'bla med' is distributed over the three items in one restating sentence."
+ },
+ {
+  "blocks": [
+   "5-2"
+  ],
+  "line": 122,
+  "phrase": null,
+  "toc": "",
+  "evidence": "དམ་པར་སྒྲུབ་པ་དང་ནི་ཡིད་ལ་བྱེད་པ་སྒྲུབ་པ་དང་རྗེས་སུ་མཐུན་པའི་ཆོས་སྒྲུབ་པ་དང་མཐའ་གཉིས་རྣམ་པར་སྤངས་པ་སྒྲུབ་པ་དང་ཁྱད་པར་ཅན་སྒྲུབ་པ་དང་ཁྱད་པར་མེད་པ་སྒྲུབ་པའོ",
+  "note": "unit 5.2.1–5.2.3; Kept whole: one bare list sentence naming the six; each is treated later."
+ },
+ {
+  "blocks": [
+   "5-3"
+  ],
+  "line": 122,
+  "phrase": "འཇིག་རྟེན་གྱི་ཕུན་སུམ་ཚོགས་པ་ཐམས་ཅད་མི་འདོད་པ",
+  "toc": "",
+  "evidence": "བསྐལ་པ་གྲངས་མེད་པ་གསུམ་དུ་བརྩོན་འགྲུས་བརྩམས་པས་ཡུན་རིང་བ་དམ་པ",
+  "note": "unit 5.3.1–5.3.1"
+ },
+ {
+  "blocks": [
+   "5-4"
+  ],
+  "line": 122,
+  "phrase": "མོས་པས་སྤྱོད་པའི་ས་ལ་བདག་མེད་པའི་དོན",
+  "toc": "",
+  "evidence": "གཉིས་པ་ནས་དགུ་པའི་བར་རྣམས་རྒྱུ་མཐུན་པ་དམ་པ",
+  "note": "unit 5.4.1–5.4.1"
+ },
+ {
+  "blocks": [
+   "5-5"
+  ],
+  "line": 124,
+  "phrase": null,
+  "toc": "",
+  "evidence": "སྦྱིན་པ་དང་ཚུལ་ཁྲིམས་དང་བཟོད་པ་དང་བརྩོན་འགྲུས་དང་བསམ་གཏན་དང་ནི་ཤེས་རབ་དང་ཐབས་དང་སྨོན་ལམ་དང་སྟོབས་དང་ཡེ་ཤེས་དང་བཅས་པ་འདི་དག་ཕ་རོལ་ཏུ་ཕྱིན་པ་བཅུའོ",
+  "note": "unit 5.5.1–5.5.4; Kept whole: one bare name-list sentence naming the ten; the individual functions follow in 5.6-5.7."
+ },
+ {
+  "blocks": [
+   "5-6"
+  ],
+  "line": 124,
+  "phrase": "འདི་དག་གི་སོ་སོའི་ལས་ཅི་ཞེ་ན",
+  "toc": "",
+  "evidence": "བྱང་ཆུབ་སེམས་དཔའི་སྦྱིན་པའི་ལས་ནི་སེམས་ཅན་རྣམས་རྗེས་སུ་འཛིན་པར་བྱེད་པ",
+  "note": "unit 5.6.1–5.6.1"
+ },
+ {
+  "blocks": [
+   "5-7"
+  ],
+  "line": 124,
+  "phrase": "ཐབས་ལ་མཁས་པས་ནི་བྱང་ཆུབ་ཆེན་པོར་བསྔོ་བའི་སྒོ་ནས",
+  "toc": "",
+  "evidence": "དགེ་རྩ་མི་ཟད་པར་བྱེད་པ",
+  "note": "unit 5.7.1–5.7.1"
+ },
+ {
+  "blocks": [
+   "5-8"
+  ],
+  "line": 126,
+  "phrase": "བྱང་ཆུབ་སེམས་དཔའ་དུས་རྟག་པར་ཡང་",
+  "toc": "",
+  "evidence": "ཤེས་རབ་གསུམ་གྱིས་ཡིད་ལ་བྱེད་པ་བསྒྲུབ་པའོ",
+  "note": "unit 5.8.1–5.8.2"
+ },
+ {
+  "blocks": [
+   "5-9"
+  ],
+  "line": 126,
+  "phrase": "དེ་ནི་ཆོས་སྤྱོད་རྣམ་པ་བཅུ་དང་",
+  "toc": "",
+  "evidence": "དེ་ནི་ཆོས་སྤྱོད་རྣམ་པ་བཅུ་དང་",
+  "note": "unit 5.9.1–5.9.2; The quoted root sentence runs over the paragraph break (line 126 ends 'chos spyod rnam pa bcu dang', line 128 opens 'yang dag ldan par shes par bya')."
+ },
+ {
+  "blocks": [
+   "5-10"
+  ],
+  "line": 128,
+  "phrase": "ཐེག་པ་ཆེན་པོའི་ཡི་གེ་འདྲི་བ",
+  "toc": "",
+  "evidence": "ཐེག་པ་ཆེན་པོའི་ཡི་གེ་འདྲི་བ་དང་དེ་ལ་མཆོད་པ་དང་",
+  "note": "unit 5.9.3–5.10.2; Kept whole: one sentence enumerating the ten dharma-practices in root order with only short rewordings; boundaries between root lines would fall inside the list."
+ },
+ {
+  "blocks": [
+   "5-11"
+  ],
+  "line": 130,
+  "phrase": null,
+  "toc": "",
+  "evidence": "ཁྱད་པར་དུ་འཕགས་པའི་ཕྱིར་དང་མི་ཟད་པའི་ཕྱིར",
+  "note": "unit 5.11.1–5.11.2; Kept whole: the answer interleaves the reasons (khyad par / mi zad) of line 1 with those of line 2 (gzhan la phan 'dogs / ma zhi'i phyir)."
+ },
+ {
+  "blocks": [
+   "5-12"
+  ],
+  "line": 132,
+  "phrase": "གཡེང་བ་དྲུག་ནི་རྣམ་པར་ཤེས་པའི་ཚོགས་ལྔ",
+  "toc": "",
+  "evidence": "ཏིང་ངེ་འཛིན་ལས་ལྡང་བ་རང་བཞིན་གྱིས་རྣམ་པར་གཡེང་བ",
+  "note": "unit 5.12.1–5.12.1"
+ },
+ {
+  "blocks": [
+   "5-13a"
+  ],
+  "line": 132,
+  "phrase": "ཆུང་ངུའི་སྟེ་ཐེག་པ་དམན་པའི་སེམས",
+  "toc": "",
+  "evidence": "བློ་ལྡན་རྣམས་ཀྱིས་ཤེས་པར་བྱའོ",
+  "note": "unit 5.13.1–5.13.2; Line 2 is only the closing tag of the sentence; not glossed separately."
+ },
+ {
+  "blocks": [
+   "5-13b",
+   "5-14"
+  ],
+  "line": 132,
+  "phrase": "ཕྱིན་ཅི་མ་ལོག་པའི་དངོས་པོ་ནི་རྣམ་པ་བཅུ",
+  "toc": "5.1.3.2",
+  "evidence": "ཕྱིན་ཅི་མ་ལོག་པའི་དངོས་པོ་ནི་རྣམ་པ་བཅུ་རིག་པར་བྱ་སྟེ",
+  "note": "unit 5.13.3–5.14.2; Kept whole: one bare list sentence naming the ten non-perversions; each is explained separately in lines 134-138 (5.14.3 ff.)."
+ },
+ {
+  "blocks": [
+   "5-15"
+  ],
+  "line": 134,
+  "phrase": "སྔ་མ་གཉིས་དོན་ཡོད་པ་དང་",
+  "toc": "",
+  "evidence": "ཕྱི་མ་གཉིས་དོན་མེད་པ་སྟེ་དེ་ནི་ཡི་གེ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.15.1–5.15.2; Closing clause 'de ni yi ge ... ma log pa'o' is one sentence with line 1."
+ },
+ {
+  "blocks": [
+   "5-16"
+  ],
+  "line": 134,
+  "phrase": "དེ་ལྟར་དོན་ལ་མཐོང་བ་གང་ཡིན་པ",
+  "toc": "",
+  "evidence": "དེ་ནི་དོན་ལ་ཕྱིན་ཅི་མ་ལོག་པ་དང་",
+  "note": "unit 5.16.1–5.16.1"
+ },
+ {
+  "blocks": [
+   "5-17a"
+  ],
+  "line": 136,
+  "phrase": null,
+  "toc": "",
+  "evidence": "ཡིད་ལ་བྱེད་པ་གང་ལ་ཕྱིན་ཅི་མ་ལོག་ཅེ་ན་གཟུང་འཛིན་གཉིས་སུ་སྣང་བའི་རྒྱུ་ལ་སྟེ",
+  "note": "unit 5.17.1–5.17.2"
+ },
+ {
+  "blocks": [
+   "5-17b"
+  ],
+  "line": 136,
+  "phrase": "དོན་གྱིས་མེད་པ་དང་ཡོད་པ་སྟེ",
+  "toc": "",
+  "evidence": "སྒྱུ་མ་རྨི་ལམ་དང་སྨིག་རྒྱུ་དང་ཆུ་ཟླ་ལ་སོགས་པ་བཞིན་དུ་འདོད་དེ",
+  "note": "unit 5.17.3–5.17.4"
+ },
+ {
+  "blocks": [
+   "5-18b"
+  ],
+  "line": 136,
+  "phrase": "དེ་ལྟར་དོན་ལ་སྒྱུ་མ་ལ་སོགས་པ",
+  "toc": "",
+  "evidence": "ཡོད་པ་དང་མེད་པ་ལ་སེམས་མི་འཕྲོ་བའི་ཕྱིར་རོ",
+  "note": "unit 5.18.1–5.18.2; Line 2 is the reason clause of the same sentence."
+ },
+ {
+  "blocks": [
+   "5-19"
+  ],
+  "line": 136,
+  "phrase": "རྟོག་པ་ཐམས་ཅད་མི་འཇུག་པའི་ཕྱིར",
+  "toc": "",
+  "evidence": "འདི་ནི་རང་གི་མཚན་ཉིད་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.18.3–5.19.1; 5.19.1 closes the same sentence as 5.18.3-4."
+ },
+ {
+  "blocks": [
+   "5-20"
+  ],
+  "line": 138,
+  "phrase": "དེའི་ཕྱིར་ན་ཆོས་སྤྱི་ཡི་མཚན་ཉིད་དེར",
+  "toc": "",
+  "evidence": "སྤྱིའི་མཚན་ཉིད་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.20.1–5.20.2"
+ },
+ {
+  "blocks": [
+   "5-21"
+  ],
+  "line": 138,
+  "phrase": "ཆོས་ཀྱི་དབྱིངས་དེ་ནི་མ་དག་པ་དང་རྣམ་པར་དག་པ",
+  "toc": "",
+  "evidence": "དེ་ལྟར་ཤེས་པ་དེ་ཡང་མ་དག་པ་དང་རྣམ་པར་དག་པ་དེ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.21.1–5.21.2"
+ },
+ {
+  "blocks": [
+   "5-22"
+  ],
+  "line": 138,
+  "phrase": "རྣམ་པར་མ་དག་པ་དང་ཕྱིས་རྣམ་པར་དག་པ་གཉིས་ནི་གློ་བུར",
+  "toc": "",
+  "evidence": "གློ་བུར་དུ་བྱུང་བ་དེ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.22.1–5.22.2"
+ },
+ {
+  "blocks": [
+   "5-23"
+  ],
+  "line": 138,
+  "phrase": "དེ་མེད་པའི་ཕྱིར་དེ་བས་སྐྲག་པ",
+  "toc": "",
+  "evidence": "སྐྲག་པ་མེད་པ་དང་ཁེངས་པ་མེད་པ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "unit 5.23.1–5.23.2; Kept as one: root sentence runs across the line break ('skrag dang nga / med de')."
+ },
+ {
+  "blocks": [
+   "5-24"
+  ],
+  "line": 140,
+  "phrase": null,
+  "toc": "5.1.3.2.1",
+  "evidence": "རྡོ་རྗེའི་ཚིག་རྣམས་ཀྱི་ལུས་རྣམ་པར་བཞག་པ་ན་ངོ་བོ་ཉིད་རྣམ་པ་གསུམ་དང་དམིགས་པ་དང་རྣམ་པར་མི་རྟོག་པ་དང་བརྒལ་བ་དང་ལན",
+  "note": "unit 5.23.3–5.24.2; Kept whole: one sentence re-sorts the four root lines into five topics (three natures, dmigs pa, rnam mi rtog, brgal ba, lan); the opening sentence announces the ten vajra words."
+ },
+ {
+  "blocks": [
+   "5-25"
+  ],
+  "line": 142,
+  "phrase": null,
+  "toc": "5.1.3.2.1.3",
+  "evidence": "རང་བཞིན་གྱིས་འོད་གསལ་བ་ཉིད་ལའོ",
+  "note": "unit 5.25.1–5.25.2; Span also holds the sgyu-ma objection/reply that belongs to 5.24.4 (out of root order)."
+ },
+ {
+  "blocks": [
+   "5-26"
+  ],
+  "line": 144,
+  "phrase": "གལ་ཏེ་སངས་རྒྱས་དཔག་ཏུ་མེད་པ་བྱུང་སྟེ",
+  "toc": "",
+  "evidence": "ཁྱད་པར་དུ་འཕགས་པ་མེད་པ་ཉིད་ཡིན་ཏེ",
+  "note": "unit 5.26.1–5.26.1"
+ },
+ {
+  "blocks": [
+   "5-27"
+  ],
+  "line": 148,
+  "phrase": "གང་ཟག་དང་ཆོས་ལ་སྒྲོ་འདོགས་པ་དང་སྐུར་པ",
+  "toc": "",
+  "evidence": "མཐའ་རྣམ་པ་གཉིས་གཉིས་དང་",
+  "note": "unit 5.27.1–5.27.2; Kept as one clause: sgro 'dogs / skur 'debs runs across both root lines."
+ },
+ {
+  "blocks": [
+   "5-28"
+  ],
+  "line": 148,
+  "phrase": "བཟུང་བ་དང་འཛིན་པའི་མཐའ་དང་ཀུན་ནས་ཉོན་མོངས་པ",
+  "toc": "",
+  "evidence": "རིམ་པ་བཞིན་གཉིས་དང་གསུམ་སྟེ",
+  "note": "unit 5.28.1–5.28.2; Kept whole: one clause names gzung/'dzin/kun nyon/rnam byang and their 2 and 3 counts together."
+ },
+ {
+  "blocks": [
+   "5-29"
+  ],
+  "line": 150,
+  "phrase": "བདུན་གང་ཞེ་ན",
+  "toc": "",
+  "evidence": "བདག་གི་དངོས་པོ་ཡོད་པ་དང་དེ་དངོས་པོ་མེད་པར་ལྟ་བ་དང་",
+  "note": "unit 5.29.1–5.29.1"
+ },
+ {
+  "blocks": [
+   "5-30"
+  ],
+  "line": 150,
+  "phrase": "གཉེན་པོ་སྐྱེ་བ་མེད་པ་དང་",
+  "toc": "",
+  "evidence": "བདུན་པོ་དེ་ནི་རྣམ་རྟོག་གཉིས་ཀྱི་མཐའ་འོ",
+  "note": "unit 5.30.1–5.30.2; Line 2 is the closing clause of the same sentence as line 1."
+ },
+ {
+  "blocks": [
+   "5-31"
+  ],
+  "line": 152,
+  "phrase": "དམིགས་པ་བླ་ན་མེད་པ་ལས་",
+  "toc": "5.2",
+  "evidence": "ཆོས་བརྟགས་པ་རྣམ་པར་གཞག་པ་གསུང་རབ་ཡན་ལག་བཅུ་གཉིས་ལ་དམིགས་པ་དང་",
+  "note": "unit 5.31.1–5.31.1"
+ },
+ {
+  "blocks": [
+   "5-32"
+  ],
+  "line": 152,
+  "phrase": "ས་བདུན་པའི་བར་དུ་རྣམ་པར་རྟོགས་པའི་དམིགས་པ",
+  "toc": "",
+  "evidence": "ས་བརྒྱད་པ་ལ་རྣལ་དུ་འདུག་པའི་དམིགས་པ་དང་",
+  "note": "unit 5.32.1–5.32.1"
+ },
+ {
+  "blocks": [
+   "5-33"
+  ],
+  "line": 154,
+  "phrase": "འཕགས་པའི་ལམ་ཡང་དག་པར་སྐྱེད་པས",
+  "toc": "",
+  "evidence": "དགེ་བའི་རྩ་བ་འཕེལ་བས་སེམས་ཅན་སྨིན་པ་ཡང་དག་པར་འགྲུབ་པ་དང་",
+  "note": "unit 5.33.1–5.33.1"
+ },
+ {
+  "blocks": [
+   "5-34"
+  ],
+  "line": 154,
+  "phrase": "དེ་ལྟ་ན་འདི་ནི་དབུས་རྣམ་འབྱེད་པའི་བསྟན་བཅོས",
+  "toc": "",
+  "evidence": "དབུ་མའི་ལམ་རབ་ཏུ་སྟོན་པའི་ཕྱིར་རོ",
+  "note": "unit 5.34.1–5.34.1"
+ },
+ {
+  "blocks": [
+   "5-a"
+  ],
+  "line": 158,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། ཐེག་པ་བླ་ན་མེད་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་ལྔ་པའོ",
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། ཐེག་པ་བླ་ན་མེད་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་ལྔ་པའོ།། །།",
+  "note": "Verbatim repeat of the root's chapter-end line ^5-a at the end of line 158 (closing formula of chapter 5), not a paraphrase."
+ },
+ {
+  "blocks": [
+   "a-1"
+  ],
+  "line": 160,
+  "phrase": null,
+  "toc": "",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ཞེས་བྱ་བའི་ཚིག་ལེའུར་བྱས་པ་འཕགས་པ་བྱམས་པས་མཛད་པ་རྫོགས་སོ།། །།",
+  "note": "Whole line 160 repeats the root's author colophon ^a-1 verbatim (treatise closing formula, authorship by Maitreya)."
+ },
+ {
+  "blocks": [
+   "b-1"
+  ],
+  "line": 162,
+  "phrase": null,
+  "toc": "",
+  "evidence": "རྒྱ་གར་གྱི་མཁན་པོ་ཛི་ན་མི་ཏྲ་སྟེ་རྒྱལ་བའི་བཤེས་གཉེན་དང་ཤྲཱི་ལེནྡྲ་བོ་དྷི་སྟེ་ཁྲིམས་འབྱུང་དབང་པོ་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་བནྡེ་ཞང་སྣ་ནམ་ཡེ་ཤེས་སྡེས་བསྒྱུར་ཅིང་ཞུས་ཏེ་གཏན་ལ་ཕབ་པའོ།། །།",
+  "note": "Line 162 is the root's translator colophon ^b-1 expanded with interlinear glosses (Jinamitra = rgyal ba'i bshes gnyen, Silendrabodhi = khrims 'byung dbang po, 'Bande Zhang Sna nam Ye shes sde' for 'Bande Ye shes sde'); not a mere paraphrase. Line 164 (the commentary's own dedication note, no root counterpart) is not placed."
+ }
+]

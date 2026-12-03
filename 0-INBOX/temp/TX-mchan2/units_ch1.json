@@ -1,0 +1,614 @@
+[
+ {
+  "first": "1.1.1",
+  "last": "1.1.4",
+  "line": 5,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཐོག་མ་ཁོ་ནར་བསྟན་བཅོས་ཀྱི་ལུས་རྣམ་པར་བཞག་པ་ནི",
+  "note": "Whole stanza kept as one unit: one enumerating sentence (body of the treatise = characteristic, obscuration, reality, antidotes, cultivation, its basis, result, unsurpassed vehicle) that echoes the four lines in order without glossing any separately."
+ },
+ {
+  "first": "1.2.1",
+  "last": "1.2.1",
+  "line": 5,
+  "phrase": "མཚན་ཉིད་ལས་བརྩམས་ཏེ་བཤད་པ་ནི",
+  "toc": "1.1.1",
+  "gloss": "མཚན་ཉིད་ལས་བརྩམས་ཏེ་བཤད་པ་ནི་ཡང་དག་པ་མ་ཡིན་པའ",
+  "note": "Opens with the announcement that the explanation starts from the characteristic (toc node 1)."
+ },
+ {
+  "first": "1.2.2",
+  "last": "1.2.2",
+  "line": 5,
+  "phrase": "དེ་ལ་གཟུང་བ་དང་འཛིན་པ་གཉིས་པོ་ཡོད་པ་མ་ཡིན་ཞིང",
+  "toc": "1.1.2",
+  "gloss": "དེ་ལ་གཟུང་བ་དང་འཛིན་པ་གཉིས་པོ་ཡོད་པ་མ་ཡིན་ཞིང",
+  "note": ""
+ },
+ {
+  "first": "1.2.3",
+  "last": "1.2.3",
+  "line": 5,
+  "phrase": "གཟུང་འཛིན་དང་བྲལ་བའི་སྟོང་པ་ཉིད་ནི",
+  "toc": "1.1.1",
+  "gloss": "གཟུང་འཛིན་དང་བྲལ་བའི་སྟོང་པ་ཉིད་ནི་ཡང་དག་པ་མ་",
+  "note": ""
+ },
+ {
+  "first": "1.2.4",
+  "last": "1.2.4",
+  "line": 5,
+  "phrase": "སྟོང་པ་ཉིད་དེ་ལ་ཡང་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ཡོད་དོ",
+  "toc": "1.1.1",
+  "gloss": "སྟོང་པ་ཉིད་དེ་ལ་ཡང་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏ",
+  "note": "The sutra-style conclusion that follows (gang la gang med pa ...) sums up the whole stanza 1-2, so it falls inside this last unit."
+ },
+ {
+  "first": "1.3.1",
+  "last": "1.3.1",
+  "line": 7,
+  "phrase": null,
+  "toc": "1.1",
+  "gloss": "སྟོང་པ་ཉིད་དང་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ",
+  "note": ""
+ },
+ {
+  "first": "1.3.2",
+  "last": "1.3.2",
+  "line": 7,
+  "phrase": "དེ་ལྟ་བས་ན་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་ཅེས་པ",
+  "toc": "1.1",
+  "gloss": "དེ་ལྟ་བས་ན་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་ཅེས་པ་འ",
+  "note": ""
+ },
+ {
+  "first": "1.3.3",
+  "last": "1.3.3",
+  "line": 7,
+  "phrase": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་ཡོད་པས་དང",
+  "toc": "1.1",
+  "gloss": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་ཡོད་པས་དང་གཟུ",
+  "note": ""
+ },
+ {
+  "first": "1.3.4",
+  "last": "1.3.4",
+  "line": 7,
+  "phrase": "ཐམས་ཅད་གཅིག་ཏུ་སྟོང་པ་ཡང་མ་ཡིན་ལ",
+  "toc": "1.1",
+  "gloss": "ཐམས་ཅད་གཅིག་ཏུ་སྟོང་པ་ཡང་མ་ཡིན་ལ་གཅིག་ཏུ་མི་ས",
+  "note": "Closing remark (de ltar 'di ni shes rab kyi pha rol tu phyin pa ... mthun par byas pa) on the sources of the stanza falls here; the unit also runs to the start of line 9."
+ },
+ {
+  "first": "1.4.1",
+  "last": "1.4.2",
+  "line": 9,
+  "phrase": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་རང་གི",
+  "toc": "1.1.3",
+  "gloss": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་རྟོག་རང་གི་མཚན་ཉིད",
+  "note": "Lines 1-2 together: the appearing as object/sentient being/self/consciousness is one run ending in the six consciousnesses; not separable."
+ },
+ {
+  "first": "1.4.3",
+  "last": "1.4.3",
+  "line": 9,
+  "phrase": "རབ་ཏུ་སྐྱེའོ",
+  "toc": "1.1.3",
+  "gloss": "རབ་ཏུ་སྐྱེའོ་དོན་དང་སེམས་ཅན་དུ་སྣང་བ་དེའི་དོན",
+  "note": "Starts mid-sentence at the verb that finishes the run opened under 1.4.2."
+ },
+ {
+  "first": "1.4.4",
+  "last": "1.4.4",
+  "line": 9,
+  "phrase": "དེ་མེད་པས་བདག་དང་རྣམ་པར་རིག་པར་སྣང་བ",
+  "toc": "1.1.3",
+  "gloss": "དེ་མེད་པས་བདག་དང་རྣམ་པར་རིག་པར་སྣང་བ་ནི་ལོག་པ",
+  "note": ""
+ },
+ {
+  "first": "1.5.1",
+  "last": "1.5.2",
+  "line": 9,
+  "phrase": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ནི་དེ་ལྟར་སྣང་བ",
+  "toc": "1.1.3",
+  "gloss": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ནི་དེ་ལྟར་",
+  "note": "Line 1 is only the subject of line 2's predicate in the commentary (one clause)."
+ },
+ {
+  "first": "1.5.3",
+  "last": "1.5.3",
+  "line": 9,
+  "phrase": "ཇི་ལྟ་བ་དེ་བཞིན་ཡོད་པ་མ་ཡིན་པ",
+  "toc": "1.1.3",
+  "gloss": "ཇི་ལྟ་བ་དེ་བཞིན་ཡོད་པ་མ་ཡིན་པ་འཁྲུལ་བ་ཙམ་དུ་འ",
+  "note": ""
+ },
+ {
+  "first": "1.5.4",
+  "last": "1.5.4",
+  "line": 9,
+  "phrase": "འདི་ལྟར་དེ་ཟད་ནས་ནི་གྲོལ་བར་འདོད་དོ",
+  "toc": "1.1.3",
+  "gloss": "འདི་ལྟར་དེ་ཟད་ནས་ནི་གྲོལ་བར་འདོད་དོ། །",
+  "note": "Explanation continues into the first sentence of line 11 (gzhan du na bcing ba dang thar ba ...). The question 'why not non-existent at all' just before is taken with 1.5.3."
+ },
+ {
+  "first": "1.6.1",
+  "last": "1.6.2",
+  "line": 11,
+  "phrase": "ངོ་བོ་ཉིད་གསུམ་དུ་ཇི་ལྟར",
+  "toc": "1.1.4",
+  "gloss": "ངོ་བོ་ཉིད་གསུམ་དུ་ཇི་ལྟར་བསྡུ་བབར་འགྱུར་བའི་བ",
+  "note": "The three natures are named in one list (lines 1-2)."
+ },
+ {
+  "first": "1.6.3",
+  "last": "1.6.4",
+  "line": 11,
+  "phrase": "འདི་དག་རིམ་པ་བཞིན་དོན་དུ་འཛིན་པའི་ཕྱིར",
+  "toc": "1.1.4",
+  "gloss": "འདི་དག་རིམ་པ་བཞིན་དོན་དུ་འཛིན་པའི་ཕྱིར་དང་ཡང་",
+  "note": "Lines 3-4 give three reasons matched in order to the three natures; one sentence, taken together."
+ },
+ {
+  "first": "1.7.1",
+  "last": "1.7.2",
+  "line": 13,
+  "phrase": null,
+  "toc": "1.1.5",
+  "gloss": "ད་ནི་ཡང་དག་པ་མ་ཡིན་པ་ཀུན་ཏུ་རྟོག་པ་དེ་ཉིད་ཀྱི",
+  "note": "First half of the 'entry into non-existence' (external object not apprehended)."
+ },
+ {
+  "first": "1.7.3",
+  "last": "1.7.4",
+  "line": 13,
+  "phrase": "གཟུང་བྱའི་དོན་མི་དམིགས་པ་ལ་བརྟེན་ནས",
+  "toc": "1.1.5",
+  "gloss": "གཟུང་བྱའི་དོན་མི་དམིགས་པ་ལ་བརྟེན་ནས་སུ།འཛིན་པ",
+  "note": "Second half (the grasper not apprehended)."
+ },
+ {
+  "first": "1.8.1",
+  "last": "1.8.2",
+  "line": 13,
+  "phrase": "དམིགས་བྱའི་དོན་མེད་པ་དེ་ཡི་ཕྱིར་ན",
+  "toc": "1.1.5",
+  "gloss": "དམིགས་བྱའི་དོན་མེད་པ་དེ་ཡི་ཕྱིར་ན་དམིགས་པའི་བ",
+  "note": ""
+ },
+ {
+  "first": "1.8.3",
+  "last": "1.8.4",
+  "line": 13,
+  "phrase": "དེ་ལྟ་བས་ན་མི་དམིགས་པའི་ངོ་བོ་ཉིད་ཡིན་ཡང",
+  "toc": "1.1.5",
+  "gloss": "དེ་ལྟ་བས་ན་མི་དམིགས་པའི་ངོ་བོ་ཉིད་ཡིན་ཡང་དོན་",
+  "note": ""
+ },
+ {
+  "first": "1.9.1",
+  "last": "1.9.2",
+  "line": 15,
+  "phrase": null,
+  "toc": "1.1.6",
+  "gloss": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པའི་དབྱེ་བའི་མཚ",
+  "note": "First sentence: imagination of the unreal is included in mind and mental factors of the three realms."
+ },
+ {
+  "first": "1.9.3",
+  "last": "1.9.3",
+  "line": 15,
+  "phrase": "རྣམ་གྲངས་ཀྱི་མཚན་ཉིད་ཀྱང་དེ་ལ་དོན་ཙམ་མཐོང་བ",
+  "toc": "1.1.7",
+  "gloss": "རྣམ་གྲངས་ཀྱི་མཚན་ཉིད་ཀྱང་དེ་ལ་དོན་ཙམ་མཐོང་བ་ན",
+  "note": ""
+ },
+ {
+  "first": "1.9.4",
+  "last": "1.9.4",
+  "line": 15,
+  "phrase": "དོན་དེ་ཡི་ཁྱད་པར་མཐོང་བ་ནི",
+  "toc": "1.1.7",
+  "gloss": "དོན་དེ་ཡི་ཁྱད་པར་མཐོང་བ་ནི་སེམས་ལས་བྱུང་བ་ཚོར",
+  "note": ""
+ },
+ {
+  "first": "1.10.1",
+  "last": "1.10.1",
+  "line": 15,
+  "phrase": "འཇུག་པའི་མཚན་ཉིད་ཀྱང་གཅིག་ཀུན་གཞིའི",
+  "toc": "1.1.8",
+  "gloss": "འཇུག་པའི་མཚན་ཉིད་ཀྱང་གཅིག་ཀུན་གཞིའི་རྣམ་པར་ཤེ",
+  "note": ""
+ },
+ {
+  "first": "1.10.2",
+  "last": "1.10.2",
+  "line": 15,
+  "phrase": "གཉིས་པ་འཇུག་པའི་རྣམ་པར་ཤེས་པ་ནི་གཟུགས",
+  "toc": "1.1.8",
+  "gloss": "གཉིས་པ་འཇུག་པའི་རྣམ་པར་ཤེས་པ་ནི་གཟུགས་ལ་སོགས་",
+  "note": ""
+ },
+ {
+  "first": "1.10.3",
+  "last": "1.10.3",
+  "line": 15,
+  "phrase": "ཉེ་བར་སྤྱོད་པ་ཚོར་བ་དང་ཡོངས་སུ་གཅོད་པ",
+  "toc": "1.1.8",
+  "gloss": "ཉེ་བར་སྤྱོད་པ་ཚོར་བ་དང་ཡོངས་སུ་གཅོད་པ་འདུ་ཤེས",
+  "note": ""
+ },
+ {
+  "first": "1.10.4",
+  "last": "1.10.4",
+  "line": 15,
+  "phrase": "རྣམ་པར་ཤེས་པ་དེ་ཡི་འཇུག་པར་བྱེད་པ",
+  "toc": "1.1.8",
+  "gloss": "རྣམ་པར་ཤེས་པ་དེ་ཡི་འཇུག་པར་བྱེད་པ་དག་ནི་སེམས་",
+  "note": ""
+ },
+ {
+  "first": "1.11.1",
+  "last": "1.11.1",
+  "line": 17,
+  "phrase": null,
+  "toc": "1.1.9",
+  "gloss": "ཀུན་ནས་ཉོན་མོངས་པའི་མཚན་ཉིད་ནི་མ་རིག་པས་ཡང་དག",
+  "note": "Reasons 1-2 of the eleven (ignorance obscures; formations sow)."
+ },
+ {
+  "first": "1.11.2",
+  "last": "1.11.2",
+  "line": 17,
+  "phrase": "རྣམ་ཤེས་ཀྱིས་སྐྱེ་བའི་གནས་སུ་ཁྲིད་པའི་ཕྱིར",
+  "toc": "1.1.9",
+  "gloss": "རྣམ་ཤེས་ཀྱིས་སྐྱེ་བའི་གནས་སུ་ཁྲིད་པའི་ཕྱིར་དང",
+  "note": "Reasons 3-4."
+ },
+ {
+  "first": "1.11.3",
+  "last": "1.11.3",
+  "line": 17,
+  "phrase": "སྐྱེ་མཆེད་དྲུག་གིས་ལུས་ཀྱི་གནས་སྐབས",
+  "toc": "1.1.9",
+  "gloss": "སྐྱེ་མཆེད་དྲུག་གིས་ལུས་ཀྱི་གནས་སྐབས་རྫོགས་པར་",
+  "note": "Reasons 5-6."
+ },
+ {
+  "first": "1.11.4",
+  "last": "1.11.4",
+  "line": 17,
+  "phrase": "ཚོར་བས་བདེ་སྡུག་གི་རང་བཞིན་ལ",
+  "toc": "1.1.9",
+  "gloss": "ཚོར་བས་བདེ་སྡུག་གི་རང་བཞིན་ལ་ཉེ་བར་སྤྱོད་པའི་",
+  "note": "Reasons 7-8 (feeling; craving). Root says ཉེ་བར་གཅོད, commentary says ཉེ་བར་སྤྱོད་པའི་ཕྱིར."
+ },
+ {
+  "first": "1.12.1",
+  "last": "1.12.1",
+  "line": 17,
+  "phrase": "ལེན་པས་རྣམ་པར་ཤེས་པ་སྐྱེ་བ་དང་མཐུན",
+  "toc": "1.1.9",
+  "gloss": "ལེན་པས་རྣམ་པར་ཤེས་པ་སྐྱེ་བ་དང་མཐུན་པར་འདོད་པ་",
+  "note": "Reasons 9-10 (grasping; becoming)."
+ },
+ {
+  "first": "1.12.2",
+  "last": "1.12.2",
+  "line": 17,
+  "phrase": "སྐྱེ་བ་དང་རྒ་ཤིས་སྡུག་བསྔལ་བར",
+  "toc": "1.1.9",
+  "gloss": "སྐྱེ་བ་དང་རྒ་ཤིས་སྡུག་བསྔལ་བར་བྱེད་པའི་ཕྱིར་ན",
+  "note": "Reason 11 and the conclusion that beings are afflicted."
+ },
+ {
+  "first": "1.12.3",
+  "last": "1.12.3",
+  "line": 19,
+  "phrase": null,
+  "toc": "1.1.9",
+  "gloss": "དེ་ཡང་མ་རིག་པ་དང་སྲེད་པ་དང་ལེན་པ་རྣམས་ནི་ཉོན་",
+  "note": "Three kinds and two kinds of affliction."
+ },
+ {
+  "first": "1.12.4",
+  "last": "1.12.4",
+  "line": 19,
+  "phrase": "རྣམ་པ་བདུན་ནི་རྒྱུ་རྣམ་པར་བདུན་ཏེ",
+  "toc": "1.1.9",
+  "gloss": "རྣམ་པ་བདུན་ནི་རྒྱུ་རྣམ་པར་བདུན་ཏེ་མ་རིག་པ་ནི་",
+  "note": "The recap of the nine characteristics in line 21 (no root text) falls at the end of this unit's span, just before 1.13.1 begins."
+ },
+ {
+  "first": "1.13.1",
+  "last": "1.13.2",
+  "line": 21,
+  "phrase": "ད་ནི་སྟོང་པ་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་བ་དེ་སྟོན་ཏེ",
+  "toc": "1.2",
+  "gloss": "ད་ནི་སྟོང་པ་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་བ་དེ་སྟོན་ཏེ",
+  "note": "Announcing sentence; lines 1-2 are then quoted verbatim on lines 23-24 (the embed sits before the announcement, not before the quotation)."
+ },
+ {
+  "first": "1.13.3",
+  "last": "1.13.4",
+  "line": 26,
+  "phrase": null,
+  "toc": "1.2",
+  "gloss": "རྣམ་གྲངས་དེ་ཡི་དོན་དང་དབྱེ་བ་དང་སྒྲུབ་པར་བྱེད",
+  "note": "Lines 3-4 are paraphrased (not quoted) as the list of five topics; taken together."
+ },
+ {
+  "first": "1.14.1",
+  "last": "1.14.2",
+  "line": 26,
+  "phrase": "མཚན་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན",
+  "toc": "1.2.1",
+  "gloss": "མཚན་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གཟུང་འཛིན་གཉིས་",
+  "note": ""
+ },
+ {
+  "first": "1.14.3",
+  "last": "1.14.3",
+  "line": 26,
+  "phrase": "དངོས་པོ་མེད་པའི་ངོ་བོ་ཉིད་གང་ཡིན་པ",
+  "toc": "1.2.1",
+  "gloss": "དངོས་པོ་མེད་པའི་ངོ་བོ་ཉིད་གང་ཡིན་པ་དེ་ནི་གཟུང",
+  "note": ""
+ },
+ {
+  "first": "1.14.4",
+  "last": "1.14.4",
+  "line": 26,
+  "phrase": "ཆོས་དང་ཆོས་ཉིད་གཞན་མ་ཡིན་པས",
+  "toc": "1.2.1",
+  "gloss": "ཆོས་དང་ཆོས་ཉིད་གཞན་མ་ཡིན་པས་ཡང་དག་པ་མ་ཡིན་པའི",
+  "note": ""
+ },
+ {
+  "first": "1.15.1",
+  "last": "1.15.1",
+  "line": 28,
+  "phrase": null,
+  "toc": "1.2.2",
+  "gloss": "རྣམ་གྲངས་ཇི་ལྟར་རིག་པར་བྱ་ཞེ་ན། སྟོང་པ་ཉིད་ནི",
+  "note": "Question plus verbatim quotation of the line."
+ },
+ {
+  "first": "1.15.2",
+  "last": "1.15.4",
+  "line": 28,
+  "phrase": "དེ་བཞིན་ཉིད་དང་ཡང་དག་པའི་མཐའ་དང་མཚན་མ་མེད་པ",
+  "toc": "1.2.2",
+  "gloss": "དེ་བཞིན་ཉིད་དང་ཡང་དག་པའི་མཐའ་དང་མཚན་མ་མེད་པ་ད",
+  "note": "Lines 2-4 are one list of the synonyms, closed by 'ming gi rnam grangs so'; kept together."
+ },
+ {
+  "first": "1.16.1",
+  "last": "1.16.1",
+  "line": 28,
+  "phrase": "རྣམ་གྲངས་ཀྱི་དོན་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན",
+  "toc": "1.2.3",
+  "gloss": "རྣམ་གྲངས་ཀྱི་དོན་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གཞན་མི",
+  "note": "Covers both items of the line (gzhan min, phyin ci log ma yin)."
+ },
+ {
+  "first": "1.16.2",
+  "last": "1.16.2",
+  "line": 28,
+  "phrase": "མཚན་མ་དེ་འགོག་པའི་ཕྱིར",
+  "toc": "1.2.3",
+  "gloss": "མཚན་མ་དེ་འགོག་པའི་ཕྱིར་མཚན་མ་མེད་པ་སྟེ་མཚན་མ་",
+  "note": "Both items (de 'gog; 'phags pa'i spyod yul)."
+ },
+ {
+  "first": "1.16.3",
+  "last": "1.16.3",
+  "line": 28,
+  "phrase": "འཕགས་པའི་ཆོས་ཀྱི་རྒྱུ་ཡི་ཕྱིར",
+  "toc": "1.2.3",
+  "gloss": "འཕགས་པའི་ཆོས་ཀྱི་རྒྱུ་ཡི་ཕྱིར་ཆོས་ཀྱི་དབྱིངས་",
+  "note": ""
+ },
+ {
+  "first": "1.16.4",
+  "last": "1.16.4",
+  "line": 28,
+  "phrase": "འདི་དག་རྣམ་གྲངས་ཀྱི་དོན་ཏེ་གོ་རིམ་བཞིན",
+  "toc": "1.2.3",
+  "gloss": "འདི་དག་རྣམ་གྲངས་ཀྱི་དོན་ཏེ་གོ་རིམ་བཞིན་ནོ། །",
+  "note": "One closing sentence ('in order'); tiny but it is the only gloss of this line."
+ },
+ {
+  "first": "1.17.1",
+  "last": "1.17.1",
+  "line": 30,
+  "phrase": null,
+  "toc": "1.2.4",
+  "gloss": "སྟོང་པ་ཉིད་ཀྱི་རབ་ཏུ་དབྱེ་བ་ཇི་ལྟར་ཤེས་པར་བྱ་",
+  "note": ""
+ },
+ {
+  "first": "1.17.2",
+  "last": "1.17.2",
+  "line": 30,
+  "phrase": "དེ་ནི་དྲི་མ་དང་བཅས་པ་དང་དྲི་མ་མེད་པའི",
+  "toc": "1.2.4",
+  "gloss": "དེ་ནི་དྲི་མ་དང་བཅས་པ་དང་དྲི་མ་མེད་པའི་གནས་སྐབ",
+  "note": ""
+ },
+ {
+  "first": "1.17.3",
+  "last": "1.17.4",
+  "line": 30,
+  "phrase": "འོ་ན་དེ་འགྱུར་བའི་ཆོས་ཅན་ཡིན་པས",
+  "toc": "1.2.4",
+  "gloss": "འོ་ན་དེ་འགྱུར་བའི་ཆོས་ཅན་ཡིན་པས་ཇི་ལྟར་མི་རྟག",
+  "note": "Lines 3-4 are one simile (water, gold, space ... purified); starts at the objection it answers. The commentary text does not split the simile."
+ },
+ {
+  "first": "1.18.1",
+  "last": "1.18.1",
+  "line": 32,
+  "phrase": null,
+  "toc": "1.2.4",
+  "gloss": "གཞན་ཡང་སྟོང་པ་ཉིད་བཅུ་དྲུག་པོ་འདི་དག་དབྱེ་བ་ཡ",
+  "note": "Opening sentence on the sixteen emptinesses frames 1-18 onward."
+ },
+ {
+  "first": "1.18.2",
+  "last": "1.18.2",
+  "line": 32,
+  "phrase": "གནས་ཀྱི་གཞི་སྣོད་ཀྱི་འཇིག་རྟེན་དེ་ཡི",
+  "toc": "1.2.4",
+  "gloss": "གནས་ཀྱི་གཞི་སྣོད་ཀྱི་འཇིག་རྟེན་དེ་ཡི་སྟོང་པ་ཉ",
+  "note": ""
+ },
+ {
+  "first": "1.18.3",
+  "last": "1.18.3",
+  "line": 32,
+  "phrase": "ནང་གི་སྐྱེ་མཆེད་ལ་སོགས་པ་དེ་ཡང་བློ་གང་གིས",
+  "toc": "1.2.4",
+  "gloss": "ནང་གི་སྐྱེ་མཆེད་ལ་སོགས་པ་དེ་ཡང་བློ་གང་གིས་སྟོ",
+  "note": ""
+ },
+ {
+  "first": "1.18.4",
+  "last": "1.18.4",
+  "line": 32,
+  "phrase": "གང་ཕྱིར་དེ་ཡང་སྟོང་པ་ཉིད་དེ་སྟོང་པ་ཉིད་སྟོང་པ་ཉིད་དོ",
+  "toc": "1.2.4",
+  "gloss": "གང་ཕྱིར་དེ་ཡང་སྟོང་པ་ཉིད་དེ་སྟོང་པ་ཉིད་སྟོང་པ",
+  "note": "Also contains the framing sentence 'gang gi phyir byang chub sems dpa' sgrub par byed pa de yang stong pa nyid do, de gang yin zhe na', which anticipates the last line of 1-20 and leads into the reasons of 1-19 and 1-20."
+ },
+ {
+  "first": "1.19.1",
+  "last": "1.19.1",
+  "line": 32,
+  "phrase": "འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དགེ་བ་གཉིས",
+  "toc": "1.2.4",
+  "gloss": "འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དགེ་བ་གཉིས་ཐོབ་པར་",
+  "note": ""
+ },
+ {
+  "first": "1.19.2",
+  "last": "1.19.2",
+  "line": 34,
+  "phrase": null,
+  "toc": "1.2.4",
+  "gloss": "སྲིད་ཞི་གཉིས་ཀྱི་མཐའ་ལས་འདས་པའི་སྟོང་པ་ཉིད་ནི",
+  "note": ""
+ },
+ {
+  "first": "1.19.3",
+  "last": "1.19.3",
+  "line": 34,
+  "phrase": "འཁོར་བ་ནི་ཐོགས་མ་དང་ཐ་མ་མེད་པ་སྟེ",
+  "toc": "1.2.4",
+  "gloss": "འཁོར་བ་ནི་ཐོགས་མ་དང་ཐ་མ་མེད་པ་སྟེ་དེ་སྟོང་པ་ཉ",
+  "note": ""
+ },
+ {
+  "first": "1.19.4",
+  "last": "1.19.4",
+  "line": 34,
+  "phrase": "ཕུང་པོ་ལྷག་མེད་དུ་མྱ་ངན་ལས་འདས་པ་ནའང",
+  "toc": "1.2.4",
+  "gloss": "ཕུང་པོ་ལྷག་མེད་དུ་མྱ་ངན་ལས་འདས་པ་ནའང་དོར་བ་མེ",
+  "note": ""
+ },
+ {
+  "first": "1.20.1",
+  "last": "1.20.1",
+  "line": 34,
+  "phrase": "རང་བཞིན་དུ་གནས་པ་ནི་རང་བཞིན་ཏེ",
+  "toc": "1.2.4",
+  "gloss": "རང་བཞིན་དུ་གནས་པ་ནི་རང་བཞིན་ཏེ་དེའི་སྟོང་པ་ཉི",
+  "note": ""
+ },
+ {
+  "first": "1.20.2",
+  "last": "1.20.2",
+  "line": 34,
+  "phrase": "མཚན་དང་དཔེ་བྱད་ནི་རང་གི་མཚན་ཉིད",
+  "toc": "1.2.4",
+  "gloss": "མཚན་དང་དཔེ་བྱད་ནི་རང་གི་མཚན་ཉིད་ཡིན་ལ་དེའི་སྟ",
+  "note": ""
+ },
+ {
+  "first": "1.20.3",
+  "last": "1.20.3",
+  "line": 34,
+  "phrase": "སྟོབས་ལ་སོགས་པ་ནི་ཆོས་ཐམས་ཅད་དེ",
+  "toc": "1.2.4",
+  "gloss": "སྟོབས་ལ་སོགས་པ་ནི་ཆོས་ཐམས་ཅད་དེ་དེའི་སྟོང་པ་ཉ",
+  "note": ""
+ },
+ {
+  "first": "1.20.4",
+  "last": "1.20.4",
+  "line": 34,
+  "phrase": "བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱིས་སྒྲུབ་པར་བྱེད་དོ",
+  "toc": "1.2.4",
+  "gloss": "བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱིས་སྒྲུབ་པར་བྱེད་དོ། ",
+  "note": "One short closing clause; the same predicate is also anticipated in the framing sentence of line 32 (see 1.18.4)."
+ },
+ {
+  "first": "1.21.1",
+  "last": "1.21.2",
+  "line": 34,
+  "phrase": "གང་ཟག་དང་ནི་ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ",
+  "toc": "1.2.4",
+  "gloss": "གང་ཟག་དང་ནི་ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ་མེད་པ",
+  "note": ""
+ },
+ {
+  "first": "1.21.3",
+  "last": "1.21.4",
+  "line": 34,
+  "phrase": "དེ་ཡི་དངོས་པོ་མེད་པའི་དངོས་པོ་ཡོད་པ",
+  "toc": "1.2.4",
+  "gloss": "དེ་ཡི་དངོས་པོ་མེད་པའི་དངོས་པོ་ཡོད་པ་དེ་ནི་དེ་",
+  "note": "Lines 3-4 are one run; the closing sentence 'de gnyis ni gang zag dang chos su sgro 'dogs pa ... go rim bzhin no' summarises the whole stanza and falls in this unit."
+ },
+ {
+  "first": "1.22.1",
+  "last": "1.22.2",
+  "line": 36,
+  "phrase": null,
+  "toc": "1.2.5",
+  "gloss": "སྒྲུབ་པ་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་གལ་ཏེ་གཉེན་པོ་མ",
+  "note": "First condition and its consequence in one sentence."
+ },
+ {
+  "first": "1.22.3",
+  "last": "1.22.4",
+  "line": 36,
+  "phrase": "གལ་ཏེ་གཉེན་པོ་སྐྱེས་ཀྱང་རྣམ་པར་དག་པ",
+  "toc": "1.2.5",
+  "gloss": "གལ་ཏེ་གཉེན་པོ་སྐྱེས་ཀྱང་རྣམ་པར་དག་པ་དེ་མ་གྱུར",
+  "note": "Second condition and its consequence in one sentence."
+ },
+ {
+  "first": "1.23.1",
+  "last": "1.23.1",
+  "line": 36,
+  "phrase": "དེ་ལྟ་ན་སེམས་ནི་རང་བཞིན་གྱིས་འོད་གསལ་བས",
+  "toc": "1.2.5",
+  "gloss": "དེ་ལྟ་ན་སེམས་ནི་རང་བཞིན་གྱིས་འོད་གསལ་བས་ཉོན་མ",
+  "note": ""
+ },
+ {
+  "first": "1.23.2",
+  "last": "1.23.2",
+  "line": 36,
+  "phrase": "དེའི་ཕྱིར་དེ་ནི་དག་པ་དང་མ་དག་པ་ཡང་མིན་ནོ",
+  "toc": "1.2.5",
+  "gloss": "དེའི་ཕྱིར་དེ་ནི་དག་པ་དང་མ་དག་པ་ཡང་མིན་ནོ། །དེ",
+  "note": "Followed by the recap sentence (stong pa nyid kyi don bsdus pa ...) and the closing formula placed with 1-a."
+ }
+]

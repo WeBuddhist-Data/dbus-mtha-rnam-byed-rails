@@ -1,0 +1,29 @@
+[
+ {
+  "blocks": [
+   "5-a"
+  ],
+  "line": 158,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། ཐེག་པ་བླ་ན་མེད་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་ལྔ་པའོ",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། ཐེག་པ་བླ་ན་མེད་པའི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་ལྔ་པའོ།། །།",
+  "note": "Verbatim repeat of the root's chapter-end line ^5-a at the end of line 158 (closing formula of chapter 5), not a paraphrase."
+ },
+ {
+  "blocks": [
+   "a-1"
+  ],
+  "line": 160,
+  "phrase": null,
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ཞེས་བྱ་བའི་ཚིག་ལེའུར་བྱས་པ་འཕགས་པ་བྱམས་པས་མཛད་པ་རྫོགས་སོ།། །།",
+  "note": "Whole line 160 repeats the root's author colophon ^a-1 verbatim (treatise closing formula, authorship by Maitreya)."
+ },
+ {
+  "blocks": [
+   "b-1"
+  ],
+  "line": 162,
+  "phrase": null,
+  "evidence": "རྒྱ་གར་གྱི་མཁན་པོ་ཛི་ན་མི་ཏྲ་སྟེ་རྒྱལ་བའི་བཤེས་གཉེན་དང་ཤྲཱི་ལེནྡྲ་བོ་དྷི་སྟེ་ཁྲིམས་འབྱུང་དབང་པོ་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་བནྡེ་ཞང་སྣ་ནམ་ཡེ་ཤེས་སྡེས་བསྒྱུར་ཅིང་ཞུས་ཏེ་གཏན་ལ་ཕབ་པའོ།། །།",
+  "note": "Line 162 is the root's translator colophon ^b-1 expanded with interlinear glosses (Jinamitra = rgyal ba'i bshes gnyen, Silendrabodhi = khrims 'byung dbang po, 'Bande Zhang Sna nam Ye shes sde' for 'Bande Ye shes sde'); not a mere paraphrase. Line 164 (the commentary's own dedication note, no root counterpart) is not placed."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "blocks": [
+   "0-1"
+  ],
+  "line": 1,
+  "phrase": null,
+  "evidence": "༄༅། །དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ་བཞུགས་སོ། །",
+  "note": "Commentary's own title line: it embeds the root title but wraps it (dbus dang mtha' rnam par 'byed pa'i tshig le'ur byas pa zhes bya ba'i mchan 'grel bzhugs so). Not verbatim; only a near-quote of root 0-1 (... tshig le'ur byas pa bzhugs so)."
+ },
+ {
+  "blocks": [
+   "0-2"
+  ],
+  "line": 3,
+  "phrase": null,
+  "evidence": "རྒྱ་གར་སྐད་དུ། མདྷྱཱནྟ་བི་བྷཾ་ག་ཀཱ་རི་ཀཱ། བོད་སྐད་དུ། དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།",
+  "note": "Near-verbatim quotation of the root's Sanskrit and Tibetan title; spelling variant of the Sanskrit (མདྷྱཱནྟ vs root མ་དྷྱཱནྟ), otherwise identical."
+ },
+ {
+  "blocks": [
+   "0-3"
+  ],
+  "line": 3,
+  "phrase": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ",
+  "evidence": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ།",
+  "note": "Verbatim quotation of the homage; follows 0-2 in the same line."
+ },
+ {
+  "blocks": [
+   "1-a"
+  ],
+  "line": 38,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་དང་པོའོ",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་ཞེས་བྱ་བ་སྟེ་དང་པོའོ།།",
+  "note": "Verbatim closing formula of chapter 1, last sentence of line 38 (after the recap of the chapter)."
+ }
+]

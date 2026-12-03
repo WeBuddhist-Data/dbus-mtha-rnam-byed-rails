@@ -11,10 +11,14 @@
             "id": "90d961f3ee4f5e2a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "མཆན་འགྲེལ།-transcluded"
             }
           }
         ]
@@ -233,19 +237,23 @@
       }
     ]
   },
-  "active": "eb2538ea3fa47051",
+  "active": "90d961f3ee4f5e2a",
   "lastOpenFiles": [
-    "0-INBOX/temp/TX-mchan2/ch5/root.py",
-    "0-INBOX/temp/TX-mchan2/ch1/show.py",
-    "0-INBOX/temp/TX-mchan2/ch5/__pycache__/load.cpython-315.pyc",
-    "0-INBOX/temp/TX-mchan2/ch5/__pycache__",
-    "0-INBOX/temp/TX-mchan2/ch5/load.py",
-    "0-INBOX/temp/TX-mchan2/ch5",
-    "0-INBOX/temp/TX-mchan2/ch4/root4.txt",
-    "0-INBOX/temp/TX-mchan2/ch2",
-    "0-INBOX/temp/TX-mchan2/ch4",
-    "0-INBOX/temp/TX-mchan2/ch3",
-    "0-INBOX/temp/TX-mchan2/ch1",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded-དོན་མཚམས།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། དོན་མཚམས།-review-notes.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-review-notes.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/རྩ་བ། མཆན་འགྲེལ་གྱི་དོན་མཚམས།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ།-transcluded.md",
+    "0-INBOX/temp/TX-mchan2/placements.json",
+    "0-INBOX/temp/TX-mchan2/units.json",
+    "0-INBOX/temp/TX-mchan2/place_ch5.json",
+    "0-INBOX/temp/TX-mchan2/units_ch5.json",
+    "0-INBOX/temp/TX-mchan2/ch5/__pycache__/spec3.cpython-315.pyc",
+    "0-INBOX/temp/TX-mchan2/ch5/__pycache__/spec2.cpython-315.pyc",
+    "0-INBOX/temp/TX-mchan2/ch5/__pycache__/spec1.cpython-315.pyc",
+    "0-INBOX/temp/TX-mchan2/ch5/__pycache__/root.cpython-315.pyc",
+    "0-INBOX/temp/TX-mchan2/ch5/build.py",
+    "0-INBOX/temp/TX-mchan2/ch5/spec3.py",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ།/མཆན་འགྲེལ། TOC Tree.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
@@ -266,10 +274,6 @@
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན། དོན་མཚམས།-review-notes.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded-དོན་མཚམས།.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/རྩ་བ། མི་ཕམ་དགོངས་རྒྱན་གྱི་དོན་མཚམས།.md",
-    "0-INBOX/temp/toc-tree-qc-source-mipham-dgongs-rgyan.md",
-    "0-INBOX/temp/toc-tree-qc-mipham-dgongs-rgyan.md",
-    "0-INBOX/temp/toc-tree-mipham-dgongs-rgyan.md"
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded-དོན་མཚམས།.md"
   ]
 }

@@ -1,0 +1,659 @@
+[
+ {
+  "first": "4.1.1",
+  "last": "4.1.1",
+  "line": 94,
+  "phrase": "དེ་ལས་དྲན་པ་ཉེ་བར་བཞག་པ་ལས",
+  "toc": "4.1.1",
+  "gloss": "ལུས་ཀྱི་ནི་གནས་ངན་ལེན་རབ་ཏུ་སྟོན་ཏེ",
+  "note": "Opens at the lead-in sentence that names the four establishments of mindfulness (after the 4 / 4.1 headings 'gnyen po bsgom pa ni, byang chub kyi phyogs bsgom pa'); the verse's own words (body: gnas ngan len; feeling: srid rgyu) begin at 'lus kyi ni'. Treats both halves of the line (body, feeling)."
+ },
+ {
+  "first": "4.1.2",
+  "last": "4.1.2",
+  "line": 94,
+  "phrase": "བདག་ཏུ་མངོན་པར་ཞེན་པའི་གཞི་ནི་སེམས",
+  "toc": "",
+  "gloss": "བདག་ཏུ་མངོན་པར་ཞེན་པའི་གཞི་ནི་སེམས",
+  "note": "Covers both halves of the line: mind as basis of self-grasping (gzhi) and dharmas (ma rmongs)."
+ },
+ {
+  "first": "4.1.3",
+  "last": "4.1.3",
+  "line": 94,
+  "phrase": "དེ་ལྟར་བདེན་པ་བཞི་ལ་འཇུག་པར་བྱ་བས",
+  "toc": "",
+  "gloss": "དེ་ལྟར་བདེན་པ་བཞི་ལ་འཇུག་པར་བྱ་བས",
+  "note": "Very short: one clause."
+ },
+ {
+  "first": "4.1.4",
+  "last": "4.1.4",
+  "line": 94,
+  "phrase": "དྲན་པ་ཉེ་བར་བཞག་པ་བསྒོམ་པར་བྱའོ",
+  "toc": "",
+  "gloss": "དྲན་པ་ཉེ་བར་བཞག་པ་བསྒོམ་པར་བྱའོ",
+  "note": "Very short: closing clause of the paragraph. Commentary spells bzhag, root gzhag."
+ },
+ {
+  "first": "4.2.1",
+  "last": "4.2.1",
+  "line": 96,
+  "phrase": null,
+  "toc": "4.1.2",
+  "gloss": "དེའི་འོག་ཏུ་ཡང་དག་པར་སྤོང་བ་རྣམས་སྟོན་ཏེ",
+  "note": "Unit opens with the announcing sentence of the right abandonments; the line's own words (mi mthun phyogs, gnyen po) follow in 'mi mthun pa'i phyogs dang gnyen po rnams'."
+ },
+ {
+  "first": "4.2.2",
+  "last": "4.2.2",
+  "line": 96,
+  "phrase": "རྣམ་པ་ཐམས་ཅད་དུ་ཡོངས་སུ་ཤེས་ན",
+  "toc": "",
+  "gloss": "རྣམ་པ་ཐམས་ཅད་དུ་ཡོངས་སུ་ཤེས་ན",
+  "note": "Very short; continues the same clause as 4.2.1 (object then adverb+verb)."
+ },
+ {
+  "first": "4.2.3",
+  "last": "4.2.3",
+  "line": 96,
+  "phrase": "མི་མཐུན་པའི་ཕྱོགས་དེ་དག་སྤོང་ཞིང་",
+  "toc": "",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་དེ་དག་སྤོང་ཞིང་གཉེན་པོ་བསྐྱེད་པའི་ཕྱིར་བརྩོན་འགྲུས་ནི",
+  "note": ""
+ },
+ {
+  "first": "4.2.4",
+  "last": "4.2.4",
+  "line": 96,
+  "phrase": "མི་མཐུན་པའི་ཕྱོགས་མ་སྐྱེས་པ་མི་བསྐྱེད",
+  "toc": "",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་མ་སྐྱེས་པ་མི་བསྐྱེད་སྐྱེས་པ་སྤོང་",
+  "note": "The four efforts, ending 'rnam pa bzhi dag rab tu 'byung ngo'."
+ },
+ {
+  "first": "4.3.1",
+  "last": "4.3.1",
+  "line": 96,
+  "phrase": "དེ་སྤང་བའི་ཕྱིར་བརྩོན་འགྲུས་རྩོམ་པ་ན",
+  "toc": "4.1.3",
+  "gloss": "དེར་སེམས་གནས་པ་ལས་སུ་རུང་བ་ཉིད་ནི་རྫུ་འཕྲུལ་གྱི་རྐང་པ་བཞི་པོ་དག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.3.2",
+  "last": "4.3.2",
+  "line": 96,
+  "phrase": "དོན་རྣམས་ཐམས་ཅད་འབྱོར་བར་འགྱུར་བའི་རྒྱུ་ཡིན་ནོ",
+  "toc": "",
+  "gloss": "དོན་རྣམས་ཐམས་ཅད་འབྱོར་བར་འགྱུར་བའི་རྒྱུ་ཡིན་ནོ",
+  "note": "The following sentences (the four samadhis: 'grogs 'dun pa dang...; 'de phyir yang dag par spong ba'i 'og tu rdzu 'phrul gyi rkang pa rnams so') elaborate the four rkang pa of 4.3.1 and the order, and fall inside this unit by position."
+ },
+ {
+  "first": "4.3.3",
+  "last": "4.3.3",
+  "line": 96,
+  "phrase": "ལས་སུ་རུང་བ་དེ་ཡང་ཉེས་པ་ལྔ་སྤང་བའི་ཕྱིར",
+  "toc": "",
+  "gloss": "ཉེས་པ་ལྔ་སྤང་བའི་ཕྱིར་སྤོང་བའི་འདུ་བྱེད་བརྒྱད",
+  "note": "Opens at the sentence start (anaphoric 'las su rung ba de yang'); five faults + eight formations."
+ },
+ {
+  "first": "4.3.4",
+  "last": "4.3.4",
+  "line": 96,
+  "phrase": "བརྟེན་པའི་རྒྱུ་ལས་བྱུང་བའོ",
+  "toc": "",
+  "gloss": "བརྟེན་པའི་རྒྱུ་ལས་བྱུང་བའོ",
+  "note": "Very short: closing clause."
+ },
+ {
+  "first": "4.4.1",
+  "last": "4.4.1",
+  "line": 98,
+  "phrase": null,
+  "toc": "4.1.3.1",
+  "gloss": "ཏིང་ངེ་འཛིན་བསྒོམས་པ་ལ་ལེ་ལོ་དང་ནི་བསྒོམ་ཚུལ་གྱི་གདམས་ངག་རྣམས",
+  "note": "Opens with the question 'nyes pa lnga po de dag gang zhe na'. Both laziness and the instructions are in this one line."
+ },
+ {
+  "first": "4.4.2",
+  "last": "4.4.2",
+  "line": 98,
+  "phrase": "བརྗེད་པ་དང་བྱིང་བ་དང་རྒོད་པ་གཉིས་ཉེས་པ་གཅིག་ཏུ་བསྡུ་བ",
+  "toc": "",
+  "gloss": "བརྗེད་པ་དང་བྱིང་བ་དང་རྒོད་པ་གཉིས་ཉེས་པ་གཅིག་ཏུ་བསྡུ་བ",
+  "note": "Forgetting, sinking, excitement; the last two counted as one fault."
+ },
+ {
+  "first": "4.4.3",
+  "last": "4.4.3",
+  "line": 98,
+  "phrase": "དེ་གཉིས་ཞི་བའི་ཕྱིར་འདུ་མི་བྱེད་པ",
+  "toc": "",
+  "gloss": "དེ་གཉིས་ཞི་བའི་ཕྱིར་འདུ་མི་བྱེད་པ་དང་རབ་ཏུ་ཞི་བའི་ཚེ་ཡང་མངོན་པར་འདུ་བྱེད་པ་ཉིད",
+  "note": "Covers 'adu mi byed' and 'adu byed' (both in one line)."
+ },
+ {
+  "first": "4.4.4",
+  "last": "4.4.4",
+  "line": 98,
+  "phrase": "འདི་དག་ཉེས་པ་ལྔར་འདོད་དོ",
+  "toc": "",
+  "gloss": "འདི་དག་ཉེས་པ་ལྔར་འདོད་དོ",
+  "note": "Very short: closing formula."
+ },
+ {
+  "first": "4.5.1",
+  "last": "4.5.1",
+  "line": 98,
+  "phrase": "དེ་དག་གི་གཉེན་པོར་སྤོང་བའི་འདུ་བྱེད་བརྒྱད་ཇི་ལྟར་རྣམ་པར་བཞག་ཅེ་ན",
+  "toc": "4.1.3.2",
+  "gloss": "རྩོལ་བའི་གནས་འདུན་པ་དང་འདུན་པ་དེ་ལ་གནས་པ་རྩོལ་བ་དང་",
+  "note": "Opens with the question introducing the eight formations."
+ },
+ {
+  "first": "4.5.2",
+  "last": "4.5.2",
+  "line": 98,
+  "phrase": "གནས་འདུས་པའི་རྒྱུ་དད་པ་དང་",
+  "toc": "",
+  "gloss": "གནས་འདུས་པའི་རྒྱུ་དད་པ་དང་གནས་པ་སྩོལ་བའི་འབྲས་བུ་ཤིན་ཏུ་སྦྱང་བ་ཉིད་དུ་འགྱུར་བའོ",
+  "note": ""
+ },
+ {
+  "first": "4.5.3",
+  "last": "4.5.3",
+  "line": 100,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྤོང་བའི་འདུ་བྱེད་ལྷག་མ་བཞི་ནི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་དྲན་པ་དང་",
+  "note": ""
+ },
+ {
+  "first": "4.5.4",
+  "last": "4.5.4",
+  "line": 100,
+  "phrase": "བྱིང་དང་རྒོད་པ་རྟོགས་པ་ཤེས་བཞིན་དང་",
+  "toc": "",
+  "gloss": "བྱིང་དང་རྒོད་པ་རྟོགས་པ་ཤེས་བཞིན་དང་",
+  "note": "Very short."
+ },
+ {
+  "first": "4.6.1",
+  "last": "4.6.1",
+  "line": 100,
+  "phrase": "དེ་སྤོང་བའི་ཕྱིར་མངོན་པར་འདུ་བྱེད་པའི་སེམས་པ",
+  "toc": "",
+  "gloss": "དེ་སྤོང་བའི་ཕྱིར་མངོན་པར་འདུ་བྱེད་པའི་སེམས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.6.2",
+  "last": "4.6.2",
+  "line": 100,
+  "phrase": "བྱིང་བ་དང་རྒོད་པ་ཞི་བའི་ཚེ་རྣལ་དུ་འཇུག་པ",
+  "toc": "",
+  "gloss": "བྱིང་བ་དང་རྒོད་པ་ཞི་བའི་ཚེ་རྣལ་དུ་འཇུག་པ་སེམས་བཏང་སྙོམས་སུ་བྱེད་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.6.3",
+  "last": "4.6.3",
+  "line": 100,
+  "phrase": "དེའི་འོག་ཏུ་དབང་པོ་རྣམས་ཏེ",
+  "toc": "4.1.4",
+  "gloss": "རྫུ་འཕྲུལ་གྱི་རྐང་པ་རྣམས་ཀྱིས་སེམས་ལས་སུ་རུང་བ་དང་ཐར་པའི་ཆ་དང་མཐུན་པའི་དགེ་བའི་རྩ་བ་བསྐྱེད་ནས",
+  "note": ""
+ },
+ {
+  "first": "4.6.4",
+  "last": "4.6.4",
+  "line": 100,
+  "phrase": "དད་པས་བདེན་བཞིའི་བླང་དོར་ལ་འདུན་པ་ལ་དབང་བྱེད་པ",
+  "toc": "",
+  "gloss": "དད་པས་བདེན་བཞིའི་བླང་དོར་ལ་འདུན་པ་ལ་དབང་བྱེད་པ་དང་བརྩོན་འགྲུས་ཀྱི་དེ་ལ་སྦྱོར་བ་ལ་དབང་བྱེད་པ",
+  "note": "Faith controls aspiration; effort controls application."
+ },
+ {
+  "first": "4.7.1",
+  "last": "4.7.1",
+  "line": 100,
+  "phrase": "དྲན་པས་དེའི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་ལ་དབང་བྱེད་པ",
+  "toc": "",
+  "gloss": "དྲན་པས་དེའི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་ལ་དབང་བྱེད་པ",
+  "note": ""
+ },
+ {
+  "first": "4.7.2",
+  "last": "4.7.2",
+  "line": 100,
+  "phrase": "ཏིང་ངེ་འཛིན་གྱིས་སེམས་མི་འཕྲོ་བ་ལ་དབང་བྱེད་པ",
+  "toc": "",
+  "gloss": "ཤེས་རབ་ཀྱིས་རྣམ་པར་འབྱེད་པ་ལ་དབང་བྱེད་པ་དག་ཀྱང་ངོ",
+  "note": "Samadhi (mi 'phro) and wisdom (rnam par 'byed) in one unit as the line names both."
+ },
+ {
+  "first": "4.7.3",
+  "last": "4.7.4",
+  "line": 100,
+  "phrase": "དད་པ་ལ་སོགས་པ་དེ་དག་ཉིད་སྟོབས་དང་ལྡན་པར་གྱུར་པ",
+  "toc": "4.1.5",
+  "gloss": "སྟོབས་ཞེས་བྱ་སྟེ",
+  "note": "KEPT WHOLE (two lines): out of order. The first sentence glosses 'stobs ldan' (line 4) before the explanation of 'mi mthun phyogs ni srab pa'i phyir' (line 3), whose sentence ends again with 'stobs dang ldan pa'o'; only then does 'ci'i phyir...' explain 'bras bu phyi ma yin' (line 4)."
+ },
+ {
+  "first": "4.8.1",
+  "last": "4.8.1",
+  "line": 100,
+  "phrase": "དབང་པོ་རྣམས་དང་སྟོབས་རྣམས་ལ་དྲོ་བར་གྱུར་པ",
+  "toc": "",
+  "gloss": "དབང་པོ་རྣམས་དང་སྟོབས་རྣམས་ལ་དྲོ་བར་གྱུར་པ",
+  "note": "The sentence also names heat, peak, patience, supreme dharma (which belong to the next line's 'nges 'byed cha mthun'); split taken at the closing clause."
+ },
+ {
+  "first": "4.8.2",
+  "last": "4.8.2",
+  "line": 100,
+  "phrase": "ངེས་འབྱེད་ཆ་མཐུན་གཉིས་གཉིས་སོ",
+  "toc": "",
+  "gloss": "ངེས་འབྱེད་ཆ་མཐུན་གཉིས་གཉིས་སོ",
+  "note": "Very short: closing clause of the paragraph."
+ },
+ {
+  "first": "4.8.3",
+  "last": "4.8.3",
+  "line": 102,
+  "phrase": null,
+  "toc": "4.1.6",
+  "gloss": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ནི་རང་བཞིན་གྱི་ཡན་ལག་དང་དྲན་པ་ནི་བྱང་ཆུབ་ཀྱི་གནས་ཀྱི་ཡན་ལག་དང་",
+  "note": "Opens with 'de'i 'og tu mthong ba'i lam la byang chub kyi yan lag rnams te...'."
+ },
+ {
+  "first": "4.8.4",
+  "last": "4.8.4",
+  "line": 102,
+  "phrase": "གསུམ་པ་བརྩོན་འགྲུས་ནི་ངེས་པར་འབྱུང་བའི་ཡན་ལག་སྟེ",
+  "toc": "",
+  "gloss": "གསུམ་པ་བརྩོན་འགྲུས་ནི་ངེས་པར་འབྱུང་བའི་ཡན་ལག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.9.1",
+  "last": "4.9.1",
+  "line": 102,
+  "phrase": "བཞི་པ་དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་པ",
+  "toc": "",
+  "gloss": "བཞི་པ་དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་པ",
+  "note": ""
+ },
+ {
+  "first": "4.9.2",
+  "last": "4.9.2",
+  "line": 102,
+  "phrase": "ཤིན་ཏུ་སྦྱང་བ་དང་ཏིང་ངེ་འཛིན་དང་བཏང་སྙོམས་རྣམ་པ་གསུམ",
+  "toc": "",
+  "gloss": "ཤིན་ཏུ་སྦྱང་བ་དང་ཏིང་ངེ་འཛིན་དང་བཏང་སྙོམས་རྣམ་པ་གསུམ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་མེད་པའི་ཡན་ལག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.9.3",
+  "last": "4.9.3",
+  "line": 102,
+  "phrase": "འདི་ལ་ཤིན་ཏུ་སྦྱངས་པ་ནི",
+  "toc": "",
+  "gloss": "འདི་ལ་ཤིན་ཏུ་སྦྱངས་པ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་མེད་པའི་གཞི་སྟེ",
+  "note": "Covers 'gzhi' (shin tu sbyangs pa) and 'gnas' (ting nge 'dzin)."
+ },
+ {
+  "first": "4.9.4",
+  "last": "4.9.4",
+  "line": 102,
+  "phrase": "བཏང་སྙོམས་ནི་ཉོན་མོངས་པ་མེད་པའི་ངོ་བོ",
+  "toc": "",
+  "gloss": "བཏང་སྙོམས་ནི་ཉོན་མོངས་པ་མེད་པའི་ངོ་བོ་ཉིད་དུ་བསྟན་པ་ཡིན་ནོ",
+  "note": "Very short."
+ },
+ {
+  "first": "4.10.1",
+  "last": "4.10.1",
+  "line": 104,
+  "phrase": null,
+  "toc": "4.1.7",
+  "gloss": "ཡང་དག་པའི་ལྟ་བ་ནི་ཡོངས་སུ་གཅོད་པའི་ཡན་ལག་སྟེ",
+  "note": "Opens with 'de'i 'og tu bsgom pa'i lam gyi tshe lam gyi yan lag rnams te...'. The line has two items (yongs su gcod, go byed); both are treated here (lta ba / rtog pa; ngag)."
+ },
+ {
+  "first": "4.10.2",
+  "last": "4.10.2",
+  "line": 104,
+  "phrase": "ཡང་དག་པའི་ངག་དང་ལས་ཀྱི་མཐའ་དང་འཚོ་བ་སྟེ་རྣམ་པ་གསུམ",
+  "toc": "",
+  "gloss": "ཡང་དག་པའི་ངག་དང་ལས་ཀྱི་མཐའ་དང་འཚོ་བ་སྟེ་རྣམ་པ་གསུམ་ནི་གཞན་ཡིད་ཆེས་པར་བྱེད་པའི་ཡན་ལག",
+  "note": ""
+ },
+ {
+  "first": "4.10.3",
+  "last": "4.10.3",
+  "line": 104,
+  "phrase": "མི་མཐུན་པའི་ཕྱོགས་ཀྱི་གཉེན་པོར་ནི་ཡང་དག་པའི་རྩོལ་བ",
+  "toc": "",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་ཀྱི་གཉེན་པོར་ནི་ཡང་དག་པའི་རྩོལ་བ་དང་དྲན་པ་དང་ཏིང་ངེ་འཛིན",
+  "note": ""
+ },
+ {
+  "first": "4.10.4",
+  "last": "4.10.4",
+  "line": 104,
+  "phrase": "དེ་ལྟ་ན་ལམ་གྱི་ཡན་ལག་དེ་བརྒྱད་དོ",
+  "toc": "",
+  "gloss": "དེ་ལྟ་ན་ལམ་གྱི་ཡན་ལག་དེ་བརྒྱད་དོ",
+  "note": "Very short: closing clause."
+ },
+ {
+  "first": "4.11.1",
+  "last": "4.11.1",
+  "line": 106,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དེའང་ཡང་དག་པའི་ངག་གིས་ལྟ་བ་དང་",
+  "note": ""
+ },
+ {
+  "first": "4.11.2",
+  "last": "4.11.2",
+  "line": 106,
+  "phrase": "གཞན་ལ་རྣམ་པར་རིག་པར་བྱེད་པ་འདོད་ལ",
+  "toc": "",
+  "gloss": "གཞན་ལ་རྣམ་པར་རིག་པར་བྱེད་པ་འདོད་ལ",
+  "note": "Very short."
+ },
+ {
+  "first": "4.11.3",
+  "last": "4.11.3",
+  "line": 106,
+  "phrase": "ཡང་དག་པའི་རྩོལ་བས་སྒོམ་སྤང་ཉོན་མོངས་པའི་གཉེན་པོར",
+  "toc": "",
+  "gloss": "ཡང་དག་པའི་རྩོལ་བས་སྒོམ་སྤང་ཉོན་མོངས་པའི་གཉེན་པོར་བྱེད་པ",
+  "note": "Covers nyon mongs, nye ba'i nyon mongs, dbang (the three antidotes)."
+ },
+ {
+  "first": "4.11.4",
+  "last": "4.11.4",
+  "line": 106,
+  "phrase": "མི་མཐུན་པའི་ཕྱོགས་ཀྱི་གཉེན་པོའོ",
+  "toc": "",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་ཀྱི་གཉེན་པོའོ",
+  "note": "Very short: closing clause."
+ },
+ {
+  "first": "4.12.1",
+  "last": "4.12.1",
+  "line": 108,
+  "phrase": null,
+  "toc": "4.1.8",
+  "gloss": "གཉེན་པོ་བསྒོམ་པ་དེ་མདོར་བསྡུ་ན་རྣམ་པ་གསུམ་དུ་རིག་པར་བྱ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.12.2",
+  "last": "4.12.2",
+  "line": 108,
+  "phrase": "ཕྱིན་ཅི་ལོག་གི་བསྒོམ་སྤང་རྗེས་སུ་འབྲེལ་བ",
+  "toc": "",
+  "gloss": "ཕྱིན་ཅི་ལོག་གི་བསྒོམ་སྤང་རྗེས་སུ་འབྲེལ་བ་དང་བཅས་ཤིང་",
+  "note": "Covers 'rjes su 'brel bcas' and 'bzlog pa' (both in the line)."
+ },
+ {
+  "first": "4.12.3",
+  "last": "4.12.3",
+  "line": 108,
+  "phrase": "ངོ་བོ་ཕྱིན་ཅི་མ་ལོག་ཅིང་ཕྱིན་ཅི་ལོག་པ",
+  "toc": "",
+  "gloss": "ངོ་བོ་ཕྱིན་ཅི་མ་ལོག་ཅིང་ཕྱིན་ཅི་ལོག་པ",
+  "note": ""
+ },
+ {
+  "first": "4.12.4",
+  "last": "4.12.4",
+  "line": 108,
+  "phrase": "རྗེས་སུ་འབྲེལ་བ་མེད་པ་མི་སློབ་པའི་བསྒོམ་པའོ",
+  "toc": "",
+  "gloss": "རྗེས་སུ་འབྲེལ་བ་མེད་པ་མི་སློབ་པའི་བསྒོམ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.13.1",
+  "last": "4.13.2",
+  "line": 108,
+  "phrase": "ཉན་ཐོས་དང་རང་སངས་རྒྱས་རྣམས་ནི་རང་གི་རྒྱུད་དུ་གཏོགས་པའི",
+  "toc": "",
+  "gloss": "ལུས་ལ་སོགས་པ་ལ་དམིགས་ལ་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ནི",
+  "note": "KEPT WHOLE (two lines): line 1 is only the subject 'byang chub sems dpa' rnams kyi ni'; the commentary treats it inside the Hearers/Bodhisattvas contrast for dmigs, then for yid la byed pa, so the two lines are interleaved."
+ },
+ {
+  "first": "4.13.3",
+  "last": "4.13.3",
+  "line": 108,
+  "phrase": "ཉན་ཐོས་དང་རང་སངས་རྒྱས་རྣམས་ནི་ཅི་ནས་ཀྱང་",
+  "toc": "",
+  "gloss": "འཐོབ་པས་ཀྱང་དེ་ནི་ཁྱད་པར་དུ་འཕགས་སོ",
+  "note": "Attainment: non-abiding nirvana."
+ },
+ {
+  "first": "4.13.4",
+  "last": "4.13.4",
+  "line": 110,
+  "phrase": null,
+  "toc": "4.2",
+  "gloss": "གཉེན་པོ་བསྒོམ་པ་དེའི་གནས་གང་ཞེ་ན་རྒྱུ་ཡི་གནས་ནི་རིགས་ལ་གནས་པའི་གང་ཟག",
+  "note": "Opens with the question about the bases; line also contains 'zhugs pa' (ཞུགས་པའི་གནས་ནི་སེམས་བསྐྱེད་པ)."
+ },
+ {
+  "first": "4.14.1",
+  "last": "4.14.1",
+  "line": 110,
+  "phrase": "སྦྱོར་བའི་གནས་ནི་སེམས་བསྐྱེད་འབྲས་བུ་མ་ཐོབ",
+  "toc": "",
+  "gloss": "སྦྱོར་བའི་གནས་ནི་སེམས་བསྐྱེད་འབྲས་བུ་མ་ཐོབ་ཚུན་ཆད",
+  "note": ""
+ },
+ {
+  "first": "4.14.2",
+  "last": "4.14.2",
+  "line": 110,
+  "phrase": "བྱ་བ་དང་བཅས་པའི་གནས་ནི་སློབ་པ",
+  "toc": "",
+  "gloss": "བྱ་བ་དང་བཅས་པའི་གནས་ནི་སློབ་པ་དང་བྱ་བ་མེད་པའི་གནས་ནི་མི་སློབ་པ",
+  "note": ""
+ },
+ {
+  "first": "4.14.3",
+  "last": "4.14.3",
+  "line": 110,
+  "phrase": "དེ་ནི་བླ་མའི་གནས་ནི་བྱང་ཆུབ་སེམས་དཔའ",
+  "toc": "",
+  "gloss": "དེ་ནི་བླ་མའི་གནས་ནི་བྱང་ཆུབ་སེམས་དཔའ་དང་བླ་ན་མེད་པའི་གནས་ནི་རྫོགས་པའི་སངས་རྒྱས",
+  "note": ""
+ },
+ {
+  "first": "4.14.4",
+  "last": "4.14.4",
+  "line": 110,
+  "phrase": "མོས་པའི་གནས་ནི་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་མོས་པས",
+  "toc": "",
+  "gloss": "མོས་པའི་གནས་ནི་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་མོས་པས་སྤྱོད་པའི་ས་ཐམས་ཅད",
+  "note": ""
+ },
+ {
+  "first": "4.15.1",
+  "last": "4.15.1",
+  "line": 110,
+  "phrase": "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་འོག་ས་དྲུག་པོ",
+  "toc": "",
+  "gloss": "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་འོག་ས་དྲུག་པོ་དག་དང་ལུང་བསྟན་པའི་གནས་ནི་ས་བརྒྱད་པ",
+  "note": "Covers 'nges par 'byung ba' and 'lung bstan'."
+ },
+ {
+  "first": "4.15.2",
+  "last": "4.15.2",
+  "line": 110,
+  "phrase": "བརྗོད་པའི་གནས་ནི་ས་དགུ་པ",
+  "toc": "",
+  "gloss": "བརྗོད་པའི་གནས་ནི་ས་དགུ་པ་དང་ནི་དབང་བསྐུར་བའི་གནས་ནི་ས་བཅུ་པ",
+  "note": "Covers 'brjod pa' and 'dbang bskur'."
+ },
+ {
+  "first": "4.15.3",
+  "last": "4.15.3",
+  "line": 110,
+  "phrase": "ཕྱིན་པའི་གནས་ནི་ཆོས་ཀྱི་སྐུ",
+  "toc": "",
+  "gloss": "ཕྱིན་པའི་གནས་ནི་ཆོས་ཀྱི་སྐུ་དང་ནི་ཕན་ཡོན་གྱི་གནས་ནི་ལོངས་སྤྱོད་རྫོགས་པའི་སྐུ",
+  "note": "Covers 'phyin pa' and 'phan yon'."
+ },
+ {
+  "first": "4.15.4",
+  "last": "4.15.4",
+  "line": 110,
+  "phrase": "བྱ་བ་བསྒྲུབ་པའི་གནས་ནི་སྤྲུལ་པའི་སྐུ",
+  "toc": "",
+  "gloss": "བྱ་བ་བསྒྲུབ་པའི་གནས་ནི་སྤྲུལ་པའི་སྐུ་རུ་བསྟན་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.16.1",
+  "last": "4.16.1",
+  "line": 112,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཆོས་ཀྱི་དབྱིངས་ལ་རྣམ་པ་གསུམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.16.2",
+  "last": "4.16.2",
+  "line": 112,
+  "phrase": "མ་དག་པའི་གནས་ནི་རྒྱུའི་གནས་ནས་ཉེ་བར་བཟུང་",
+  "toc": "",
+  "gloss": "མ་དག་པའི་གནས་ནི་རྒྱུའི་གནས་ནས་ཉེ་བར་བཟུང་སྟེ་སྦྱོར་བའི་བར་དུ་དང་མ་དག་པ་དང་དག་པའི་གནས་ནི་སློབ་པ་རྣམས",
+  "note": "Covers 'ma dag' and 'ma dag dag pa'."
+ },
+ {
+  "first": "4.16.3",
+  "last": "4.16.3",
+  "line": 112,
+  "phrase": "རྣམ་པར་དག་པར་གྱུར་པའི་གནས་ནི་མི་སློབ་པ",
+  "toc": "",
+  "gloss": "རྣམ་པར་དག་པར་གྱུར་པའི་གནས་ནི་མི་སློབ་པ་སྟེ་ཅི་རིགས་སུ་སྦྱར་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "4.16.4",
+  "last": "4.16.4",
+  "line": 112,
+  "phrase": "གནས་རབ་ཏུ་དབྱེ་བ་འདི་ལས་ཇི་ལྟར་འོས་འོས་སུ",
+  "toc": "",
+  "gloss": "གནས་རབ་ཏུ་དབྱེ་བ་འདི་ལས་ཇི་ལྟར་འོས་འོས་སུ",
+  "note": "Very short: the line is only the pivot; its explanation runs into 4.17.1."
+ },
+ {
+  "first": "4.17.1",
+  "last": "4.17.1",
+  "line": 112,
+  "phrase": "འདི་ནི་རིགས་ལ་གནས་པའོ་འདི་ནི་ཞུགས་པའོ",
+  "toc": "",
+  "gloss": "འདི་ནི་རིགས་ལ་གནས་པའོ་འདི་ནི་ཞུགས་པའོ་ཞེས་གང་ཟག་རྣམ་པར་གཞག་པར་འདོད་དོ",
+  "note": ""
+ },
+ {
+  "first": "4.17.2",
+  "last": "4.17.2",
+  "line": 112,
+  "phrase": "འབྲས་བུ་ཐོབ་པ་གང་ཞེ་ན",
+  "toc": "4.3",
+  "gloss": "སྣོད་དུ་གྱུར་པ་དེ་ནི་གང་དགེ་བ་དང་རྗེས་སུ་མཐུན་པའི་རྣམ་པར་སྨིན་པར་བརྗོད་པ",
+  "note": "Opens with the question introducing the fruits."
+ },
+ {
+  "first": "4.17.3",
+  "last": "4.17.3",
+  "line": 112,
+  "phrase": "སྣོད་དུ་གྱུར་པ་དེ་ཡི་དབང་གིས",
+  "toc": "",
+  "gloss": "སྣོད་དུ་གྱུར་པ་དེ་ཡི་དབང་གིས་དགེ་བ་ཤས་ཆེར་གྱུར་པ་སྟོབས་དང་ནི",
+  "note": ""
+ },
+ {
+  "first": "4.17.4",
+  "last": "4.17.4",
+  "line": 112,
+  "phrase": "སྔོན་གོམས་པར་བྱས་པས་དགེ་བ་འདོད་པ",
+  "toc": "",
+  "gloss": "སྔོན་གོམས་པར་བྱས་པས་དགེ་བ་འདོད་པ་དང་དེ་ལྟ་གོམས་པས་དགེ་བ་འཕེལ་བ་དང་སྒྲིབ་པ་སྤོང་བས་རྣམ་པར་དག་པ་སྟེ",
+  "note": "Covers 'dod, 'phel, rnam dag."
+ },
+ {
+  "first": "4.18.1",
+  "last": "4.18.1",
+  "line": 112,
+  "phrase": "དེ་དག་འབྲས་བུ་ལྔ་དང་གོ་རིམ་བཞིན",
+  "toc": "",
+  "gloss": "དེ་དག་འབྲས་བུ་ལྔ་དང་གོ་རིམ་བཞིན་དང་",
+  "note": ""
+ },
+ {
+  "first": "4.18.2",
+  "last": "4.18.2",
+  "line": 112,
+  "phrase": "ཕྱི་མ་ཕྱི་མའི་འབྲས་བུ་རིགས་ལས་",
+  "toc": "",
+  "gloss": "ཕྱི་མ་ཕྱི་མའི་འབྲས་བུ་རིགས་ལས་སེམས་བསྐྱེད་པ་ཞེས་བྱ་བ་ལ་སོགས་པའོ་ཐོག་མའི་འབྲས་བུ་ནི་དང་པོར་འཇིག་རྟེན་ལས་འདས་པའི་ཆོས་ཐོབ་པ",
+  "note": "Covers 'phyi ma phyi ma' and 'thog ma' (both in the line)."
+ },
+ {
+  "first": "4.18.3",
+  "last": "4.18.3",
+  "line": 112,
+  "phrase": "དེ་གོམས་པར་བྱས་པའི་འབྲས་བུ་ནི་སློབ་པ",
+  "toc": "",
+  "gloss": "དེ་གོམས་པར་བྱས་པའི་འབྲས་བུ་ནི་སློབ་པ་རྣམས་དང་རྫོགས་པའི་འབྲས་བུ་ནི་མི་སློབ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.19.1",
+  "last": "4.19.1",
+  "line": 114,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྗེས་སུ་མཐུན་པའི་འབྲས་བུ་ནི་རྒྱུའི་དངོས་པོའི་ཕྱི་མ་ཕྱི་མ",
+  "note": "Covers 'rjes su mthun' and 'mi mthun phyogs'."
+ },
+ {
+  "first": "4.19.2",
+  "last": "4.19.2",
+  "line": 114,
+  "phrase": "ཉོན་མོངས་པ་བྲལ་བའི་འབྲས་བུ་ནི",
+  "toc": "",
+  "gloss": "ཉོན་མོངས་པ་བྲལ་བའི་འབྲས་བུ་ནི་གོམས་པར་བྱས་པའི་འབྲས་བུ་དང་རྫོགས་པའི་འབྲས་བུ",
+  "note": "Covers 'bral ba' and 'khyad par'."
+ },
+ {
+  "first": "4.19.3",
+  "last": "4.19.3",
+  "line": 114,
+  "phrase": "བླ་མའི་འབྲས་བུ་ནི་བྱང་ཆུབ་སེམས་དཔའི་ས",
+  "toc": "",
+  "gloss": "བླ་མའི་འབྲས་བུ་ནི་བྱང་ཆུབ་སེམས་དཔའི་ས་རྣམས་དང་ནི་བླ་ན་མེད་པའི་འབྲས་བུ་ནི་སངས་རྒྱས་ཀྱི་སའོ",
+  "note": ""
+ },
+ {
+  "first": "4.19.4",
+  "last": "4.19.4",
+  "line": 114,
+  "phrase": "འདི་དག་ཀྱང་འབྲས་བུ་གཞན་ཏེ་མདོར་བསྡུས་པ",
+  "toc": "",
+  "gloss": "འདི་དག་ཀྱང་འབྲས་བུ་གཞན་ཏེ་མདོར་བསྡུས་པ་ཡིན་པས",
+  "note": "Unit text then runs on into lines 116-118 (the bsdus don summaries, TOC 4.4-4.6), which have no verse lines; the next boundary is the 4-a formula in line 118."
+ }
+]
