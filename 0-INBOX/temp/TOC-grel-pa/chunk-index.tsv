@@ -1,0 +1,14 @@
+# source: 1-SOURCES\Commentaries\དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md
+# total_lines: 924
+# chunk_size: 150
+# overlap: 25
+# total_chunks: 8
+# columns: chunk_id	start_line	end_line  (1-based, inclusive; read with: sed -n 'START,ENDp' <source>)
+000	1	150
+001	126	275
+002	251	400
+003	376	525
+004	501	650
+005	626	775
+006	751	900
+007	876	924
