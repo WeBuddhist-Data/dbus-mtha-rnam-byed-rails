@@ -11,10 +11,14 @@
             "id": "0ab72f6ed75d2a4a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "འོད་ཟེར་ཕྲེང་བ།-transcluded"
             }
           }
         ]
@@ -76,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.7064552307129
+    "width": 345.7064552307129,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -194,9 +199,10 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "0ab72f6ed75d2a4a",
   "lastOpenFiles": [
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-review-notes.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་དོན་མཚམས།.md",
     "0-INBOX/temp/TX-odzer/place_ch5.json",
@@ -230,7 +236,6 @@
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_003.md",
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_006.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md"
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md"
   ]
 }
