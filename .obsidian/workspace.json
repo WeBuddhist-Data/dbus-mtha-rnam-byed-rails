@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised.md",
+                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised"
+              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།"
             }
           }
         ]
@@ -200,9 +200,10 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་དོན་མཚམས།.md",
     "0-INBOX/temp/TX-odzer/place_ch5.json",
     "0-INBOX/temp/TX-odzer/units_ch5.json",
@@ -234,7 +235,6 @@
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_005.md",
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_003.md",
     "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_001.md",
-    "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_006.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md"
+    "0-INBOX/temp/TOC-od-zer-phreng/enumerations/chunk_006.md"
   ]
 }
