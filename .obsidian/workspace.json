@@ -100,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.7064552307129,
-    "collapsed": true
+    "width": 345.7064552307129
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,8 +218,17 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "0ab72f6ed75d2a4a",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-grelbshad/ch1/rootlines.json",
+    "0-INBOX/temp/TX-grelbshad/ch1/find.py",
+    "0-INBOX/temp/TX-grelbshad/ch5/dump.py",
+    "0-INBOX/temp/TX-grelbshad/ch3",
+    "0-INBOX/temp/TX-grelbshad/ch4",
+    "0-INBOX/temp/TX-grelbshad/ch1",
+    "0-INBOX/temp/TX-grelbshad/ch2",
+    "0-INBOX/temp/TX-grelbshad/ch5",
+    "0-INBOX/temp/TX-grelbshad",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད། TOC Tree.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
     "0-INBOX/temp/toc-tree-qc-grel-bshad-nopointer.md",
@@ -229,15 +237,7 @@
     "0-INBOX/temp/toc-tree-qc-source-grel-bshad.md",
     "0-INBOX/temp/toc-tree-qc-grel-bshad.md",
     "0-INBOX/temp/TOC-grel-bshad/w-tree/sedGp5tnI",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/sedEcHlXC",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/sedxUkZSa",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/sedWqFKwN",
     "0-INBOX/temp/toc-tree-grel-bshad.md",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/p5-ch5.txt",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/p4-ch4.txt",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/p3-ch3.txt",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/p2-ch2.txt",
-    "0-INBOX/temp/TOC-grel-bshad/w-tree/p1-ch1.txt",
     "0-INBOX/temp/toc-enumerations-grel-bshad.md",
     "0-INBOX/temp/toc-candidates-grel-bshad.md",
     "0-INBOX/temp/TOC-grel-bshad/candidates/chunk_003.md",
@@ -255,7 +255,6 @@
     "0-INBOX/temp/TOC-grel-bshad/enumerations/chunk_007.md",
     "0-INBOX/temp/TOC-grel-bshad/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-grel-bshad/candidates/chunk_005.md",
-    "0-INBOX/temp/TOC-grel-bshad/enumerations/chunk_010.md",
-    "0-INBOX/temp/TOC-grel-bshad/enumerations/chunk_006.md"
+    "0-INBOX/temp/TOC-grel-bshad/enumerations/chunk_010.md"
   ]
 }
