@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།"
+              "title": "འགྲེལ་པ། TOC Tree"
             }
           }
         ]
@@ -198,8 +198,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "4d902f5422e5b6c4",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/temp/toc-tree-qc-source-grel-pa.md",
     "0-INBOX/temp/toc-tree-qc-grel-pa.md",
@@ -234,7 +235,6 @@
     "0-INBOX/temp/TOC-grel-pa",
     "0-INBOX/Untitled",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད། TOC Tree.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md"
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded.md"
   ]
 }
