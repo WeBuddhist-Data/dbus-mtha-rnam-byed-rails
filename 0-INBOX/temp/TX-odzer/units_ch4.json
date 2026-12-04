@@ -1,0 +1,506 @@
+[
+ {
+  "first": "4.1.1",
+  "last": "4.1.1",
+  "line": 257,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.1",
+  "gloss": "ལུས་ནི་གནས་ངན་ལེན་གྱི་གཞི་སྟེ",
+  "note": "Placed before the sa-bcad paragraph (l.257) that leads into the verse; the verse-specific announcement 'དང་པོ། གནས་ངན་ལེན་ཕྱིར་སོགས' is at l.259 start. Line 1 covers body (gnas ngan len) and feeling (sred rgyu)."
+ },
+ {
+  "first": "4.1.2",
+  "last": "4.1.2",
+  "line": 259,
+  "phrase": "སེམས་ནི་བདག་ཏུ་ལྟ་བའི་གཞི",
+  "toc": "",
+  "gloss": "ཆོས་ཐམས་ཅད་ལ་རྣམ་པརར་བརྟག་པའི་ཀུན་ཉོན་དང་རྣམ་བྱང་གི་ཆོས་ལ་རྨོངས་པ་མེད་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "4.1.3",
+  "last": "4.1.4",
+  "line": 259,
+  "phrase": "དེ་ལྟར་ན་བདེན་པ་བཞི་ལ",
+  "toc": "",
+  "gloss": "བདེན་པ་བཞི་ལ་འཇུག་པར་བྱ་བའི་ཕྱིར་ཐོག་མར་དྲན་པ་ཉེ་བར་བཞག་པ་བཞི་སྒོམ་པ",
+  "note": "Lines 3-4 are glossed in one clause (no shad between)."
+ },
+ {
+  "first": "4.2.1",
+  "last": "4.2.2",
+  "line": 261,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.2",
+  "gloss": "མི་མཐུན་ཕྱོགས་དང་སློང་བྱེད་གཉེན་པོ་རྣམས་རྣམ་པ་ཐམས་ཅད་དུ་ཡོངས་སུ་ཤེས་ན",
+  "note": "Lines 1-2 glossed in one clause."
+ },
+ {
+  "first": "4.2.3",
+  "last": "4.2.4",
+  "line": 261,
+  "phrase": "མི་མཐུན་པའི་ཕྱོགས་དེ་དག་སྤོང་བའི",
+  "toc": "",
+  "gloss": "བརྩོན་འགྲུས་ནི་རྣམ་པ་བཞི་དག་རབ་ཏུ་འབྱུང་སྟེ",
+  "note": "Lines 3-4 glossed in one clause; no shad before line 4's words."
+ },
+ {
+  "first": "4.3.1",
+  "last": "4.3.1",
+  "line": 263,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.3.1",
+  "gloss": "ཡུལ་དེར་རྩེ་གཅིག་ཏུ་གནས་ནས་སེམས་ལས་སུ་རུང་བ་ཉིད་དུ་གྱུར་པས་ནི",
+  "note": "Line start includes the parent sa-bcad 3.2.1.2.1.1.3 leading into the verse."
+ },
+ {
+  "first": "4.3.2",
+  "last": "4.3.2",
+  "line": 263,
+  "phrase": "མངོན་ཤེས་སོགས་ཀྱི་དོན་ཐམས་ཅད",
+  "toc": "",
+  "gloss": "དོན་ཐམས་ཅད་འབྱོར་བར་འགྱུར་རོ",
+  "note": "Cut right after 'གྱུར་པས་ནི།' (shad with no following space)."
+ },
+ {
+  "first": "4.3.3",
+  "last": "4.3.4",
+  "line": 263,
+  "phrase": "དེ་ལྟ་བུར་སེམས་ལས་སུ་རུང་བའི",
+  "toc": "",
+  "gloss": "ཉེས་པ་ལྔ་སྤོང་བར་བྱེད་པའི་འདུ་བྱེད་བརྒྱད་བརྟེན་པའི་རྒྱུ་ལས་བྱུང་བའོ",
+  "note": "Lines 3-4 glossed in one clause."
+ },
+ {
+  "first": "4.4.1",
+  "last": "4.4.2",
+  "line": 265,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.3.2.1",
+  "gloss": "ཏིང་ངེ་འཛིན་གྱི་གདམས་ངག་རྣམས་བརྗེད་པ",
+  "note": "Merged: the fault 'གདམས་ངག་རྣམས་བརྗེད་པ' straddles root lines 1-2 within one clause, so no shad lies between line 1's and line 2's explanation."
+ },
+ {
+  "first": "4.4.3",
+  "last": "4.4.3",
+  "line": 265,
+  "phrase": "ཏིང་ངེ་འཛིན་ལ་འཇུག་པའི་ཚེ",
+  "toc": "",
+  "gloss": "དེ་ལྟར་འདུ་མི་བྱེད་པ་ནི་སྒྲིབ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.4.4",
+  "last": "4.4.4",
+  "line": 265,
+  "phrase": "དེ་ལྟར་ན་ལེ་ལོ་ལ་སོགས་པ",
+  "toc": "",
+  "gloss": "འདི་དག་ནི་ཉེས་པ་ལྔར་འདོདདོ",
+  "note": ""
+ },
+ {
+  "first": "4.5.1",
+  "last": "4.5.2",
+  "line": 267,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.3.2.2",
+  "gloss": "འདུན་པའི་རྒྱུ་དད་པ་དང་། རྩོལ་བའི་འབྲས་བུ་ཤིན་ཏུ་སྦྱང་བ་ཉིད་དུ་གྱུར་པའོ",
+  "note": "Kept together: the commentary first explains the four antidotes jointly in reverse causal order (pliancy<-effort<-aspiration<-faith) before mapping them to gnas/gnas pa (line 1) and rgyu/'bras bu (line 2)."
+ },
+ {
+  "first": "4.5.3",
+  "last": "4.5.3",
+  "line": 267,
+  "phrase": "དེ་བཞིན་དུ་ཉེས་པ་གཞན་བཞིའི",
+  "toc": "",
+  "gloss": "དྲན་པས་གདམས་ངག་གི་དམིགས་པ་བརྗེད་པར་མ་གྱུར་པ་སེམས",
+  "note": "Opens with a sentence naming all four remaining antidotes (for 4.5.3-4.6.2) before taking them one by one."
+ },
+ {
+  "first": "4.5.4",
+  "last": "4.5.4",
+  "line": 267,
+  "phrase": "ཤེས་བཞིན་གྱིས་བྱིང་པ",
+  "toc": "",
+  "gloss": "བྱིང་པ་དང་རྒོད་པ་བྱུང་བ་ཤེས་ཤིང་རྟོགས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.6.1",
+  "last": "4.6.1",
+  "line": 267,
+  "phrase": "སེམས་པས་བྱིང་རྒོད",
+  "toc": "",
+  "gloss": "དེ་སྤོང་བའི་གཉེན་པོ་མངོན་པར་འདུ་བྱེད་པ",
+  "note": ""
+ },
+ {
+  "first": "4.6.2",
+  "last": "4.6.2",
+  "line": 267,
+  "phrase": "བཏང་སྙོམས་ཀྱིས་བྱིང་རྒོད",
+  "toc": "",
+  "gloss": "ཞི་ཚེ་རང་བབ་ཀྱིས་རྣལ་དུ་འཇུག་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.6.3",
+  "last": "4.6.4",
+  "line": 269,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.4",
+  "gloss": "ཐར་པའི་ཆ་དང་མཐུན་པའི་དགེ་བའི་རྩ་བ་བསྐྱེད་པར་བྱས་ནས་དད་པས",
+  "note": "Lines 3-4 run in one clause ('...བསྐྱེད་པར་བྱས་ནས་དད་པས...'), no shad before line 4's words."
+ },
+ {
+  "first": "4.7.1",
+  "last": "4.7.1",
+  "line": 269,
+  "phrase": "དྲན་པས་དམིགས་པ་བརྗེད་པར",
+  "toc": "",
+  "gloss": "དྲན་པས་དམིགས་པ་བརྗེད་པར་མ་གྱུར་བ",
+  "note": ""
+ },
+ {
+  "first": "4.7.2",
+  "last": "4.7.2",
+  "line": 269,
+  "phrase": "ཏིང་ངེ་འཛིན་གྱིས་སེམས་གཞན་དུ",
+  "toc": "",
+  "gloss": "ཤེས་རབ་ཀྱིས་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+  "note": ""
+ },
+ {
+  "first": "4.7.3",
+  "last": "4.7.3",
+  "line": 271,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.5.1",
+  "gloss": "རྣམས་ནི་སྲབ་པ་སྟེ་ཉམས་པར་གྱུར་པའི་ཕྱིར་ན",
+  "note": ""
+ },
+ {
+  "first": "4.7.4",
+  "last": "4.7.4",
+  "line": 271,
+  "phrase": "དད་སོགས་ལྔ་པོ་སྟོབས་དང་ལྡན",
+  "toc": "",
+  "gloss": "སྔ་མ་སྔ་མའི་འབྲས་བུ་ཕྱི་མ་ཕྱི་མ་ཡིན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "4.8.1",
+  "last": "4.8.2",
+  "line": 273,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.5.2",
+  "gloss": "སྟོབས་ལྔ་པོ་རྣམས་ཀྱི་གནས་སྐབས་ལ་ངེས་འབྱེད་ཆ་མཐུན་ཏེ",
+  "note": "Lines 1-2 glossed in one clause."
+ },
+ {
+  "first": "4.8.3",
+  "last": "4.8.3",
+  "line": 275,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.6",
+  "gloss": "དྲན་པ་ནི་བྱང་ཆུབ་ཀྱི་གནས་ཀྱི་ཡན་ལག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.8.4",
+  "last": "4.8.4",
+  "line": 275,
+  "phrase": "གསུམ་པ་བརྩོན་འགྲུས་ནི",
+  "toc": "",
+  "gloss": "ངེས་འབྱུང་གི་ཡན་ལག",
+  "note": ""
+ },
+ {
+  "first": "4.9.1",
+  "last": "4.9.1",
+  "line": 275,
+  "phrase": "བཞི་པ་དགའ་བ་ཕན་ཡོན",
+  "toc": "",
+  "gloss": "དགའ་བ་ཕན་ཡོན་གྱི་ཡན་ལག་ཡིན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "4.9.2",
+  "last": "4.9.2",
+  "line": 275,
+  "phrase": "ཤིན་སྦྱངས། ཏིང་འཛིན།",
+  "toc": "",
+  "gloss": "རྣམ་པ་གསུམ་ནི་ཉོན་མོངས་མེད་པའི་ཡན་ལག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.9.3",
+  "last": "4.9.4",
+  "line": 275,
+  "phrase": "དེ་ཡང་འདི་གསུམ་ལ་ཤིན་སྦྱངས",
+  "toc": "",
+  "gloss": "ཉོན་མོངས་མེད་པའི་ངོ་བོ་ཉིད་དུ་བསྟན་པ་ཡིན་ནོ",
+  "note": "Lines 3-4 glossed in one sentence."
+ },
+ {
+  "first": "4.10.1",
+  "last": "4.10.1",
+  "line": 277,
+  "phrase": null,
+  "toc": "3.2.1.2.1.1.7",
+  "gloss": "ཡང་དག་པའི་རྟོག་པ་དང་ངག་གཉིས་ནི་གཞན་ལ་གོ་བར་བྱེད་པ",
+  "note": ""
+ },
+ {
+  "first": "4.10.2",
+  "last": "4.11.4",
+  "line": 279,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཡོ་བྱད་བསྙུང་བ་དང་ལྡན་པ་གཞན་ལ་རིག་པར་བྱེད་ཅིང",
+  "note": "Kept together (7 lines, crosses blocks 4-10/4-11): the commentary interleaves the two stanzas. l.279 glosses 4.10.2 (speech/action/livelihood convince others) together with 4.11.1-2 (view, ethics, frugality made known); l.281 then glosses 4.10.3 (effort, mindfulness, samadhi as antidotes) together with 4.11.3-4 (klesha, upaklesha, mastery), and only at its end 4.10.4 ('ལམ་གྱི་ཡན་ལག་...རྣམ་པ་བརྒྱད་དོ'). No contiguous split in root order is possible."
+ },
+ {
+  "first": "4.12.1",
+  "last": "4.12.1",
+  "line": 283,
+  "phrase": null,
+  "toc": "3.2.1.2.1.2",
+  "gloss": "ཐོས་བསམ་གྱིས་དེ་ཁོ་ན་ཉིད་དང་རྗེས་སུ་མཐུན་པར་གཞལ་བས",
+  "note": ""
+ },
+ {
+  "first": "4.12.2",
+  "last": "4.12.2",
+  "line": 285,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཕྱིན་ཅི་ལོག་གི་སྒྲིབ་པ་རྗེས་སུ་འབྲེལ་བ་དང་བཅས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.12.3",
+  "last": "4.12.4",
+  "line": 285,
+  "phrase": "སྒོམ་པ་མཐར་ཕྱིན་པ",
+  "toc": "",
+  "gloss": "ཕྱིན་ཅི་ལོག་རྗེས་སུ་འབྲེལ་བ་མེད་པར་བསྒོམ་པའོ",
+  "note": "Lines 3-4 glossed in one sentence."
+ },
+ {
+  "first": "4.13.1",
+  "last": "4.13.3",
+  "line": 287,
+  "phrase": null,
+  "toc": "3.2.1.2.1.3",
+  "gloss": "ཁྱད་པར་གསུམ་གྱིས་འཕགས་ཏེ་གང་ཞེ་ན",
+  "note": "Kept together: the opening restates line 1 with line 3's predicate ('ཁྱད་པར་གསུམ་གྱིས་འཕགས') before treating line 2 (object, attention) and line 3's 'attainment', i.e. line 3 is treated out of order."
+ },
+ {
+  "first": "4.13.4",
+  "last": "4.13.4",
+  "line": 289,
+  "phrase": null,
+  "toc": "3.2.1.2.2.1.1",
+  "gloss": "རྒྱུའི་གནས་ནི་རིགས་ལ་གནས་པའི་གང་ཟག",
+  "note": "Line start includes the parent sa-bcad 3.2.1.2.2 / 3.2.1.2.2.1."
+ },
+ {
+  "first": "4.14.1",
+  "last": "4.14.1",
+  "line": 289,
+  "phrase": "སྦྱོར་བ་ཞེས་པ",
+  "toc": "",
+  "gloss": "འབྲས་བུ་ཉིད་བརྗོད་པ་ས་དང་པོ་ཐོབ་པ",
+  "note": ""
+ },
+ {
+  "first": "4.14.2",
+  "last": "4.14.2",
+  "line": 289,
+  "phrase": "ལམ་ལ་འབད་རྩོལ་གྱི་བྱ་བ",
+  "toc": "",
+  "gloss": "འབད་རྩོལ་གྱི་བྱ་བ་མེད་པའམ་མི་སློབ་པ་ས་བརྒྱད་པ",
+  "note": ""
+ },
+ {
+  "first": "4.14.3",
+  "last": "4.14.3",
+  "line": 289,
+  "phrase": "དེ་བཞིན་དུ་ནི་སློབ་པའི",
+  "toc": "",
+  "gloss": "བླ་ན་མེད་པ་མི་སློབ་ལམ་སངས་རྒྱས་ཉིད་ཀྱི་ས",
+  "note": ""
+ },
+ {
+  "first": "4.14.4",
+  "last": "4.14.4",
+  "line": 291,
+  "phrase": null,
+  "toc": "3.2.1.2.2.1.2",
+  "gloss": "འདས་པའི་ལམ་ལ་དངོས་སུ་འཇུག་པ་ས་དང་པོ",
+  "note": ""
+ },
+ {
+  "first": "4.15.1",
+  "last": "4.15.1",
+  "line": 291,
+  "phrase": "གཉིས་པ་ནས་བདུན་པའི་བར་དུ",
+  "toc": "",
+  "gloss": "ས་བརྒྱད་པར་ལུང་བསྟན་ཐོབ་པ",
+  "note": ""
+ },
+ {
+  "first": "4.15.2",
+  "last": "4.15.2",
+  "line": 291,
+  "phrase": "དགུ་པར་ཡང་དག་རིག་པ",
+  "toc": "",
+  "gloss": "ས་བཅུ་པར་འོད་ཟེར་ཆེན་པོས་དབང་བསྐུར་བ",
+  "note": ""
+ },
+ {
+  "first": "4.15.3",
+  "last": "4.15.3",
+  "line": 291,
+  "phrase": "སངས་རྒྱས་ཀྱི་ས་ལ་ཕྱིན་པ",
+  "toc": "",
+  "gloss": "ཕན་ཡོན་ཆེན་པོ་དང་ལྡན་པ་ལོངས་སྐུ",
+  "note": ""
+ },
+ {
+  "first": "4.15.4",
+  "last": "4.15.4",
+  "line": 291,
+  "phrase": "གདུལ་བྱའི་དོན་གྱི་བྱ་བ",
+  "toc": "",
+  "gloss": "གདུལ་བྱའི་དོན་གྱི་བྱ་བ་བསྒྲུབ་པ་སྤྲུལ་པའི་སྐུ",
+  "note": ""
+ },
+ {
+  "first": "4.16.1",
+  "last": "4.16.1",
+  "line": 293,
+  "phrase": null,
+  "toc": "3.2.1.2.2.2",
+  "gloss": "ཆོས་ཀྱི་དབྱིངས་ལ་གནས་པའི་གང་ཟག་གི་གནས་སྐབས་རྣམ་པ་གསུམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.16.2",
+  "last": "4.16.2",
+  "line": 293,
+  "phrase": "དྲི་མས་མ་དག་པ",
+  "toc": "",
+  "gloss": "སྒྲིབ་པ་མཐའ་དག་མ་དག་ལ་ཅི་རིགས་དག་པ",
+  "note": ""
+ },
+ {
+  "first": "4.16.3",
+  "last": "4.16.3",
+  "line": 293,
+  "phrase": "ཤིན་ཏུ་རྣམ་པར་དག་པ་སངས་རྒྱས",
+  "toc": "",
+  "gloss": "ཐ་སྙད་ཇི་ལྟར་རིགས་པར་སྦྱར་བ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.16.4",
+  "last": "4.17.1",
+  "line": 293,
+  "phrase": "ཇི་ལྟར་ན་གོང་དུ་བཤད་པའི",
+  "toc": "",
+  "gloss": "ཇི་ལྟར་འོས་འོས་སུ་གང་ཟག་གསུམ་པོའམ",
+  "note": "Merged across blocks: 'ཇི་ལྟར་འོས་འོས་སུ་གང་ཟག་གསུམ་པོའམ། ... རྣམ་པར་བཞག་པར་འདོད་དེ' glosses 4.16.4 and 4.17.1 in one clause. The unit runs through the mapping of the 18 stages to the three (ll.293-299, incl. the author's discussion of Vasubandhu/Sthiramati)."
+ },
+ {
+  "first": "4.17.2",
+  "last": "4.17.2",
+  "line": 301,
+  "phrase": null,
+  "toc": "3.2.1.2.3.1",
+  "gloss": "རྣམ་པར་སྨིན་པའི་འབྲས་བུར་བརྗོད་པ་ཡིན་ཏེ",
+  "note": "Line start includes the parent sa-bcad 3.2.1.2.3."
+ },
+ {
+  "first": "4.17.3",
+  "last": "4.17.3",
+  "line": 303,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྣོད་དུ་གྱུར་པ་དེའི་དབང་གིས་དགེ་བ་སྒྲུབ་པ་ལ་སྟོབས་དང་ལྡན་པ",
+  "note": ""
+ },
+ {
+  "first": "4.17.4",
+  "last": "4.17.4",
+  "line": 303,
+  "phrase": "དགེ་བ་ཡང་ནས་ཡང་དུ",
+  "toc": "",
+  "gloss": "མི་མཐུན་ཕྱོགས་རྣམ་པར་དག་པ་བྲལ་བའི་འབྲས་བུ",
+  "note": ""
+ },
+ {
+  "first": "4.18.1",
+  "last": "4.18.1",
+  "line": 303,
+  "phrase": "དེ་ལྟར་བཤད་མ་ཐག་པ",
+  "toc": "",
+  "gloss": "གོ་རིམ་བཞིན་ཡིན་ནོ",
+  "note": ""
+ },
+ {
+  "first": "4.18.2",
+  "last": "4.18.2",
+  "line": 305,
+  "phrase": null,
+  "toc": "3.2.1.2.3.2",
+  "gloss": "ཐོག་མ་ནི་མཐོང་ལམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.18.3",
+  "last": "4.18.3",
+  "line": 305,
+  "phrase": "མཐོང་ཟིན་དེ་གོམས་པར",
+  "toc": "",
+  "gloss": "གོམས་པ་ཡོངས་སུ་རྫོགས་པ་མཐར་ཕྱིན་ལམ",
+  "note": ""
+ },
+ {
+  "first": "4.19.1",
+  "last": "4.19.1",
+  "line": 307,
+  "phrase": null,
+  "toc": "",
+  "gloss": "མཐོང་ལམ་ལ་ནི་མི་མཐུན་ཕྱོགས་སུ་གྱུར་པའི་འབྲས་བུ",
+  "note": ""
+ },
+ {
+  "first": "4.19.2",
+  "last": "4.19.2",
+  "line": 307,
+  "phrase": "གོམས་པར་བྱས་པ་དང་རྫོགས་པ",
+  "toc": "",
+  "gloss": "ཁྱད་པར་གྱི་འབྲས་བུ་ཞེས་དང༌",
+  "note": ""
+ },
+ {
+  "first": "4.19.3",
+  "last": "4.19.3",
+  "line": 307,
+  "phrase": "བྱང་ཆུབ་སེམས་དཔའི་ས་ལ་བླ་མ",
+  "toc": "",
+  "gloss": "སངས་རྒྱས་ཀྱི་ས་ལ་བླ་ན་མེད་པའི་འབྲས་བུ",
+  "note": ""
+ },
+ {
+  "first": "4.19.4",
+  "last": "4.19.4",
+  "line": 307,
+  "phrase": "དེ་ལྟར་ན་འབྲས་བུའི་རྣམ་གྲངས",
+  "toc": "",
+  "gloss": "ལམ་མཐའ་དག་གི་འབྲས་བུ་མདོར་བསྡུས་ཏེ",
+  "note": ""
+ }
+]

@@ -1,0 +1,695 @@
+[
+ {
+  "first": "1.1.1",
+  "last": "1.1.1",
+  "line": 17,
+  "phrase": "དང་པོ། མཚན་ཉིད་སྒྲིབ་པ་སོགས་",
+  "toc": "3.1",
+  "gloss": "ཐོག་མར་ཤེས་པར་བྱ་བ་ཀུན་བྱང་གི་མཚན་ཉིད་བསྟན་ལ།",
+  "note": "Commentary introduces 1-1 as one stanza and lists its seven topics in root order; split per line at the shad boundaries where it moves to the next topic."
+ },
+ {
+  "first": "1.1.2",
+  "last": "1.1.2",
+  "line": 17,
+  "phrase": "དེ་བཞིན་དུ་དེ་ཁོ་ན་ཉིད་ལ་དམིགས་ནས་",
+  "toc": "",
+  "gloss": "གཉེན་པོ་སྒོམ་པའི་ཚུལ་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.1.3",
+  "last": "1.1.3",
+  "line": 17,
+  "phrase": "གཉེན་པོ་དེ་རང་རྒྱུད་ལ་",
+  "toc": "",
+  "gloss": "གཉེན་པོ་བསྒོམ་པའི་འབྲས་བུ་གང་ཐོབ་པ",
+  "note": ""
+ },
+ {
+  "first": "1.1.4",
+  "last": "1.1.4",
+  "line": 17,
+  "phrase": "སངས་རྒྱས་ཉིད་ཐོབ་པའི་",
+  "toc": "",
+  "gloss": "ཐེག་པ་བླ་ན་མེད་པའི་ཁྱད་ཆོས་",
+  "note": ""
+ },
+ {
+  "first": "1.2.1",
+  "last": "1.2.1",
+  "line": 19,
+  "phrase": "དང་པོ་ཡང་དག་མ་ཡིན་ཀུན་རྟོག་ཡོད།",
+  "toc": "3.2.1.1.1.1.1.1",
+  "gloss": "ཀུན་ཏུ་རྟོག་པ་ཙམ་རྫས་སུ་ཡོད་ཅེས་བྱ་སྟེ།",
+  "note": "Sa-bcad announces 1-2 to 1-3 as one range; placed before the innermost sa-bcad (higher division headings of line 19 left above it)."
+ },
+ {
+  "first": "1.2.2",
+  "last": "1.2.2",
+  "line": 21,
+  "phrase": "གཞན་དབང་གི་རྣམ་ཤེས་སམ་ཀུན་ཏུ་རྟོག་པ་དེ་ལ་",
+  "toc": "",
+  "gloss": "གཟུང་འཛིན་གཉིས་པོ་ནི་དེ་ལྟར་གྲུབ་པ་ཡོད་པ་མ་ཡིན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "1.2.3",
+  "last": "1.2.3",
+  "line": 21,
+  "phrase": "དེའི་ཕྱིར་ན་གཟུང་འཛིན་གཉིས་ཀྱིས་སྟོང་པའི་",
+  "toc": "",
+  "gloss": "ཆོས་ཉིད་ཀྱི་ཚུལ་དུ་ཡོད་པའམ་ཡོངས་སུ་གྲུབ་པ་ཡིན་ནོ།",
+  "note": ""
+ },
+ {
+  "first": "1.2.4",
+  "last": "1.2.4",
+  "line": 21,
+  "phrase": "སྟོང་ཉིད་དེ་ལ་ཡང་ནི་",
+  "toc": "",
+  "gloss": "ཀུན་རྟོག་དེ་ཆོས་ཅན་གྱི་ཚུལ་དུ་ཡོད་དོ།",
+  "note": ""
+ },
+ {
+  "first": "1.3.1",
+  "last": "1.3.1",
+  "line": 23,
+  "phrase": "དེ་བས་ན་ཀུན་རྟོག་རྫས་སུ་ཡོད་པའམ་",
+  "toc": "",
+  "gloss": "སྟོང་པ་ཁོ་ན་མ་ཡིན་ལ།",
+  "note": ""
+ },
+ {
+  "first": "1.3.2",
+  "last": "1.3.2",
+  "line": 23,
+  "phrase": "དེ་ལྟ་བས་ན་ཚུལ་དེ་ཉིད་ལ་དགོངས་ནས།",
+  "toc": "",
+  "gloss": "སོར་བཞག་ཚིག་ཐམས་ཅད་ཀྱིས་བཤད་པ་ཡིན་",
+  "note": ""
+ },
+ {
+  "first": "1.3.3",
+  "last": "1.3.3",
+  "line": 25,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཡོད་པར་ཁས་ལེན་པའམ་ཡོད་པར་འདོད་དགོས་ཏེ།",
+  "note": "Line 25 (Vasubandhu quote: what is absent / what remains exists) opens the existence/non-existence analysis that line 27 sums up as yod pas, med pas, yod pas; uncertain whether line 25 still belongs to 1.3.2."
+ },
+ {
+  "first": "1.3.4",
+  "last": "1.3.4",
+  "line": 27,
+  "phrase": "ཚུལ་དེ་ལྟ་བུར་རྟོགས་པ་ནི་",
+  "toc": "",
+  "gloss": "ཡོད་མེད་སྒྲོ་སྐུར་གྱི་མཐའ་དང་བྲལ་བ་དབུ་མའི་ལམ་ཡིན་ཏེ།",
+  "note": ""
+ },
+ {
+  "first": "1.4.1",
+  "last": "1.4.3",
+  "line": 29,
+  "phrase": null,
+  "toc": "3.2.1.1.1.1.1.2",
+  "gloss": "གཟུགས་སོགས་ཕྱི་རོལ་གྱི་དོན་དུ་སྣང་བ་དང་།",
+  "note": "Kept together: lines 1-2 and the first word of line 3 (rab tu skye'o) are glossed in one sentence (…སྣང་བའི་རྣམ་པར་ཤེས་པ་ནི་…རབ་ཏུ་སྐྱེ་སྟེ།); line 3 is split across that sentence and the next (de'i don med), so no line boundary exists between them."
+ },
+ {
+  "first": "1.4.4",
+  "last": "1.4.4",
+  "line": 29,
+  "phrase": "དེ་ལྟར་གཟུང་བ་དེ་མེད་པས་ན་",
+  "toc": "",
+  "gloss": "དེ་ལ་ལྟོས་ནས་འཛིན་པར་བཞག་པ་དེའང་མེད་དེ།",
+  "note": ""
+ },
+ {
+  "first": "1.5.1",
+  "last": "1.5.2",
+  "line": 29,
+  "phrase": "དེ་ལྟར་གཟུང་འཛིན་གཉིས་སུ་སྣང་བ་ཡོད་ཀྱང་",
+  "toc": "",
+  "gloss": "ཡང་དག་པ་མ་ཡིན་པའི་ཀུན་ཏུ་རྟོག་པ་དེ་ནི་རྫས་སུ་གྲུབ་པའམ་ཡོད་",
+  "note": "Kept together: one clause glosses both lines, with line 2's 'de phyir' (དེའི་ཕྱིར) coming before line 1's subject; no shad between them."
+ },
+ {
+  "first": "1.5.3",
+  "last": "1.5.3",
+  "line": 31,
+  "phrase": "དེ་ལྟར་ན་ཡང་གཟུང་འཛིན་གཉིས་སུ་",
+  "toc": "",
+  "gloss": "ཇི་ལྟར་སྣང་བ་དེ་བཞིན་དུ་ཡོད་པ་མ་ཡིན་པས་",
+  "note": ""
+ },
+ {
+  "first": "1.5.4",
+  "last": "1.5.4",
+  "line": 31,
+  "phrase": "དེ་ལྟ་བུའི་ཡང་དག་མིན་པའི་ཀུན་རྟོག་གམ་",
+  "toc": "",
+  "gloss": "གྲོལ་བ་ཞེས་བྱ་བར་འདོད་དེ",
+  "note": ""
+ },
+ {
+  "first": "1.6.1",
+  "last": "1.6.1",
+  "line": 33,
+  "phrase": "དང་པོ། བརྟག་པ་དང་ནི་",
+  "toc": "3.2.1.1.1.1.1.3.1",
+  "gloss": "ཀུན་ཏུ་བརྟག་པ་དང་ནི། གཞན་གྱི་དབང་དག་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.6.2",
+  "last": "1.6.2",
+  "line": 33,
+  "phrase": "ཡོངས་སུ་གྲུབ་པ་ཉིད་ཀྱང་ངོ་།",
+  "toc": "",
+  "gloss": "ཡོངས་སུ་གྲུབ་པ་ཉིད་ཀྱང་ངོ་།",
+  "note": ""
+ },
+ {
+  "first": "1.6.3",
+  "last": "1.6.3",
+  "line": 33,
+  "phrase": "ཇི་ལྟར་ན་ཕྱི་དོན་དུ་",
+  "toc": "",
+  "gloss": "དོན་མེད་ཀྱང་དོན་དུ་སྣང་བ་",
+  "note": ""
+ },
+ {
+  "first": "1.6.4",
+  "last": "1.6.4",
+  "line": 33,
+  "phrase": "གཟུང་འཛིན་གཉིས་པོ་ཡེ་ནས་དོན་ལ་",
+  "toc": "",
+  "gloss": "ཡོངས་སུ་གྲུབ་པ་ཡིན་པར་བཤད་དོ།",
+  "note": ""
+ },
+ {
+  "first": "1.7.1",
+  "last": "1.7.1",
+  "line": 35,
+  "phrase": null,
+  "toc": "3.2.1.1.1.1.1.3.2",
+  "gloss": "ཤེས་ཤིང་གོམས་པ་ལ་ནི་བརྟེན་ནས་སུ།",
+  "note": ""
+ },
+ {
+  "first": "1.7.2",
+  "last": "1.7.2",
+  "line": 35,
+  "phrase": "ཕྱི་དོན་རྫས་སུ་མི་དམིགས་པའི་",
+  "toc": "",
+  "gloss": "མི་དམིགས་པའི་རྟོག་པ་ནི་རབ་ཏུ་སྐྱེ་ལ།",
+  "note": ""
+ },
+ {
+  "first": "1.7.3",
+  "last": "1.7.3",
+  "line": 35,
+  "phrase": "དེ་ལྟར་ཕྱི་དོན་མི་དམིགས་པ་ལ་",
+  "toc": "",
+  "gloss": "མི་དམིགས་པ་ལ་བརྟེན་ནས་སུ།",
+  "note": ""
+ },
+ {
+  "first": "1.7.4",
+  "last": "1.7.4",
+  "line": 35,
+  "phrase": "འཛིན་པ་ཉིད་ཀྱང་མི་དམིགས་པ་ནི་",
+  "toc": "",
+  "gloss": "འཛིན་པ་ཉིད་ཀྱང་མི་དམིགས་པ་ནི་རབ་ཏུ་སྐྱེ་ཞིང་།",
+  "note": ""
+ },
+ {
+  "first": "1.8.1",
+  "last": "1.8.2",
+  "line": 35,
+  "phrase": "དེ་ཡི་ཕྱིར་ན་ཕྱི་དོན་",
+  "toc": "",
+  "gloss": "ཤེས་པའི་ངོ་བོ་ཉིད་དུ་གྲུབ་པ་ཡིན་ལ།",
+  "note": "Kept together: one clause glosses both lines (…དམིགས་པ་དེ་ནི་ཕྱི་དོན་མི་དམིགས་པའམ་…) with no shad between line 1 and line 2 material."
+ },
+ {
+  "first": "1.8.3",
+  "last": "1.8.3",
+  "line": 35,
+  "phrase": "དེ་ལྟ་བས་ན་སྣང་བ་ཐམས་ཅད་",
+  "toc": "",
+  "gloss": "རྣམ་པར་རིག་པ་ཙམ་གྱི་བདག་ཉིད་དུ་དམིགས་པ་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.8.4",
+  "last": "1.8.4",
+  "line": 35,
+  "phrase": "ཕྱི་དོན་དུ་མི་དམིགས་པ་གཉིས་ནི་",
+  "toc": "",
+  "gloss": "མཉམ་པའམ་དོན་འདྲ་བར་ཤེས་པར་བྱ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "1.9.1",
+  "last": "1.9.1",
+  "line": 37,
+  "phrase": "དང་པོ། ཡང་དག་མ་ཡིན་སོགས་",
+  "toc": "3.2.1.1.1.1.2.1",
+  "gloss": "རང་གི་ཀུན་ཏུ་རྟོག་པས་སོ།",
+  "note": "Sa-bcad covers 1-9 and 1-10 (ཚིགས་བཅད་གཉིས)."
+ },
+ {
+  "first": "1.9.2",
+  "last": "1.9.2",
+  "line": 37,
+  "phrase": "དེ་ནི་གཟུང་འཛིན་གཉིས་སུ་སྣང་བ་ཅན།",
+  "toc": "",
+  "gloss": "ཁམས་གསུམ་གྱིས་བསྡུས་པ་ཡི་སེམས་དང་སེམས་ལས་བྱུང་བ་ཐམས་ཅད་དོ།",
+  "note": ""
+ },
+ {
+  "first": "1.9.3",
+  "last": "1.9.3",
+  "line": 37,
+  "phrase": "དེ་ལ་གཙོ་བོའི་སེམས་",
+  "toc": "",
+  "gloss": "དོན་གྱི་ངོ་བོ་ཙམ་མཐོང་བའི་ཆ་ནས་",
+  "note": "The opening question names both main mind and mental factors; the answer then takes line 3 and line 4 in order."
+ },
+ {
+  "first": "1.9.4",
+  "last": "1.9.4",
+  "line": 37,
+  "phrase": "དོན་དེའི་ཁྱད་པར་གྱི་ཆོས་",
+  "toc": "",
+  "gloss": "སེམས་ལས་བྱུང་བ་ཞེས་བྱའོ།",
+  "note": ""
+ },
+ {
+  "first": "1.10.1",
+  "last": "1.10.1",
+  "line": 39,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྐྱེན་ནམ་རྒྱུའི་རྣམ་པར་ཤེས་པ་ཞེས་བྱ་སྟེ།",
+  "note": ""
+ },
+ {
+  "first": "1.10.2",
+  "last": "1.10.2",
+  "line": 39,
+  "phrase": "ཕྱོགས་གཉིས་པ་ཀུན་གཞི་",
+  "toc": "",
+  "gloss": "ཉེ་བར་ལོངས་སྤྱོད་པ་ཅན་ཡིན་ནོ།",
+  "note": ""
+ },
+ {
+  "first": "1.10.3",
+  "last": "1.10.3",
+  "line": 39,
+  "phrase": "སེམས་བྱུང་གི་དབྱེ་བ་ལའང་།",
+  "toc": "",
+  "gloss": "ཡོངས་སུ་གཅོད་པའི་ཚུལ་གྱིས་འཛིན་པ་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.10.4",
+  "last": "1.10.4",
+  "line": 39,
+  "phrase": "དེ་ལས་གཞན་པའི་སེམས་བྱུང་",
+  "toc": "",
+  "gloss": "ཡུལ་ལ་འཇུག་པར་བྱེད་པའི་ལས་ཅན་ཏེ།",
+  "note": ""
+ },
+ {
+  "first": "1.11.1",
+  "last": "1.11.1",
+  "line": 41,
+  "phrase": null,
+  "toc": "3.2.1.1.1.1.2.2",
+  "gloss": "ས་བོན་འདེབས་པའི་ཕྱིར།",
+  "note": "Sa-bcad covers 1-11 and 1-12."
+ },
+ {
+  "first": "1.11.2",
+  "last": "1.11.2",
+  "line": 43,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྐྱེ་གནས་སུ་ཁྲིད་པའི་ཕྱིར་དང༌།",
+  "note": ""
+ },
+ {
+  "first": "1.11.3",
+  "last": "1.11.3",
+  "line": 43,
+  "phrase": "སྐྱེ་མཆེད་དྲུག་གིས་",
+  "toc": "",
+  "gloss": "ཡོངས་སུ་རྫོགས་པར་བྱེད་པའི་ཕྱིར་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.11.4",
+  "last": "1.11.4",
+  "line": 43,
+  "phrase": "ཚོར་བས་རྣམ་སྨིན་",
+  "toc": "",
+  "gloss": "ཡང་སྲིད་ཕྱི་མ་ཉེ་བར་སྡུད་པའི་ཕྱིར་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.12.1",
+  "last": "1.12.1",
+  "line": 43,
+  "phrase": "ལེན་པས་ཡང་སྲིད་ལ་",
+  "toc": "",
+  "gloss": "སྐྱེ་བ་ཕྱི་མ་མངོན་དུ་འགྲུབ་པར་བྱེད་པའི་ཕྱིར་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.12.2",
+  "last": "1.12.2",
+  "line": 43,
+  "phrase": "སྐྱེ་བས་ནི་རྒ་བ་",
+  "toc": "",
+  "gloss": "སྡུག་བསྔལ་བར་བྱེད་པའི་ཕྱིར་ན་",
+  "note": ""
+ },
+ {
+  "first": "1.12.3",
+  "last": "1.12.4",
+  "line": 47,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཉོན་མོངས་པའི་ཀུན་ནས་ཉོན་མོངས་པ་ཞེས་བྱ་ཞིང་།",
+  "note": "Kept together: the 'seven' (rnam bdun) of line 4 is explained (སྡུག་བསྔལ་གྱི་གཞི་རྣམ་པ་བདུན) inside the run that treats line 3's three and two, before 'yang dag min rtog las' is glossed; line 4's words are split across the passage."
+ },
+ {
+  "first": "1.13.1",
+  "last": "1.13.1",
+  "line": 49,
+  "phrase": "དང་པོ་སྟོང་པ་ཉིད་སོགས་",
+  "toc": "3.2.1.1.1.2.1",
+  "gloss": "སྟོང་པ་ཉིད་ཀྱི་དོན་ནི་མདོར་བསྡུ་ན།",
+  "note": ""
+ },
+ {
+  "first": "1.13.2",
+  "last": "1.13.2",
+  "line": 49,
+  "phrase": "སྟོང་པ་ཉིད་ཀྱི་རང་གི་མཚན་ཉིད་",
+  "toc": "",
+  "gloss": "གཞན་ཡང་དེའི་མིང་གི་རྣམ་གྲངས་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.13.3",
+  "last": "1.13.3",
+  "line": 49,
+  "phrase": "རྣམ་གྲངས་དེའི་དོན་དང༌།",
+  "toc": "",
+  "gloss": "སྟོང་པ་ཉིད་ཀྱི་དབྱེ་བ་དང༌།",
+  "note": ""
+ },
+ {
+  "first": "1.13.4",
+  "last": "1.13.4",
+  "line": 49,
+  "phrase": "དེ་ལ་དྲི་བཅས་དྲི་མེད་དུ་",
+  "toc": "",
+  "gloss": "འཐད་པ་བསྒྲུབ་པ་དག་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "1.14.1",
+  "last": "1.14.2",
+  "line": 51,
+  "phrase": "དང་པོ་མཚན་ཉིད་ནི།",
+  "toc": "3.2.1.1.1.2.2.1",
+  "gloss": "སྟོང་པའི་མཚན་ཉིད་དེ།",
+  "note": "Kept together: 'dngos med pa'i' (end of line 1) and 'dngos po' (line 2) are glossed in one phrase (…དངོས་པོ་མེད་པའི་དངོས་པོ་ཉིད་ཡོད་པ་ནི་) with no shad between."
+ },
+ {
+  "first": "1.14.3",
+  "last": "1.14.4",
+  "line": 51,
+  "phrase": "དེ་ལྟར་གཟུང་འཛིན་གྱི་ངོ་བོར་",
+  "toc": "",
+  "gloss": "ཐ་དད་པ་དང་གཅིག་པའི་མཚན་ཉིད་མ་ཡིན་ཏེ།",
+  "note": "Kept together: both lines are stated first, then the reasons for line 3 (yod min / med min) and line 4 (gcig min / tha dad min) follow in one chain, so line 3's justification comes after line 4's statement."
+ },
+ {
+  "first": "1.15.1",
+  "last": "1.15.1",
+  "line": 53,
+  "phrase": null,
+  "toc": "3.2.1.1.1.2.2.2",
+  "gloss": "སྟོང་པ་ཉིད་ཀྱི་མིང་ནི་མདོར་བསྡུ་ན།",
+  "note": ""
+ },
+ {
+  "first": "1.15.2",
+  "last": "1.15.2",
+  "line": 53,
+  "phrase": "དེ་བཞིན་ཉིད་དང་།",
+  "toc": "",
+  "gloss": "ཡང་དག་པའི་མཐའ་དང་།",
+  "note": ""
+ },
+ {
+  "first": "1.15.3",
+  "last": "1.15.4",
+  "line": 53,
+  "phrase": "མཚན་མ་མེད་པ་དང་།",
+  "toc": "",
+  "gloss": "དོན་དམ་པ་དང་ཆོས་ཀྱི་དབྱིངས་ཞེས་བྱ་སྟེ།",
+  "note": "Kept together: no shad between don dam pa (line 3) and chos kyi dbyings (line 4)."
+ },
+ {
+  "first": "1.16.1",
+  "last": "1.16.1",
+  "line": 55,
+  "phrase": null,
+  "toc": "3.2.1.1.1.2.2.3",
+  "gloss": "གཞན་དུ་འགྱུར་བ་མིན་པའི་ཕྱིར་ན་",
+  "note": "The opening sentence names 'rnam grangs ... don' (line 4) as the frame before the line-by-line glosses; treated as frame, line 4 itself is glossed at the end."
+ },
+ {
+  "first": "1.16.2",
+  "last": "1.16.2",
+  "line": 55,
+  "phrase": "སྟོང་ཉིད་དེ་ནི་སྤྲོས་པའི་",
+  "toc": "",
+  "gloss": "ཡེ་ཤེས་དམ་པའི་སྤྱོད་ཡུལ་ཡིན་པའི་ཕྱིར་",
+  "note": ""
+ },
+ {
+  "first": "1.16.3",
+  "last": "1.16.3",
+  "line": 55,
+  "phrase": "དེ་ལ་དམིགས་ནས་ལམ་གྱི་",
+  "toc": "",
+  "gloss": "འཕགས་པའི་ཆོས་རྣམས་ཀྱི་རྒྱུའམ་དབྱིངས་",
+  "note": ""
+ },
+ {
+  "first": "1.16.4",
+  "last": "1.16.4",
+  "line": 55,
+  "phrase": "འདི་དག་གོང་གི་མིང་གི་",
+  "toc": "",
+  "gloss": "གོ་རིམ་བཞིན་དུ་སྦྱར་བར་བྱའོ།",
+  "note": ""
+ },
+ {
+  "first": "1.17.1",
+  "last": "1.17.2",
+  "line": 57,
+  "phrase": "དང་པོ། ཀུན་ནས་ཉོན་མོངས་སོགས་",
+  "toc": "3.2.1.1.1.2.2.4.1",
+  "gloss": "དྲི་བཅས་ཀྱི་དེ་བཞིན་ཉིད་དང་།",
+  "note": "Kept together: lines 1 and 2 are cross-paired (kun nyon + dri bcas, rnam dag + dri med) in one sentence."
+ },
+ {
+  "first": "1.17.3",
+  "last": "1.17.4",
+  "line": 57,
+  "phrase": "དྲི་མ་དང་བཅས་པ་ཡིན་ན་",
+  "toc": "",
+  "gloss": "ཡེ་ནས་རྣམ་པར་དག་པར་འདོད་དེ",
+  "note": "Kept together: one objection-and-reply glosses both lines; 'rnam par dag pa de bzhin du' (line 4) sits inside the line 3 clause with no shad."
+ },
+ {
+  "first": "1.18.1",
+  "last": "1.18.1",
+  "line": 59,
+  "phrase": null,
+  "toc": "3.2.1.1.1.2.2.4.2",
+  "gloss": "ནང་སྟོང་པ་ཉིད་ཅེས་བྱ་ཞིང་།",
+  "note": ""
+ },
+ {
+  "first": "1.18.2",
+  "last": "1.18.2",
+  "line": 59,
+  "phrase": "གནས་ཀྱི་གཞི་སྣོད་ཀྱི་",
+  "toc": "",
+  "gloss": "ཆེན་པོ་སྟོང་པ་ཉིད་ཅེས་བྱ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "1.18.3",
+  "last": "1.18.3",
+  "line": 61,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྟོང་པ་ཉིད་སྟོང་པ་ཉིད་ཅེས་བྱའོ།",
+  "note": ""
+ },
+ {
+  "first": "1.18.4",
+  "last": "1.18.4",
+  "line": 61,
+  "phrase": "སྟོང་པ་ཉིད་བསྒོམ་པ་གང་གི་ཕྱིར་ཡིན་ན་",
+  "toc": "",
+  "gloss": "ཞེས་མདོར་བསྟན་ནས།",
+  "note": ""
+ },
+ {
+  "first": "1.19.1",
+  "last": "1.19.1",
+  "line": 61,
+  "phrase": "དེ་ལ་ལམ་དང་འབྲས་བུའི་",
+  "toc": "",
+  "gloss": "དགེ་བ་གཉིས་པོ་ཡོངས་སུ་དག་པ་འཐོབ་པར་བྱ་བའི་ཕྱིར་བསྒོམས་ཏེ།",
+  "note": "Placed before the bridging question that opens the treatment of 1-19 to 1-20 (line 63 then names the range: ཚིགས་བཅད་གཉིས)."
+ },
+ {
+  "first": "1.19.2",
+  "last": "1.19.2",
+  "line": 63,
+  "phrase": "སྲིད་པ་དང་ཞི་བའི་མཐའ་ལས་",
+  "toc": "",
+  "gloss": "དུས་རྟག་ཏུ་སེམས་ཅན་ལ་ཕན་པར་བྱ་བའི་ཕྱིར་བསྒོམ་པ་ཡིན་ཏེ།",
+  "note": "Each line is treated by first naming its emptiness, then the purpose; the unit starts at the emptiness."
+ },
+ {
+  "first": "1.19.3",
+  "last": "1.19.3",
+  "line": 65,
+  "phrase": "ཐོག་མ་དང་ཐ་མ་མེད་པ་ནི་",
+  "toc": "",
+  "gloss": "འཁོར་བ་ཡོངས་སུ་གཏོང་བར་མི་བྱ་བའི་ཕྱིར་བསྒོམ་པ་སྟེ།",
+  "note": ""
+ },
+ {
+  "first": "1.19.4",
+  "last": "1.19.4",
+  "line": 65,
+  "phrase": "ཕུང་པོ་ལྷག་མེད་ཀྱི་དབྱིངས་སུ་",
+  "toc": "",
+  "gloss": "དོར་བ་མེད་པ་སྟོང་པ་ཉིད་ཅེས་བྱའོ།",
+  "note": ""
+ },
+ {
+  "first": "1.20.1",
+  "last": "1.20.1",
+  "line": 67,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རིགས་ཉིད་ཀྱང་རྣམ་པར་དག་པར་བྱ་བའི་ཕྱིར་བསྒོམ་སྟེ།",
+  "note": ""
+ },
+ {
+  "first": "1.20.2",
+  "last": "1.20.2",
+  "line": 67,
+  "phrase": "སངས་རྒྱས་ཀྱི་མཚན་དང་དཔེ་བྱད་ལ་",
+  "toc": "",
+  "gloss": "དཔེ་བྱད་བརྒྱད་ཅུ་དག་པ་འཐོབ་པར་བྱ་བའི་ཕྱིར་བསྒོམས་ཏེ།",
+  "note": ""
+ },
+ {
+  "first": "1.20.3",
+  "last": "1.20.3",
+  "line": 67,
+  "phrase": "སྟོབས་དང་མི་འཇིགས་པ་",
+  "toc": "",
+  "gloss": "ཆོས་ཐམས་ཅད་སྟོང་པ་ཉིད་དོ།",
+  "note": ""
+ },
+ {
+  "first": "1.20.4",
+  "last": "1.20.4",
+  "line": 67,
+  "phrase": "དེ་ལྟར་སྟོང་པ་ཉིད་དེ་དག་ལ་དམིགས་ནས་",
+  "toc": "",
+  "gloss": "བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱིས་ལམ་དེ་ལྟ་བུ་སྒྲུབ་པར་བྱེད་དོ།",
+  "note": ""
+ },
+ {
+  "first": "1.21.1",
+  "last": "1.21.2",
+  "line": 69,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དངོས་པོ་མེད་པའི་སྟོང་པ་ཉིད་ཅེས་བྱ་སྟེ།",
+  "note": "Kept together: one clause (…ཆོས་རྣམས་ཀྱི་བདག་གི་དངོས་པོ་མེད་པ་…) glosses both lines with no shad between."
+ },
+ {
+  "first": "1.21.3",
+  "last": "1.21.4",
+  "line": 69,
+  "phrase": "བདག་གཉིས་པོ་དེའི་དངོས་པོ་",
+  "toc": "",
+  "gloss": "དངོས་པོ་མེད་པའི་ངོ་བོ་ཉིད་སྟོང་པ་ཉིད་ཅེས་གསུངས་ཏེ།",
+  "note": "Kept together: line 4's 'de ni' is rendered by the resumptive དེ་ལ་ནི། that closes the line-3 clause, so the only shad before line 4's material falls inside it; nearest earlier shad is the line-3 start."
+ },
+ {
+  "first": "1.22.1",
+  "last": "1.22.1",
+  "line": 71,
+  "phrase": null,
+  "toc": "3.2.1.1.1.2.2.5",
+  "gloss": "གློ་བུར་གྱི་ཉོན་མོངས་པ་དང་བཅས་པའི་གནས་སྐབས་སུ་སྟོང་ཉིད་དེ་མ་གྱུར་པ་ཞིག་ན།",
+  "note": "Sa-bcad covers 1-22 and 1-23."
+ },
+ {
+  "first": "1.22.2",
+  "last": "1.22.2",
+  "line": 71,
+  "phrase": "དང་པོ་ནས་ཉོན་མོངས་པ་མེད་པའི་ཕྱིར་",
+  "toc": "",
+  "gloss": "ལུས་ཅན་ཐམས་ཅད་འབད་མེད་དུ་གྲོལ་བར་འགྱུར་རོ།",
+  "note": ""
+ },
+ {
+  "first": "1.22.3",
+  "last": "1.22.4",
+  "line": 71,
+  "phrase": "གལ་ཏེ་གཉེན་པོ་བསྒོམས་པས་",
+  "toc": "",
+  "gloss": "ལམ་ལ་འབད་པ་འབྲས་བུ་མེད་པར་འགྱུར་",
+  "note": "Kept together: no shad between the end of the line-3 protasis (དག་པར་སྣང་བ་མེད་ན་) and the line-4 apodosis."
+ },
+ {
+  "first": "1.23.1",
+  "last": "1.23.1",
+  "line": 73,
+  "phrase": null,
+  "toc": "",
+  "gloss": "གནས་ཚུལ་ལ་ཉོན་མོངས་པ་མ་ཡིན་ལ།",
+  "note": ""
+ },
+ {
+  "first": "1.23.2",
+  "last": "1.23.2",
+  "line": 73,
+  "phrase": "དེའི་ཕྱིར་ན་དབྱིངས་དེ་ནི་",
+  "toc": "",
+  "gloss": "དག་པ་དང་མ་དག་པ་ཉིད་དུ་བརྗོད་པར་བྱ་བ་མ་ཡིན་ནོ།",
+  "note": ""
+ }
+]

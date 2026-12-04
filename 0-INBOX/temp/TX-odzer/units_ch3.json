@@ -1,0 +1,578 @@
+[
+ {
+  "first": "3.1.1",
+  "last": "3.1.1",
+  "line": 139,
+  "phrase": null,
+  "toc": "3.2.1.1.3.1",
+  "gloss": "རྩ་བའི་དེ་ཁོ་ན་ཉིད་ངོ་བོ་ཉིད་གསུམ་དུ་བསྟན་པ",
+  "note": "sa-bcad + enumeration sentence; root/lakṣaṇa tattva clauses"
+ },
+ {
+  "first": "3.1.2",
+  "last": "3.1.2",
+  "line": 139,
+  "phrase": "དེ་གསུམ་ལ་མི་རྟག་སོགས་ཕྱིན་ཅི་མ་ལོག་པ",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "ཕྱིན་ཅི་མ་ལོག་པ་བདེན་པའི་དོན",
+  "note": ""
+ },
+ {
+  "first": "3.1.3",
+  "last": "3.1.3",
+  "line": 139,
+  "phrase": "དེ་གསུམ་ལ་ཀུན་བྱང་གི་འབྲས་བུ",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "འབྲས་བུ་དང་རྒྱུ་ཡི་དེ་ཁོ་ན་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.1.4",
+  "last": "3.1.4",
+  "line": 139,
+  "phrase": "དེ་གསུམ་ལ་རགས་པ་དང་ཕྲ་བའི",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "རགས་པ་དང་ཕྲ་བའི་དེ་ཁོ་ན་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.2.1",
+  "last": "3.2.1",
+  "line": 139,
+  "phrase": "དེ་གསུམ་ལ་གྲགས་པའི",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "རྣམ་པར་དག་པའི་ཡུལ་ཡིན་མིན་གྱི",
+  "note": ""
+ },
+ {
+  "first": "3.2.2",
+  "last": "3.2.2",
+  "line": 139,
+  "phrase": "དེ་གསུམ་གྱི་ནང་དུ་ཆོས་ལྔ",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "འཇུག་སོགས་བདུན་དབྱེ་བའི",
+  "note": ""
+ },
+ {
+  "first": "3.2.3",
+  "last": "3.2.4",
+  "line": 139,
+  "phrase": "དེ་གསུམ་ལ་མཁས་པའི་དེ་ཁོ་ན་ཉིད",
+  "toc": "3.2.1.1.3.1",
+  "gloss": "བདག་ཏུ་ལྟ་བའི་ཚུལ་མི་འདྲ་བ་བཅུའི་གཉེན་པོ",
+  "note": "kept together: 'mkhas' + 'rnam bcu' (139 end) and 'rnam bcu ... bdag lta'i gnyen po' are glossed in one sentence at the start of 141"
+ },
+ {
+  "first": "3.3.1",
+  "last": "3.3.1",
+  "line": 141,
+  "phrase": "གཉིས་པ་རྒྱས་པར་བཤད་པ་ལ།",
+  "toc": "3.2.1.1.3.2.1",
+  "gloss": "རང་གི་ངོ་བོས་རྟག་ཏུ་མེད་པ",
+  "note": "starts at the rgyas-bshad sa-bcad"
+ },
+ {
+  "first": "3.3.2",
+  "last": "3.3.2",
+  "line": 141,
+  "phrase": "ཀུན་ཏུ་རྟོག་པའི་ངོར་",
+  "toc": "3.2.1.1.3.2.1",
+  "gloss": "ཡོད་ཀྱང་། ཇི་ལྟར་སྣང་བ་དེ་ཁོ་ན་ལྟར",
+  "note": ""
+ },
+ {
+  "first": "3.3.3",
+  "last": "3.3.3",
+  "line": 141,
+  "phrase": "གཉིས་སྟོང་གི་ངོ་བོར་ཡོད་པ་དང་།",
+  "toc": "3.2.1.1.3.2.1",
+  "gloss": "གཟུང་འཛིན་གཉིས་མེད་པའི་དེ་ཁོ་ན་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.3.4",
+  "last": "3.3.4",
+  "line": 141,
+  "phrase": "དེ་ལྟར་ཀུན་བརྟགས་ཀྱི་ངོ་བོ་ཉིད་ལ་སོགས་པ",
+  "toc": "3.2.1.1.3.2.1",
+  "gloss": "གསུམ་དུ་འདོད་དོ",
+  "note": ""
+ },
+ {
+  "first": "3.4.1",
+  "last": "3.5.2",
+  "line": 143,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.2",
+  "gloss": "ཆོས་དང་གང་ཟག་རྫས་སུ་ཡོད་པར་སྒྲོ་འདོགས་པ",
+  "note": "kept together: 143-147 apply the whole sentence (chos/gang zag, gzung/'dzin, sgro 'dogs/skur 'debs, gang shes nas mi 'byung, mtshan nyid) to each of the three natures in turn, interleaving all six lines"
+ },
+ {
+  "first": "3.5.3",
+  "last": "3.5.3",
+  "line": 149,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "མི་རྟག་དོན་ནི་སོགས་ཀྱིས་བསྟན་ཏེ",
+  "note": "starts at the eightfold sa-bcad; 'med don' glossed in 151"
+ },
+ {
+  "first": "3.5.4",
+  "last": "3.5.4",
+  "line": 153,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "སྐད་ཅིག་གིས་སྐྱེ་ཞིང་འཇིག་པའི་མཚན་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.6.1",
+  "last": "3.6.1",
+  "line": 153,
+  "phrase": "ཡོངས་གྲུབ་ནི་སྔར་དྲི་བཅས་དང་།",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "ཕྱིས་དྲི་མ་མེད་པའི་གནས་སྐབས",
+  "note": ""
+ },
+ {
+  "first": "3.6.2",
+  "last": "3.6.2",
+  "line": 153,
+  "phrase": "དེས་ན་མི་རྟག་པའི་ཐ་སྙད་སྦྱར་བའི",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "རྩ་བའི་དེ་ཁོ་ན་ཉིད་གསུམ་པོར་གོ་རིམ་བཞིན",
+  "note": ""
+ },
+ {
+  "first": "3.6.3",
+  "last": "3.6.3",
+  "line": 155,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "སྡུག་བསྔལ་སྣ་ཚོགས་ལེན་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "3.6.4",
+  "last": "3.6.4",
+  "line": 155,
+  "phrase": "ཡོངས་གྲུབ་ནི་སྡུག་བསྔལ་དང་",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "ཚུལ་དུ་འབྲེལ་བའི་ཆ་ནས",
+  "note": ""
+ },
+ {
+  "first": "3.7.1",
+  "last": "3.7.1",
+  "line": 157,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "རང་གི་དངོས་པོ་ཉིད་དུ་མེད་པའི་ཕྱིར་སྟོང་པ",
+  "note": ""
+ },
+ {
+  "first": "3.7.2",
+  "last": "3.7.2",
+  "line": 157,
+  "phrase": "ཡོངས་གྲུབ་ནི་རང་བཞིན་གྱིས་ནི་སྟོང་པར་",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "སྟོང་པ་དེའི་ངོ་བོ་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.7.3",
+  "last": "3.7.3",
+  "line": 157,
+  "phrase": "དེ་བཞིན་དུ་ཀུན་བརྟགས་ནི་རང་གི་མཚན་ཉིད་མེད་པས",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "རང་གི་མཚན་ཉིད་མེད་པས་བདག་མེད་པ",
+  "note": ""
+ },
+ {
+  "first": "3.7.4",
+  "last": "3.7.4",
+  "line": 157,
+  "phrase": "གཞན་དབང་ནི་ཇི་ལྟར་སྣང་བའམ།",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "དེ་དང་མི་མཐུན་པའི་མཚན་ཉིད",
+  "note": ""
+ },
+ {
+  "first": "3.8.1",
+  "last": "3.8.1",
+  "line": 157,
+  "phrase": "ཡོངས་གྲུབ་ནི་རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པར་བསྟན་ཏེ",
+  "toc": "3.2.1.1.3.2.3.1",
+  "gloss": "སྟོང་པ་ཉིད་ཀྱི་རང་བཞིན་ཡིན་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "3.8.2",
+  "last": "3.8.2",
+  "line": 159,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "སྡུག་བསྔལ་གྱི་བདེན་པར་རང་རྣམ་པར་བཞག་པ",
+  "note": ""
+ },
+ {
+  "first": "3.8.3",
+  "last": "3.8.3",
+  "line": 159,
+  "phrase": "དེ་བཞིན་དུ་ཀུན་བརྟགས་ལ་ཞེན་པས",
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "བག་ཆགས་ཀྱི་ཀུན་འབྱུང",
+  "note": ""
+ },
+ {
+  "first": "3.8.4",
+  "last": "3.8.4",
+  "line": 159,
+  "phrase": "ཡོངས་གྲུབ་ནི་ཀུན་འབྱུང་བ་དེ་དང་མ་བྲལ་བ",
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "མ་བྲལ་བའི་ཀུན་འབྱུང",
+  "note": ""
+ },
+ {
+  "first": "3.9.1",
+  "last": "3.9.1",
+  "line": 159,
+  "phrase": "ཀུན་བརྟགས་ངོ་བོ་ཉིད་ཀྱིས་མི་སྐྱེ་བའི",
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "གཟུང་འཛིན་གཉིས་མ་གྲུབ་པའམ་མི་སྐྱེ་བ",
+  "note": ""
+ },
+ {
+  "first": "3.9.2",
+  "last": "3.9.2",
+  "line": 159,
+  "phrase": "ཡོངས་གྲུབ་ནི་གདོད་ནས་དྲི་མ་ཞི་བའི",
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "སོ་སོར་བརྟགས་འགོག་གི་ཆ་ནས་གཉིས་སུ་འདོད",
+  "note": ""
+ },
+ {
+  "first": "3.9.3",
+  "last": "3.10.1",
+  "line": 161,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.2",
+  "gloss": "ལམ་གྱི་བདེན་པ་ཡིན་པར་ཡང་དག་པར་བཤད",
+  "note": "kept together, out of order: 161 opens with 3.10.1 ('lam gyi bden pa yang dag bshad') and only then glosses yongs su shes / spang (3.9.3) and thob par mngon sum bya (3.9.4)"
+ },
+ {
+  "first": "3.10.2",
+  "last": "3.10.2",
+  "line": 163,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.3.1",
+  "gloss": "བཏགས་པའི་ཀུན་རྫོབ་ཀུན་བཏགས",
+  "note": ""
+ },
+ {
+  "first": "3.10.3",
+  "last": "3.10.3",
+  "line": 163,
+  "phrase": "དེ་བཞིན་དུ་བརྗོད་པའི་ཀུན་རྫོབ",
+  "toc": "3.2.1.1.3.2.3.3.1",
+  "gloss": "ཀུན་རྫོབ་ཀྱིས་བསྡུས་པ་དེ་དག་རགས་པ",
+  "note": ""
+ },
+ {
+  "first": "3.10.4",
+  "last": "3.10.4",
+  "line": 165,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.3.2.1",
+  "gloss": "ཡོངས་གྲུབ་གཅིག་པུ་ཡིན",
+  "note": ""
+ },
+ {
+  "first": "3.11.1",
+  "last": "3.11.1",
+  "line": 167,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.3.2.2",
+  "gloss": "ཐོབ་པ་དོན་དམ་པ་ནི་མྱ་ངན་ལས་འདས་པ",
+  "note": ""
+ },
+ {
+  "first": "3.11.2",
+  "last": "3.11.2",
+  "line": 167,
+  "phrase": "དེ་ལྟར་ན་དོན་དམ་རྣམ་པ་གསུམ་དུ་འདོད་དོ",
+  "toc": "3.2.1.1.3.2.3.3.2.2",
+  "gloss": "གཞི་འབྲས་ལམ་གསུམ་ལ་དོན་དམ་དུ་བཞག་པ",
+  "note": ""
+ },
+ {
+  "first": "3.11.3",
+  "last": "3.11.4",
+  "line": 167,
+  "phrase": "ཡང་ན་འགྱུར་མེད་ཡོངས་གྲུབ",
+  "toc": "3.2.1.1.3.2.3.3.2.2",
+  "gloss": "ཡོངས་གྲུབ་རྣམ་པ་གཉིས་སུ་དོན་དམ་ཐམས་ཅད་འདུས",
+  "note": "kept together: 'gyur med and phyin ci ma log are each glossed as a kind of yongs grub in the same clause that delivers 'yongs grub rnam pa gnyis'"
+ },
+ {
+  "first": "3.12.1",
+  "last": "3.12.2",
+  "line": 169,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.4",
+  "gloss": "འཇིག་རྟེན་ན་གྲགས་པའམ། རིགས་པས་གྲགས་པ",
+  "note": "kept together: 169 first explains both kinds of grags pa jointly, then maps them (kun brtags / gzhan dbang+yongs grub), and 171 gives an alternative reading of both lines"
+ },
+ {
+  "first": "3.12.3",
+  "last": "3.12.3",
+  "line": 173,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.5",
+  "gloss": "དབྱེ་བ་གཉིས་ཡོད་དེ",
+  "note": ""
+ },
+ {
+  "first": "3.12.4",
+  "last": "3.12.4",
+  "line": 173,
+  "phrase": "དེ་ལྟ་བུའི་དག་པའི་ཡེ་ཤེས་ཀྱི་ཡུལ་ཉིད",
+  "toc": "3.2.1.1.3.2.3.5",
+  "gloss": "ཡོངས་གྲུབ་གཅིག་པུ་ཁོ་ན་ཡིན་པར་བརྗོད",
+  "note": ""
+ },
+ {
+  "first": "3.13.1",
+  "last": "3.13.2",
+  "line": 175,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.6",
+  "gloss": "དངོས་པོ་ལྔའམ་ཆོས་ལྔར་གསུངས",
+  "note": "kept together: 177 glosses rgyu mtshan, rnam rtog and ming in one clause ('gsum po de ni gzhan dbang dang kun btags rnam pa gnyis su bsdu'); 175 is the five-dharma background under the sa-bcad"
+ },
+ {
+  "first": "3.13.3",
+  "last": "3.13.4",
+  "line": 177,
+  "phrase": "ཡང་དག་པའི་ཡེ་ཤེས་དང་། ཆོས་ཐམས་ཅད",
+  "toc": "3.2.1.1.3.2.3.6",
+  "gloss": "ཡོངས་གྲུབ་གཅིག་པུ་ཁོ་ནས་བསྡུས་པ",
+  "note": "kept together: ye shes and de bzhin nyid ('rab') are named and assigned to yongs grub alone in one sentence"
+ },
+ {
+  "first": "3.14.1",
+  "last": "3.14.1",
+  "line": 179,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.7",
+  "gloss": "དེ་བཞིན་ཉིད་ནི་རྣམ་བདུན་ལ",
+  "note": "starts at the sa-bcad; 179-183 enumerate all seven tathatā as background; the line-specific gloss is at 185"
+ },
+ {
+  "first": "3.14.2",
+  "last": "3.14.2",
+  "line": 185,
+  "phrase": "གནས་པ་དང་ལོག་པར་སྒྲུབ་པའམ་ངན་པར་ཞུགས་པ",
+  "toc": "3.2.1.1.3.2.3.7",
+  "gloss": "ཀུན་བཏགས་དང་གཞན་དབང་གཉིས་ལས་དབྱེ",
+  "note": ""
+ },
+ {
+  "first": "3.14.3",
+  "last": "3.14.4",
+  "line": 187,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.7",
+  "gloss": "ཡོངས་གྲུབ་གཅིག་པུར་འདུ་བས",
+  "note": "kept together: mtshan nyid, rnam rig, rnam dag and yang dag sgrub are treated as one group of four assigned to yongs grub alone"
+ },
+ {
+  "first": "3.15.1",
+  "last": "3.15.1",
+  "line": 189,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "བདག་གཅིག་པུར་ལྟ་བ",
+  "note": "starts at the mkhas-pa sa-bcad (189 lists all ten); gcig/rgyu/za ba glossed in 191"
+ },
+ {
+  "first": "3.15.2",
+  "last": "3.15.2",
+  "line": 193,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "བྱེད་པ་པོར་འཛིན་པ",
+  "note": ""
+ },
+ {
+  "first": "3.15.3",
+  "last": "3.15.3",
+  "line": 195,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "བདག་པོའམ་གཙོ་བོ",
+  "note": ""
+ },
+ {
+  "first": "3.15.4",
+  "last": "3.15.4",
+  "line": 197,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "རྣམ་པར་དག་པའི་གནས་སམ་གཞི",
+  "note": ""
+ },
+ {
+  "first": "3.16.1",
+  "last": "3.16.1",
+  "line": 197,
+  "phrase": "བདག་རྣལ་འབྱོར་ཅན་དུ་འཛིན་པ",
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "ཐེག་པ་ལ་མཁས་པས་སྤོང",
+  "note": "rnal 'byor can (197) and ma grol grol (199) both in this unit"
+ },
+ {
+  "first": "3.16.2",
+  "last": "3.16.2",
+  "line": 199,
+  "phrase": "དེ་ལྟར་ན་ཕུང་པོ་ལ་སོགས་པ་བཅུ་པོ",
+  "toc": "3.2.1.1.3.2.3.8.1",
+  "gloss": "བདག་ཏུ་ལྟ་བ་ཡིན",
+  "note": ""
+ },
+ {
+  "first": "3.16.3",
+  "last": "3.16.4",
+  "line": 201,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.1",
+  "gloss": "ངོ་བོ་ཉིད་གསུམ་དུ་འདུ་ཚུལ",
+  "note": "kept together: 201 opens with 'der 'du' (3.16.4) before glossing kun tu rtog / rnam rtog don / chos nyid don, and the form example re-applies all three"
+ },
+ {
+  "first": "3.17.1",
+  "last": "3.17.1",
+  "line": 203,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.1",
+  "gloss": "དུ་མ་ཉིད་དུ་དབྱེ་བ་ཡོད་པ",
+  "note": ""
+ },
+ {
+  "first": "3.17.2",
+  "last": "3.17.2",
+  "line": 203,
+  "phrase": "དུ་མའི་ཆོས་དེ་དག་རིགས་མཐུན་པའི",
+  "toc": "3.2.1.1.3.2.3.8.2.2.1",
+  "gloss": "ཡོངས་སུ་ཕྱེ་བའི་དོན",
+  "note": ""
+ },
+ {
+  "first": "3.17.3",
+  "last": "3.17.4",
+  "line": 207,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.2",
+  "gloss": "རྒྱུའམ་གཞིའམ་ས་བོན་གྱི་དོན",
+  "note": "kept together, out of order: 207 opens with 'sa bon don' (3.17.4) before 'dzin (207) and gzung / de 'dzin pa (209); 'gzhan du 'dod' glossed at end of 209"
+ },
+ {
+  "first": "3.18.1",
+  "last": "3.18.2",
+  "line": 211,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.3",
+  "gloss": "ཚོར་བ་ཉེ་བར་སྤྱོད་པའི་འབྱུང་སྒོ",
+  "note": "kept together: 'tshor' and 'don rnams yongs gcod' are each glossed with 'nyer spyod 'byung sgo' in the same clause"
+ },
+ {
+  "first": "3.18.3",
+  "last": "3.18.4",
+  "line": 215,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.4",
+  "gloss": "སྒྲོ་འདོགས་པ་མེད་ཅིང་སྐུར་འདེབས་མེད་པར",
+  "note": "kept together: rgyu, 'bras bu, rtsol ba are glossed only together with sgro 'dogs / skur 'debs med (215-221)"
+ },
+ {
+  "first": "3.19.1",
+  "last": "3.19.4",
+  "line": 223,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.5",
+  "gloss": "གནས་དང་གནས་མ་ཡིན་པ་ཤེས་པ",
+  "note": "kept together, out of order: 225 attaches 'gzhan dbang' (3.19.4) to every one of the seven items, 227 states 'gzhan dbang nyid kyi don te' and then returns to mi 'dod / 'dod (3.19.1), 229 to the rest"
+ },
+ {
+  "first": "3.20.1",
+  "last": "3.20.1",
+  "line": 231,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.6",
+  "gloss": "དབང་པོ་ཉེར་གཉིས་སུ་གསུངས",
+  "note": "starts at the sa-bcad; 231-233 list the 22 indriyas; 'dzin/gnas/rgyun mi 'chad glossed at start of 235"
+ },
+ {
+  "first": "3.20.2",
+  "last": "3.20.2",
+  "line": 235,
+  "phrase": "ཚོར་བ་བདེ་སོགས་ལྔ་པོས",
+  "toc": "3.2.1.1.3.2.3.8.2.2.6",
+  "gloss": "དག་པ་རྣམ་པ་གཉིས་ལ་དབང་བྱེད",
+  "note": ""
+ },
+ {
+  "first": "3.20.3",
+  "last": "3.20.3",
+  "line": 237,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.7",
+  "gloss": "འབྲས་བུ་སྤྱད་ཟིན་པ་དེ་ནི་འདས་པ",
+  "note": "past and present ('rgyu rnams spyad zin') in 237"
+ },
+ {
+  "first": "3.20.4",
+  "last": "3.20.4",
+  "line": 239,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.7",
+  "gloss": "རྒྱུ་འབྲས་གཉིས་ཀ་མ་སྤྱད་པ",
+  "note": "future ('de bzhin ... ma spyad pa')"
+ },
+ {
+  "first": "3.21.1",
+  "last": "3.21.1",
+  "line": 241,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.8",
+  "gloss": "ཚིགས་བཅད་གཅིག་གིས་བསྟན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "3.21.2",
+  "last": "3.22.2",
+  "line": 243,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.8",
+  "gloss": "ཀུན་འབྱུང་བའི་བདེན་པ་ཞེས་བྱའོ",
+  "note": "kept together, out of order: 243 glosses 'de yi rgyu ni sgrub pa yin' + 'kun 'byung ba yi bden pa' (3.21.2 = 3.22.1 repeated, 3.22.2) before 'de zhi ba dang gnyen po'i don / ldan pa'i phyir' (3.21.3-4) in the same line; the root repeats 3.21.2 as 3.22.1"
+ },
+ {
+  "first": "3.22.3",
+  "last": "3.23.1",
+  "line": 245,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.9",
+  "gloss": "ཉན་ཐོས་ཀྱི་ཐེག་པ་ཞེས་བྱའོ",
+  "note": "kept together: 245-249 run yon tan/skyon, gzhan las/bdag gis, shes pas, rnam mi rtog and nges par 'byung through each of the three vehicles in turn"
+ },
+ {
+  "first": "3.23.2",
+  "last": "3.23.4",
+  "line": 251,
+  "phrase": null,
+  "toc": "3.2.1.1.3.2.3.8.2.2.10",
+  "gloss": "རྒྱུ་ནི་ཀུན་གཞིའི་རྣམ་ཤེས་ཉིད",
+  "note": "kept together, out of order: 253 ends with 'tha ma nyid du bshad pa yin' (3.23.4), then 255 gives a second full reading of btags bcas / rgyur bcas / rab tu zhi ba / don bcas (3.23.2-3)"
+ }
+]

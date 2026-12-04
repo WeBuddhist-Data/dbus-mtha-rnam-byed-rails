@@ -1,0 +1,30 @@
+[
+ {
+  "blocks": [
+   "0-1",
+   "0-2"
+  ],
+  "line": 15,
+  "phrase": "དང་པོ། རྒྱ་གར་སྐད་དུ།",
+  "evidence": "དང་པོ། རྒྱ་གར་སྐད་དུ། མདྷྱཱནྟ་ཞེས་པ་བོད་སྐད་དུ། དབུས་",
+  "note": "TOC 1 (མཚན་དོན). The commentary explains the title once (Sanskrit and Tibetan); 0-1 (title line) and 0-2 (Skt/Tib title) share this one point. Placed after the four-part division sentence, before its first item."
+ },
+ {
+  "blocks": [
+   "0-3"
+  ],
+  "line": 17,
+  "phrase": null,
+  "evidence": "གཉིས་པ་ལ། འཕགས་པ་འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ། །ཞེས་པས་བསྟན།",
+  "note": "TOC 2 (འགྱུར་ཕྱག)."
+ },
+ {
+  "blocks": [
+   "1-a"
+  ],
+  "line": 73,
+  "phrase": "ལེའུའི་མཚན་ནི།",
+  "evidence": "ལེའུའི་མཚན་ནི། བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་ཀུན་བྱང་གི་མཚན་ཉིད་ཀྱི་ཚིག་ལེའུར་བཅད་པ་",
+  "note": "Chapter-name formula after ཞེས་སོ། །"
+ }
+]

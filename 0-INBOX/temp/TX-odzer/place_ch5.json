@@ -1,0 +1,29 @@
+[
+ {
+  "blocks": [
+   "5-a"
+  ],
+  "line": 436,
+  "phrase": "བསྟན་བཅོས་དབུས་མཐའ་རྣམ་འབྱེད་ཀྱི་ཐེག་པ",
+  "evidence": "བསྟན་བཅོས་དབུས་མཐའ་རྣམ་འབྱེད་ཀྱི་ཐེག་པ་བླ་ན་མེད་པའི་ལེའུའི་འགྲེལ་པའི་སྐབས་སོ",
+  "note": "Commentary's own chapter-5 closing formula."
+ },
+ {
+  "blocks": [
+   "a-1"
+  ],
+  "line": 438,
+  "phrase": null,
+  "evidence": "གཉིས་པ་མཛད་བྱང་ནི། བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ཞེས་བྱ་བའི་ཚིག་ལེའུར་བྱས་པ་འཕགས་པ་བྱམས་པས་མཛད་པ་རྫོགས་སོ",
+  "note": "Sa-bcad 4.2 (second part) then the author colophon quoted verbatim."
+ },
+ {
+  "blocks": [
+   "b-1"
+  ],
+  "line": 440,
+  "phrase": "འགྱུར་བྱང་ནི།",
+  "evidence": "འགྱུར་བྱང་ནི། རྒྱ་གར་གྱི་མཁན་པོ་ཛཱི་ན་མི་ཏྲ་དང་།",
+  "note": "Translator colophon quoted (spelling ཛཱི vs root ཛི)."
+ }
+]
