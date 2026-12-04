@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded.md",
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "འོད་ཟེར་ཕྲེང་བ།-transcluded"
+              "title": "འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.7064552307129,
-    "collapsed": true
+    "width": 345.7064552307129
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -199,11 +198,11 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "0ab72f6ed75d2a4a",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-review-notes.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/འོད་ཟེར་ཕྲེང་བ།-transcluded  Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།/རྩ་བ། འོད་ཟེར་ཕྲེང་བའི་དོན་མཚམས།.md",
     "0-INBOX/temp/TX-odzer/place_ch5.json",
     "0-INBOX/temp/TX-odzer/units_ch5.json",
