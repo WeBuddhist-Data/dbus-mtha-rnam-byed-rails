@@ -1,0 +1,731 @@
+[
+ {
+  "first": "5.1.1",
+  "last": "5.1.3",
+  "line": 1508,
+  "phrase": null,
+  "toc": "8",
+  "gloss": "ཐེག་པ་བླ་ན་མེད་པ་བཤད་པའི་སྐབས་སུ་བབ་སྟེ",
+  "note": "Chapter opening; root L1 quoted (with 'rgya cher') at end of l.1512, three unsurpassed explained l.1514-1526. Placed at chapter intro (TOC 8)."
+ },
+ {
+  "first": "5.1.4",
+  "last": "5.1.5",
+  "line": 1528,
+  "phrase": null,
+  "toc": "8.1",
+  "gloss": "སྒྲུབ་པ་བླ་ན་མེད་པ་ནི་ཕ་རོལ་ཏུ་ཕྱིན་པ་བཅུ་ལ་སྒྲུབ་པར",
+  "note": "TOC 8.1 pointer 1526 (+2 shift)."
+ },
+ {
+  "first": "5.2.1",
+  "last": "5.2.4",
+  "line": 1530,
+  "phrase": null,
+  "toc": "8.1.1",
+  "gloss": "དམ་པ་ནི་རྣམ་པ་བཅུ་གཉིས་ཏེ",
+  "note": "5.2.1-3 (list of six practices) never quoted separately; l.1530 opens by referring to them ('dam pa ... khyad par can med pa') and quotes 5.2.4."
+ },
+ {
+  "first": "5.3.1",
+  "last": "5.3.1",
+  "line": 1530,
+  "phrase": "དེའི་རྣམ་པ་བསྟན་པའི་ཕྱིར།",
+  "toc": "",
+  "gloss": "རྒྱ་ཆེ་བ་དམ་པ་ནི་འཇིག་རྟེན་གྱི་ཕུན་སུམ་ཚོགས་པ",
+  "note": ""
+ },
+ {
+  "first": "5.3.2",
+  "last": "5.3.2",
+  "line": 1539,
+  "phrase": "ཆེད་དུ་བྱ་བ་དམ་པ་ནི",
+  "toc": "",
+  "gloss": "སེམས་ཅན་ཐམས་ཅད་ཀྱི་དོན་བྱ་བའི་ཆེད་ཀྱི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "5.3.3",
+  "last": "5.3.3",
+  "line": 1545,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྒྱུན་མི་འཆད་པ་དམ་པ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.3.4",
+  "last": "5.3.4",
+  "line": 1549,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དབང་འབྱོར་བ་དམ་པ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.4.1",
+  "last": "5.4.1",
+  "line": 1553,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྩོལ་བ་དམ་པ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.4.2",
+  "last": "5.4.2",
+  "line": 1559,
+  "phrase": "འགྲུབ་པ་དམ་པ་ནི་ས་བཅུ་པ",
+  "toc": "",
+  "gloss": "བྱང་ཆུབ་སེམས་དཔའ་འགྲུབ་པ་དང་སངས་རྒྱས་འགྲུབ་པའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "5.4.3",
+  "last": "5.4.4",
+  "line": 1561,
+  "phrase": "དེའི་ཕྱིར་དམ་པའི་དོན་གྱིས་ན།",
+  "toc": "",
+  "gloss": "ཕ་རོལ་ཏུ་ཕྱིན་པ་བཅུར་འདོད་དོ་ཞེས་བྱ་བ་ནི",
+  "note": "Two lines cited and explained as one sentence."
+ },
+ {
+  "first": "5.5.1",
+  "last": "5.5.4",
+  "line": 1561,
+  "phrase": "ཁ་ཅིག་ཅེས་བྱ་བ་ནི",
+  "toc": "",
+  "gloss": "ཕ་རོལ་ཏུ་ཕྱིན་པ་རྣམས་ཀྱི་མིང་ཙམ་ཡང་མི་ཤེས་པ",
+  "note": "Whole stanza quoted as a list of names (l.1563-1566), not explained line by line."
+ },
+ {
+  "first": "5.6.1",
+  "last": "5.6.1",
+  "line": 1568,
+  "phrase": "ཆེད་དུ་བྱ་བ་དམ་པ་ནི་སེམས་ཅན",
+  "toc": "",
+  "gloss": "བྱང་ཆུབ་སེམས་དཔའི་སྦྱིན་པས་ནི་སེམས་ཅན་རྣམས་རྗེས་སུ་འཛིན་པའོ",
+  "note": "Lines 5.6.1-2 quoted at l.1570-1571; 5.6.1 explained l.1573."
+ },
+ {
+  "first": "5.6.2",
+  "last": "5.6.2",
+  "line": 1575,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཚུལ་ཁྲིམས་ཀྱིས་ནི་དེ་དག་ལ་གནོད་པར་མི་བྱེད་དོ",
+  "note": "Covers tshul khrims (l.1575) and bzod pa (l.1577)."
+ },
+ {
+  "first": "5.6.3",
+  "last": "5.6.3",
+  "line": 1579,
+  "phrase": null,
+  "toc": "",
+  "gloss": "བརྩོན་འགྲུས་ཀྱིས་ནི་ཡོན་ཏན་རྣམས་འཕེལ་བར་བྱེད་དོ",
+  "note": "Covers brtson 'grus (l.1579) and bsam gtan / 'jug nus (l.1581)."
+ },
+ {
+  "first": "5.6.4",
+  "last": "5.6.4",
+  "line": 1583,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཤེས་རབ་ཀྱིས་ནི་ཡང་དག་པའི་གདམས་ངག་བྱིན་པས་རྣམ་པར་གྲོལ་བར་བྱེད་དོ",
+  "note": ""
+ },
+ {
+  "first": "5.7.1",
+  "last": "5.7.1",
+  "line": 1585,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཐབས་ལ་མཁས་པའི་ཕ་རོལ་ཏུ་ཕྱིན་པས་ནི",
+  "note": "Covers thabs (mi zad) and smon lam (rtag 'jug, l.1589)."
+ },
+ {
+  "first": "5.7.2",
+  "last": "5.7.2",
+  "line": 1591,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ངེས་པ་ཞེས་བྱ་བའི་སྒྲས་ནི་རྒྱུན་མི་འཆད་པའི་རྣམ་གྲངས་སོ",
+  "note": "Covers stobs (nges par, l.1591) and ye shes (longs spyod, smin byed, l.1593)."
+ },
+ {
+  "first": "5.7.3",
+  "last": "5.7.4",
+  "line": 1595,
+  "phrase": "དམ་པ་སྒྲུབ་པ་བཤད་པའི་འོག་ཏུ",
+  "toc": "8.1.2",
+  "gloss": "མདོ་ལ་སོགས་པ་ཇི་ལྟར་བཏགས་པའི་ཆོས་རྣམས་ཞེས་བྱ་བ་ནི",
+  "note": "Two lines quoted together (l.1597-1598) and explained as one clause."
+ },
+ {
+  "first": "5.8.1",
+  "last": "5.8.2",
+  "line": 1606,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཐོས་པ་དང་། བསམས་པ་དང་། བསྒོམས་པ་ལས་བྱུང་བའི་ཤེས་རབ་ཀྱིས",
+  "note": "Not quoted; 'shes rab gsum' (5.8.2) explained first, then 'rgyun du' (= rtag par, 5.8.1) — out of order, kept together."
+ },
+ {
+  "first": "5.8.3",
+  "last": "5.8.3",
+  "line": 1606,
+  "phrase": "དེ་བས་ན་ཤེས་རབ་རྣམ་པ་གསུམ་གྱིས",
+  "toc": "",
+  "gloss": "ཁམས་ནི་རིགས་དང་ས་བོན་ནོ",
+  "note": "5.8.3-4 quoted at l.1608-1609."
+ },
+ {
+  "first": "5.8.4",
+  "last": "5.8.4",
+  "line": 1611,
+  "phrase": "བསྒོམས་པ་ལས་བྱུང་བ་ནི་དོན་འགྲུབ་པར",
+  "toc": "",
+  "gloss": "དོན་གྲུབ་པ་ནི་དེ་ཁོ་ན་ཁོང་དུ་ཆུད་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.9.1",
+  "last": "5.9.2",
+  "line": 1611,
+  "phrase": "ཡིད་ལ་བྱེད་པ་སྒྲུབ་པ་འདི་ཡང་འཁོར་དང་བཅས་པར",
+  "toc": "",
+  "gloss": "ཆོས་སྤྱོད་པ་དག་གོ",
+  "note": "Two lines quoted together (l.1613-1614)."
+ },
+ {
+  "first": "5.9.3",
+  "last": "5.9.3",
+  "line": 1616,
+  "phrase": "དེ་དག་ཀྱང་མི་ཤེས་ནས།",
+  "toc": "",
+  "gloss": "མཆོད་པ་ནི་མེ་ཏོག་དང་།",
+  "note": ""
+ },
+ {
+  "first": "5.9.4",
+  "last": "5.9.4",
+  "line": 1618,
+  "phrase": "གཞན་ཀློག་པ་ལ་ཉན་པ་ནི",
+  "toc": "",
+  "gloss": "ལེན་པ་ནི་དང་བ་ཆེན་པོས་བདག་ལ་བདོག་པར་བྱེད་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.10.1",
+  "last": "5.10.1",
+  "line": 1618,
+  "phrase": "ཚིག་དང་དོན་འཆད་པ་ནི",
+  "toc": "",
+  "gloss": "ཁ་ཏོན་དུ་བྱེད་པ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.10.2",
+  "last": "5.10.2",
+  "line": 1618,
+  "phrase": "སེམས་པ་ནི་རིགས་པའི",
+  "toc": "",
+  "gloss": "བསྒོམ་པ་ནི་མཉམ་པར་གཞག་པའི་ཤེས་རབ་ཀྱིས",
+  "note": "Also covers the body/speech/mind summary of the ten."
+ },
+ {
+  "first": "5.10.3",
+  "last": "5.10.4",
+  "line": 1620,
+  "phrase": null,
+  "toc": "",
+  "gloss": "བདག་གམ་གཞན་གྱིས་ཚད་བཟུང་བར་མི་ནུས་སོ",
+  "note": "Two lines quoted bare (l.1620-1621), explained as one sentence."
+ },
+ {
+  "first": "5.11.1",
+  "last": "5.11.1",
+  "line": 1623,
+  "phrase": "སྦྱིན་པ་དང་། ཚུལ་ཁྲིམས་དང་། བསམ་གཏན་ལ་སོགས་པའི་ཆོས་འདྲ་བར",
+  "toc": "",
+  "gloss": "རྣམ་པ་གཉིས་ཀྱི་ཕྱིར་ཏེ་ཞེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.11.2",
+  "last": "5.11.2",
+  "line": 1623,
+  "phrase": "དེ་ཉིད་ཀྱང་མི་ཤེས་ནས་དེའི་ཕྱིར་ཁྱད་པར་གྱི",
+  "toc": "",
+  "gloss": "གཞན་ལ་ཕན་འདོགས་པའི་ཕྱིར་ཁྱད་པར་དུ་འཕགས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "5.11.3",
+  "last": "5.11.4",
+  "line": 1627,
+  "phrase": "དེ་ལ་ཡིད་ལ་བྱེད་པ་སྒྲུབ་པའི་འོག་ཏུ་རྗེས་སུ",
+  "toc": "8.1.3",
+  "gloss": "ཞི་གནས་བསྒོམ་པའི་བདག་ཉིད་ནི་མི་གཡེང་བའོ",
+  "note": "Two lines quoted together (l.1629-1630) and explained as one clause."
+ },
+ {
+  "first": "5.12.1",
+  "last": "5.13.2",
+  "line": 1632,
+  "phrase": "དེ་ལྟར་ཡང་རབ་ཏུ་དབྱེ་བ་ཙམ་ཞིག",
+  "toc": "8.1.3.1",
+  "gloss": "བློ་ལྡན་ཞེས་བྱ་བ་ནི་བློ་ཅན་ཏེ་བྱང་ཆུབ་སེམས་དཔའོ",
+  "note": "Out of order: 5.13.2 (blo ldan) is explained first (l.1634) before 5.12.1 ldang ba, then the six distractions run through l.1640 (5.13.1). TOC 8.1.3.1 opens a few sentences earlier in l.1632 (at 'mi zhes bya ba ni'), not exactly here."
+ },
+ {
+  "first": "5.13.3",
+  "last": "5.14.2",
+  "line": 1642,
+  "phrase": "དེ་ལྟར་གཡེང་བ་མེད་པས་ཇི་ལྟར",
+  "toc": "8.1.3.2",
+  "gloss": "དེ་ལ་ཕྱིན་ཅི་མ་ལོག་པ་ནི་དངོས་པོ་རྣམ་པ་བཅུར་རིག་པར་བྱ་སྟེ",
+  "note": "List of the ten bases: only 5.13.3-4 are quoted (l.1644-1645); 5.14.1-2 (rest of the list) never quoted or separately explained."
+ },
+ {
+  "first": "5.14.3",
+  "last": "5.15.2",
+  "line": 1647,
+  "phrase": "ད་ནི་གཞི་དེ་དག་ལ",
+  "toc": "8.1.3.2.1",
+  "gloss": "ཡི་གེ་རྣམས་འབྲེལ་ཏེ་ཞེས་བྱ་བ་ལ",
+  "note": "Four lines quoted together (l.1649-1652); explanation follows the bhāṣya (meaningful / its reverse), not the line breaks."
+ },
+ {
+  "first": "5.15.3",
+  "last": "5.15.3",
+  "line": 1656,
+  "phrase": "ད་ནི་ཡི་གེར་འདོགས་པའི་རྒྱུའི་དོན",
+  "toc": "8.1.3.2.2",
+  "gloss": "གཉིས་ནི་གཟུང་བ་དང་འཛིན་པར་སྣང་བ་སྟེ",
+  "note": "5.15.3-4 quoted l.1658-1659."
+ },
+ {
+  "first": "5.15.4",
+  "last": "5.15.4",
+  "line": 1661,
+  "phrase": "དེ་ལྟར་ཡོད་པ་མ་ཡིན་ཏེ། །ཞེས་བྱ་བ་ནི",
+  "toc": "",
+  "gloss": "གཉིས་པོ་མེད་པའི་རང་བཞིན་ཡིན་པས",
+  "note": ""
+ },
+ {
+  "first": "5.16.1",
+  "last": "5.16.1",
+  "line": 1661,
+  "phrase": "དེ་ལྟར་འཁྲུལ་པའི་རྣམ་པར་ཤེས་པ",
+  "toc": "",
+  "gloss": "དོན་ལ་མཐོང་བ་གང་ཡིན་པ་དེ་ནི་དེ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.16.2",
+  "last": "5.16.2",
+  "line": 1663,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དོན་གྱི་ཡོད་པ་སྤངས་པ་ཞེས་བྱ་བ་ལ",
+  "note": ""
+ },
+ {
+  "first": "5.16.3",
+  "last": "5.16.4",
+  "line": 1663,
+  "phrase": "ད་ནི་གཟུང་བ་དང་འཛིན་པའི་རྒྱུ་ཀུན་གཞི",
+  "toc": "8.1.3.2.3",
+  "gloss": "རྟོག་པ་དེས་ཡོངས་སུ་བསྒོས་པ་ནི",
+  "note": "Two lines quoted together (l.1665-1666); 'rtog pa yid la byed pa' and its gnas explained across l.1668-1670 without a clean line break."
+ },
+ {
+  "first": "5.17.1",
+  "last": "5.17.1",
+  "line": 1670,
+  "phrase": "རྟེན་ཡིན་པས་འདི་ནི",
+  "toc": "",
+  "gloss": "ཕྱིན་ཅི་མ་ལོག་པར་ཤེས་པའོ་ཞེས་བྱ་བའི་ཐ་ཚིག་གོ",
+  "note": ""
+ },
+ {
+  "first": "5.17.2",
+  "last": "5.17.2",
+  "line": 1670,
+  "phrase": "ཡིད་ལ་བྱེད་པ་གང་ལ་ཕྱིན་ཅི་མ་ལོག་པའི་ཡིད་ལ་བྱེད་པ་དེ་ཡང",
+  "toc": "",
+  "gloss": "གཟུང་བ་དང་འཛིན་པར་སྣང་བའི་རྒྱུ་ལ་སྟེ་ཞེས་བྱ་བ་སྨོས་ཏེ",
+  "note": "Explanation continues through l.1674."
+ },
+ {
+  "first": "5.17.3",
+  "last": "5.17.4",
+  "line": 1674,
+  "phrase": "ད་ནི་མི་འཕྲོ་བ་ལ",
+  "toc": "8.1.3.2.4",
+  "gloss": "སྒྱུ་མ་ལ་སོགས་པ་བཞིན་དུ་འདོད་དེ",
+  "note": "Two lines quoted together (l.1676-1677); yod/med and the illusion example explained as one."
+ },
+ {
+  "first": "5.18.1",
+  "last": "5.18.1",
+  "line": 1688,
+  "phrase": "དེ་ལྟར་དོན་ལ་སྒྱུ་མ",
+  "toc": "",
+  "gloss": "མི་འཕྲོ་བ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.18.2",
+  "last": "5.18.2",
+  "line": 1690,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དེས་ཡོད་པ་དང་མེད་པ་ལ་སེམས་འཕྲོ་བ་མེད་པའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "5.18.3",
+  "last": "5.19.1",
+  "line": 1690,
+  "phrase": "དེ་ནི་རང་གི་མཚན་ཉིད་ལ་ཕྱིན་ཅི",
+  "toc": "8.1.3.2.5",
+  "gloss": "ཐམས་ཅད་ནི་མིང་ཙམ་མོ",
+  "note": "Out of order: 5.18.4 (ming tsam) explained first (l.1695), then 5.18.3 'rnam par rtog pa thams cad kyi gnyen po' with 5.19.1 (l.1697)."
+ },
+ {
+  "first": "5.19.2",
+  "last": "5.19.2",
+  "line": 1699,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དོན་དམ་པའི་རང་གི་མཚན་ཉིད་ལའོ་ཞེས་བྱ་བ་གསུངས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "5.19.3",
+  "last": "5.20.2",
+  "line": 1699,
+  "phrase": "ད་ནི་སྤྱིའི་མཚན་ཉིད་ལ",
+  "toc": "8.1.3.2.6",
+  "gloss": "ཆོས་ཐམས་ཅད་ནི་སྤྱིའི་མཚན་ཉིད་དོ",
+  "note": "Quoted with 'rgya cher' (l.1701-1702); four lines explained in one run."
+ },
+ {
+  "first": "5.20.3",
+  "last": "5.21.2",
+  "line": 1706,
+  "phrase": "ད་ནི་ཆོས་ཀྱི་དབྱིངས་རྣམ་པར་མ་དག་པ་དང་།",
+  "toc": "8.1.3.2.7",
+  "gloss": "ཕྱིན་ཅི་ལོག་གི་ཡིད་ལ་བྱེད་པ་མ་སྤངས་པ་ནི",
+  "note": "Quoted with 'rgya cher' (l.1708-1709); four lines explained in one run."
+ },
+ {
+  "first": "5.21.3",
+  "last": "5.22.2",
+  "line": 1713,
+  "phrase": "ད་ནི་ཆོས་ཀྱི་དབྱིངས་རྣམ་པར་དག་པ་དང་།",
+  "toc": "8.1.3.2.8",
+  "gloss": "དེ་གཉི་ག་ཡང་ཆོས་ཀྱི་དབྱིངས་ལ་གློ་བུར་ཡིན་ནོ",
+  "note": "Quoted with 'rgya cher' (l.1715-1716); explained in one run."
+ },
+ {
+  "first": "5.22.3",
+  "last": "5.23.2",
+  "line": 1720,
+  "phrase": "ད་ནི་མི་སྐྲག་པ་དང་མ་ཁེངས་པ",
+  "toc": "8.1.3.2.9",
+  "gloss": "འདི་ནི་སྐྲག་པ་མེད་པ་དང་ཁེངས་པ་མེད་པ་ལ་ཕྱིན་ཅི་མ་ལོག་པའོ",
+  "note": "Quoted with 'rgya cher' (l.1722-1723); 'med phyir' reason (5.23.1) explained inside the discussion of 5.22.3-4 (l.1725)."
+ },
+ {
+  "first": "5.23.3",
+  "last": "5.23.3",
+  "line": 1741,
+  "phrase": "བཤད་མ་ཐག་པའི་ཕྱིན་ཅི་མ་ལོག་པ་བཅུ་པོ་འདི་དག་ནི་མདོ",
+  "toc": "8.1.3.2.10",
+  "gloss": "གང་ལ་འཁྲུལ་ཞེས་བྱ་བ་ནི། ཡོད་པ་དང་མེད་པ་ལ་སྟེ",
+  "note": "Vajra-words section opens here: bhāṣya prose on the ten vajra words and their first 'body' (l.1741-1767) comes before the root lines; 5.23.3-5.24.2 quoted at l.1769-1772 ('lus rnam par gzhag pa gnyis'), 5.23.3 explained l.1774-1781."
+ },
+ {
+  "first": "5.23.4",
+  "last": "5.23.4",
+  "line": 1781,
+  "phrase": "མ་འཁྲུལ་གང་ཞིག་ཅེས་བྱ་བ་ནི",
+  "toc": "",
+  "gloss": "སྒྱུ་མ་ལ་སོགས་པ་ལྟ་བུར་དོན་གྱི་ཡོད་པ་དང་མེད་པར་མི་འཕྲོ་བ་ནི་མ་འཁྲུལ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.24.1",
+  "last": "5.24.1",
+  "line": 1783,
+  "phrase": null,
+  "toc": "",
+  "gloss": "འཁྲུལ་བའི་འབྲས་བུ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "5.24.2",
+  "last": "5.24.2",
+  "line": 1785,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དེ་གཉིས་ནི་མཐའ་མའོ་ཞེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.24.3",
+  "last": "5.26.2",
+  "line": 1785,
+  "phrase": "རྡོ་རྗེའི་ཚིག་བཅུ་པོ་འདི་དག་ནི་ཕྱིན་ཅི་མ་ལོག་པའི་ཞར་ལ",
+  "toc": "",
+  "gloss": "བར་གྱི་ཚིགས་སུ་བཅད་པ་གཉིས་ཀྱིས་སྡུད་དོ",
+  "note": "The ten vajra words, quoted as a block (l.1787-1794) and called two summarising verses; no line-by-line comment here (their content was discussed earlier in bhāṣya prose, l.1741-1749)."
+ },
+ {
+  "first": "5.26.3",
+  "last": "5.26.3",
+  "line": 1798,
+  "phrase": null,
+  "toc": "8.1.4",
+  "gloss": "གཟུགས་ལ་སོགས་པ་དང་བདག་ཐ་དད་ཅེས་བྱ་བ་ཡང་མཐའོ",
+  "note": "5.26.3-4 quoted with 'rgya cher' (l.1800-1801)."
+ },
+ {
+  "first": "5.26.4",
+  "last": "5.26.4",
+  "line": 1807,
+  "phrase": null,
+  "toc": "",
+  "gloss": "གཟུགས་ལ་སོགས་པ་རྟག་གོ་ཞེས་བྱ་བ་ནི་མུ་སྟེགས་ཅན་གྱི་མཐའ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "5.27.1",
+  "last": "5.27.2",
+  "line": 1809,
+  "phrase": "བདག་ཡོད་ཅེས་བྱ་བའི་སྒྲས་ནི",
+  "toc": "",
+  "gloss": "བདག་མེད་ཅེས་བྱ་བ་ནི་སྐུར་པ་འདེབས་པའི་མཐའ་སྟེ",
+  "note": "sgro 'dogs / skur 'debs pairs for person and dharmas are interleaved across both lines (l.1809-1817)."
+ },
+ {
+  "first": "5.27.3",
+  "last": "5.27.3",
+  "line": 1819,
+  "phrase": "མི་དགེ་བ་ལ་སོགས་པའི་ཆོས་རྣམས་ནི། ཀུན་ནས",
+  "toc": "",
+  "gloss": "ཀུན་ནས་ཉོན་མོངས་པའོ་ཞེས་བྱ་བ་ནི་མི་མཐུན་པའི་ཕྱོགས་ཀྱི་མཐའོ",
+  "note": ""
+ },
+ {
+  "first": "5.27.4",
+  "last": "5.27.4",
+  "line": 1823,
+  "phrase": "མུ་སྟེགས་ཅན་དང་ཉན་ཐོས་ཀྱི་མཐའི་གཉེན་པོར",
+  "toc": "",
+  "gloss": "མེད་དོ་ཞེས་བྱ་བ་ནི་ཆད་པའི་མཐའོ",
+  "note": ""
+ },
+ {
+  "first": "5.28.1",
+  "last": "5.28.2",
+  "line": 1829,
+  "phrase": null,
+  "toc": "",
+  "gloss": "འཛིན་པའོ་ཞེས་བྱ་བ་ནི་མཐའ་སྟེ",
+  "note": "gzung/'dzin (l.1829-1841), kun nyon mongs three (l.1843-1851) and rnam byang (l.1853-1863) explained in sequence, but the 'gnyis dang gsum' of 5.28.2 qualifies both; kept together."
+ },
+ {
+  "first": "5.28.3",
+  "last": "5.28.4",
+  "line": 1865,
+  "phrase": null,
+  "toc": "8.1.4.2",
+  "gloss": "རྣམ་པར་རྟོག་པའི་མཐའ་གཉིས་རྣམ་པ་བདུན་ནོ",
+  "note": "Not quoted; announced in one sentence."
+ },
+ {
+  "first": "5.29.1",
+  "last": "5.29.2",
+  "line": 1865,
+  "phrase": "རྣམ་པར་རྟོག་པའི་རབ་ཏུ་དབྱེ་བ་བསྟན་པའི་ཕྱིར།",
+  "toc": "",
+  "gloss": "ཞི་བར་བྱ་བར་རྣམ་པར་རྟོག་པ་ཡང་མཐའོ",
+  "note": "The pair zhi bya / zhi byed straddles the two lines and is explained together (l.1871)."
+ },
+ {
+  "first": "5.29.3",
+  "last": "5.29.4",
+  "line": 1883,
+  "phrase": "གཟུང་བར་རྣམ་པར་རྟོག་པ་ཡང་མཐའོ། །",
+  "toc": "",
+  "gloss": "ཡང་དག་པ་ཉིད་དུ་རྣམ་པར་རྟོག་པ་ཡང་མཐའོ",
+  "note": "The pair yang dag nyid / log pa nyid straddles the two lines and is explained together (l.1887)."
+ },
+ {
+  "first": "5.30.1",
+  "last": "5.30.2",
+  "line": 1895,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྐྱེ་བ་མེད་པར་རྣམ་པར་རྟོག་པ་ཡང་མཐའོ",
+  "note": "5.30.2 is the closing tag of the seven pairs; no separate comment."
+ },
+ {
+  "first": "5.30.3",
+  "last": "5.30.4",
+  "line": 1899,
+  "phrase": "མཐའ་གཉིས་སྤངས་པ་སྒྲུབ་པའི་འོག་ཏུ་ཁྱད་པར་ཅན",
+  "toc": "8.1.5",
+  "gloss": "ས་བཅུ་པོ་དེ་དག་རེ་རེ་ལ་ཡང་སྒྲུབ་པ་རྣམ་པ་གཉི་གའོ",
+  "note": "Two lines quoted together (l.1901-1902)."
+ },
+ {
+  "first": "5.31.1",
+  "last": "5.31.1",
+  "line": 1906,
+  "phrase": "ད་ནི་དམིགས་པ་བླ་ན་མེད་པ་ཉིད་བཤད་པའི་སྐབས",
+  "toc": "8.2",
+  "gloss": "ཆོས་བརྟགས་པ་རྣམ་པར་གཞག་པའི་དམིགས་པ",
+  "note": "Root quoted only by its first line + 'rgya cher' (l.1906)."
+ },
+ {
+  "first": "5.31.2",
+  "last": "5.31.2",
+  "line": 1910,
+  "phrase": "གསུམ་པ་དང་བཞི་པ་ཞེས་བྱ་བ",
+  "toc": "",
+  "gloss": "ལྔ་པ་ནི་འཛིན་པའི་དམིགས་པ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "5.31.3",
+  "last": "5.31.3",
+  "line": 1912,
+  "phrase": "དྲུག་པ་ནི་བསམ་པ་ལས་བྱུང་བ",
+  "toc": "",
+  "gloss": "དེའི་དམིགས་པ་ནི་རབ་ཏུ་འཛིན་པའི་དམིགས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.31.4",
+  "last": "5.31.4",
+  "line": 1914,
+  "phrase": "བརྒྱད་པ་ནི་ས་དང་པོ་ལ",
+  "toc": "",
+  "gloss": "བསྒོམ་པའི་ལམ་དེའི་དམིགས་པ་ནི་རབ་ཏུ་རྒྱས་པའི་དམིགས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.32.1",
+  "last": "5.32.1",
+  "line": 1916,
+  "phrase": "བཅུ་པ་ནི་དེ་ཉིད་ན",
+  "toc": "",
+  "gloss": "རྣལ་དུ་འདུག་པའི་དམིགས་པ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.32.2",
+  "last": "5.32.2",
+  "line": 1918,
+  "phrase": "བཅུ་གཉིས་པ་ནི་ས་དགུ་པ",
+  "toc": "",
+  "gloss": "དམིགས་པ་བླ་ན་མེད་པ་ཉིད་བཤད་ཟིན་ཏོ",
+  "note": ""
+ },
+ {
+  "first": "5.32.3",
+  "last": "5.32.3",
+  "line": 1922,
+  "phrase": null,
+  "toc": "8.3",
+  "gloss": "ཐེག་པ་ཆེན་པོ་མི་སྤོང་བ་དེ་ནི་མོས་པ་ཡང་དག་པར་འགྲུབ་པའོ",
+  "note": "5.32.3-4 quoted with 'rgya cher' (l.1924-1925)."
+ },
+ {
+  "first": "5.32.4",
+  "last": "5.32.4",
+  "line": 1929,
+  "phrase": "ཐེག་པ་དམན་པར་མི་གཡེང་བ་ནི",
+  "toc": "",
+  "gloss": "ཕ་རོལ་ཏུ་ཕྱིན་པ་ཡོངས་སུ་རྫོགས་པ་ནི་འགྲུབ་པ་ཡང་དག་པར་འགྲུབ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.33.1",
+  "last": "5.33.1",
+  "line": 1931,
+  "phrase": "འཕགས་པའི་ལམ་བསྐྱེད་པ་ནི།",
+  "toc": "",
+  "gloss": "དགེ་བའི་རྩ་བ་འཕེལ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "5.33.2",
+  "last": "5.33.2",
+  "line": 1937,
+  "phrase": null,
+  "toc": "",
+  "gloss": "འཁོར་བ་དང་མྱ་ངན་ལས་འདས་པ་ལ་མི་གནས་པ་ནི",
+  "note": "Covers las su rung (l.1937) and mi gnas (l.1939-1941)."
+ },
+ {
+  "first": "5.33.3",
+  "last": "5.33.3",
+  "line": 1943,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྐུ་གསུམ་དུ་བསྡུས་པའི་སངས་རྒྱས་ཀྱི་ས་ཡང་དག་པར་འགྲུབ་པ",
+  "note": "The two lines quoted at l.1943-1944 are the bhāṣya's wording of this item, not the root."
+ },
+ {
+  "first": "5.33.4",
+  "last": "5.33.4",
+  "line": 1946,
+  "phrase": "དེ་རྒྱུན་མི་གཅོད་པ་ནི་བྱང་ཆུབ་ཀུན་དུ་སྟོན་པ",
+  "toc": "",
+  "gloss": "བྱང་ཆུབ་ཀུན་དུ་སྟོན་པ་ཡང་དག་པར་འགྲུབ་པ",
+  "note": ""
+ },
+ {
+  "first": "5.34.1",
+  "last": "5.34.1",
+  "line": 1948,
+  "phrase": "དེ་ལྟར་ཞེས་བྱ་བ་ནི། འདིར་ཚིག་གི",
+  "toc": "",
+  "gloss": "དབུ་མའི་ལམ་རབ་ཏུ་སྟོན་པའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "5.34.2",
+  "last": "5.34.2",
+  "line": 1950,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྟོག་གེའི་སྤྱོད་ཡུལ་མ་ཡིན་པའི་ཕྱིར་རྟོགས་པར་དཀའ་བའི་དོན་ཏོ",
+  "note": ""
+ },
+ {
+  "first": "5.34.3",
+  "last": "5.34.3",
+  "line": 1953,
+  "phrase": "དོན་ཆེན་ནི་བདག་དང་གཞན",
+  "toc": "",
+  "gloss": "ཀུན་གྱི་དོན་ནི་ཐེག་པ་གསུམ་ཆར་གྱི་དབང་དུ་བྱས་པའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "5.34.4",
+  "last": "5.34.4",
+  "line": 1955,
+  "phrase": "དོན་མེད་ཐམས་ཅད་སེལ་བའོ། །ཞེས་བྱ་བ་ནི",
+  "toc": "",
+  "gloss": "ཉོན་མོངས་པ་དང་ཤེས་བྱའི་སྒྲིབ་པ་སྤོང་བར་བྱེད་པའོ",
+  "note": "The passage under it continues into the summaries (TOC 8.4, 8.5, l.1955-1979), which only re-quote earlier root lines."
+ }
+]

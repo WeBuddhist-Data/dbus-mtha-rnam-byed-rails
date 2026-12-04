@@ -1,0 +1,47 @@
+# ch1 notes
+- 0-1/0-2: line 1 start (commentary's own title, parallel to root title). 0-3: line 1 phrase "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ། །" (translator homage parallel).
+- 1.1.1-1.1.3: line 37 null (toc 3, bhasya intro "ཐོག་མ་ཁོ་ནར་བསྟན་བཅོས་ཀྱི་ལུས"); 43 mtshan nyid, 47 sgrib pa..'bras bu.
+- 1.1.4: line 49 null (ཐེག་པ་བླ་ན་མེད་པ་ཞེས་བྱ་བ་ནི). 51-57 order of seven.
+- 1.2.1-1.2.4: line 59 phrase "དེ་ལ་མཚན་ཉིད་ལས་བརྩམས་ནས།" (toc 4 / 4.1 / 4.1.1 at quote 61; 4.1.2 at 62 inside quoted stanza). Lines 66-92 cycle through all four lines repeatedly -> one unit.
+- 1.3.1-1.3.4: line 94 null (quote of 1.3.1 = whole stanza "ཚིགས་སུ་བཅད་པ་འདི"); 98 yod pas med pas (1.3.3), 100 dbu ma'i lam (1.3.4) then thams cad (1.3.2) -> out of order, one unit. toc none.
+- 1.4.1-1.4.4: line 102 phrase "རང་གི་མཚན་ཉིད་བརྗོད་དེ་ཞེས་བྱ་བ་ལ" toc 4.1.3; quote 104-107; 113 interleaves 1.4.3-4 with 1.4.1 -> one unit.
+- 1.5.1-1.5.2: line 133 phrase "དེ་ལྟར་གཟུང་བ་དང་འཛིན་པ་ནི་མེད་ལ..." ; quote 135-136, gloss 138. 1.5.3 announced at 140 "དེ་ཉིད་རབ་ཏུ་བསྟན་པའི་ཕྱིར། །"
+- 1.5.3: line 140 null ("དེ་ཉིད་རབ་ཏུ་བསྟན་པའི་ཕྱིར། །"), quote 141, gloss 143.
+- 1.5.4: line 145 phrase "འཁྲུལ་པའི་རྣམ་པར་ཤེས་པ་དེ་གཟུང་བ་དང་འཛིན་པ་མེད་པ་བཞིན་དུ་..." (objection answered by "དེ་ཟད་ནས་ནི་གྲོལ་བར་འདོད"), quote 149, gloss 151.
+- 1.6.1: line 155 null toc 4.1.4 ("བསྡུ་བའི་མཚན་ཉིད་སྟོན་ཏེ"); quote 157-160; 162 kun btags/gzhan dbang.
+- 1.6.2: line 169 null (yongs grub).
+- 1.6.3-1.6.4: line 176 null ("དོན་ཕྱིར་ཞེས་བྱ་བ་ནི" — first sentence glosses both lines' three reasons together); 183 continues.
+- 1.7.1-1.7.2: line 185 null toc 4.1.5; quote only 187 (1.7.1) "ཞེས་རྒྱ་ཆེར"; 191 rnam rig tsam du dmigs pa la brten nas don mi dmigs pa skye.
+- 1.7.3-1.7.4: line 207 phrase "དོན་མི་དམིགས་པ་ལ་བརྟེན་ནས། རྣམ་པར་རིག་པ་ཙམ་ཡང་..."
+- 1.8.1-1.8.2: line 213 phrase "འདི་ནི་དེ་ཁོ་ན་ཡིད་ལ་བྱེད་པ་ཡིན་གྱི།" ; quote 215-216 & 220-221; gloss 223 "དེའི་ཕྱིར་ཞེས་བྱ་བ་ནི"
+- 1.8.3-1.8.4: line 223 phrase "དེ་ལྟ་བས་ན་དམིགས་པ་དང་མི་དམིགས་པ་མཉམ་པར་ཤེས་པར་བྱ།"; 229-234 re-quote.
+- 1.9.1-1.9.2: line 241 phrase "རབ་ཏུ་དབྱེ་བའི་མཚན་ཉིད་སྟོན་ཏེ་ཞེས་བྱ་བ་ལ།" toc 4.1.6; quote 245-246; 248 gloss.
+- 1.9.3: line 256 phrase "རྣམ་གྲངས་ཀྱི་མཚན་ཉིད་ཀྱང་སྟོན་ཏེ་ཞེས་བྱ་བ་ནི།" toc 4.1.7; 258 don tsam mthong ba rnam shes.
+- 1.9.4: line 260 null "དོན་གྱི་ཁྱད་པར་མཐོང་བ་ནི་སེམས་ལས་བྱུང་བ".
+- 1.10: 267 start toc 4.1.8 (འཇུག་པའི་མཚན་ཉིད); 269 quote 1.10.1; 271 gcig; 273 gnyis pa + sems byung (1.10.3-4!); 275 back to kun gzhi; 277 'jug pa'i rnam shes -> check further.
+- 1.10.1-1.10.2: line 267 null toc 4.1.8; 271 gcig, 273 gnyis pa (also anticipates sems byung); 275-286 alternate kun gzhi / 'jug pa'i rnam shes -> together.
+- 1.10.3-1.10.4: line 288 null "ཉེ་བར་སྤྱོད་པ་ནི་ཚོར་བའོ་ཞེས་བྱ་བ་ལ" ; 292 yongs gcod = 'du shes, 'jug byed = 'du byed (same sentence chain -> together).
+- 1.11.1: 294 null toc 4.1.9 (quote 296-297 "ཞེས་རྒྱ་ཆེར"); 299 sgrib pa, 301 'debs pa
+- 1.11.2: 311 null (khrid pa); 315 kun 'dzin
+- 1.11.3: 319 null (rdzogs byed); 321 gsum gcod
+- 1.11.4: 323 phrase "ཉེ་བར་སྤྱོད་པ་ནི་ཚོར་བས་སོ་ཞེས་བྱ་བ་ལ།" (ṭīkā reads nyer spyod for root nyer gcod); 325 sdud pa
+- 1.12.1: 327 null (sbyor ba); 329 mngon du
+- 1.12.2: 331 null (sdug bsngal ... 'gro nyon mongs), 333
+- 1.12.3: 337 null (rnam gsum rnam gnyis)
+- 1.12.4: 343 null (rnam bdun); 359 "ཡང་དག་པ་མ་ཡིན་པ་ཀུན་རྟོག་པ་ལས་འབྱུང་ངོ" ; 364 TOC 4.2 recap (no new root unit)
+- 1.13.1-1.13.4: line 399 phrase "དེ་ལྟར་ཡང་དག་པ་མ་ཡིན་པ་ཀུན་རྟོག་པའི་མཚན་ཉིད་རྣམ་པ་དགུར་བརྗོད་ནས་" toc 4.3; only 1.13.2 quoted "ཞེས་རྒྱ་ཆེར"; five items glossed in one run 399-401 -> one unit.
+- 1.14.1-1.14.2: line 401 phrase "མཚན་ཉིད་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན་ཞེས་བྱ་བ་ནི།" toc 4.3.1; quote 403-404 (ṭīkā reads གཉིས་དངོས་མེད་པའི་དངོས་པོ་ཡི།)
+- 1.14.3: line 410 phrase "དེ་ལྟ་མོད་ཀྱི་དེ་ནི་དངོས་པོ་མེད་པའི་ངོ་བོ་ཉིད་ཀྱང་མ་ཡིན་ཏེ།"; 412
+- 1.14.4: line 414 null (gzhan / gzhan ma yin); ... 422
+- 1.15.1-1.15.4: line 422 phrase "དེ་ནི་རྣམ་གྲངས་བརྗོད་པར་བྱའོ། །" toc 4.3.2; quote 424-427; 429 list -> one unit (a list)
+- 1.16.1: line 429 phrase "རྣམ་གྲངས་ཀྱི་དོན་ཇི་ལྟར་ཤེས་པར་བྱ་ཞེ་ན།" toc 4.3.3; quote 431-434; 436-438 gzhan min / phyin ci log min
+- 1.16.2: line 440 null (mtshan ma 'gog), mid 440 'phags pa'i spyod yul
+- 1.16.3-1.16.4: 442 null (chos kyi dbyings = 'phags chos rgyu); 1.16.4 "go rims bzhin" not glossed separately.
+- 1.17.1-2: 444 null toc 4.3.4.1 (4.3.4 at 444, 4.3.4.1 at quote 446)
+- 1.17.3-4: 450 phrase "གལ་ཏེ་དྲི་མ་དང་བཅས་པར་གྱུར་ལ་ཞེས་བྱ་བ་རྒྱ་ཆེར་འབྱུང་བ་ནི།" quote 452-453
+- 1.18.1-2: 457 null toc 4.3.4.2; 1.18.3: 468 null; 1.18.4: 472 null
+- 1.19.1: 474 null; 1.19.2: 474 phrase "རྟག་ཏུ་སེམས་ཅན་ཕན་བྱའི་ཕྱིར། །ཞེས་བྱ་བ་ལ།"; 1.19.3: 476; 1.19.4: 478; 1.20.1: 480; 1.20.2: 482; 1.20.3-4: 482 phrase "གཞན་ཡང་།" (1.20.4 construed with all lines)
+- 1.21.1-4: 494 phrase "ཟ་བ་པོ་ལ་སོགས་པ་འདི་ལ་སྟོང་པ་ཉིད་གང་ཡིན།"
+- 1.22.1-2: 515 null toc 4.3.5.1; 1.22.3-4: 522 phrase "ད་ནི་རབ་ཏུ་དབྱེ་བ་རྣམ་པར་དག་པ་སྒྲུབ་པའི་ཕྱིར།" toc 4.3.5.2 (527-529 refer back to ལུས་ཅན)
+- 1.23.1-2: 529 phrase "གལ་ཏེ་སོ་སོའི་སྐྱེ་བོའི་དུས་ན།"; 542 TOC 4.4 recap
+- 1-a: 546 phrase "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་སྟེ་དང་པོའི་འགྲེལ་བཤད་དོ།། །།"

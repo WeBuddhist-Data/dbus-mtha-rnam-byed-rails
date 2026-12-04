@@ -1,0 +1,21 @@
+[
+ {
+  "blocks": [
+   "5-a",
+   "a-1"
+  ],
+  "line": 1979,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས།",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས། ཐེག་པ་བླ་ན་མེད་པའི་ལེའུར་བཅད་པ་ལྔའི་འགྲེལ་བཤད་དེ། སློབ་དཔོན་བློ་བརྟན་གྱིས་མཛད་པ་རྫོགས་སོ",
+  "note": "Chapter-5 closing formula of the commentary, which is also the work's completion statement (naming Sthiramati). The commentary never treats or quotes the root's author colophon (Maitreya), so a-1 goes here at the end of the root exposition, together with 5-a."
+ },
+ {
+  "blocks": [
+   "b-1"
+  ],
+  "line": 1981,
+  "phrase": null,
+  "evidence": "རྒྱ་གར་གྱི་མཁན་པོ་ཛི་ན་མི་ཏྲ་དང་། ཤཱི་ལེནྡྲ་བོ་དྷི་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་བནྡེ་ཡེ་ཤེས་སྡེ",
+  "note": "The commentary's own translator colophon, naming the same three translators as the root's b-1; placed before it."
+ }
+]

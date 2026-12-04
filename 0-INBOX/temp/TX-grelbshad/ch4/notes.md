@@ -1,0 +1,36 @@
+# ch4 notes
+TOC ch4 = 7.x; 7/7.1 @1281(->1283), 7.1.1 @1283(->1285?), 7.1.2 1304, 7.1.3 1315, 7.1.3.1 1317, 7.1.3.2 1324, 7.1.4 1337, 7.1.5 1350, 7.1.6 1369, 7.1.7 1384, 7.2 1410, 7.3 1412, 7.4 1426, 7.5 1462, 7.6 1480, 7.7 1484, 7.8 1486 (pointers may be +2)
+- 1283 chapter intro; 1285 quotes 4.1.1 "གནས་ངན་ལེན་ཕྱིར་སྲེད་རྒྱུའི་ཕྱིར། །ཞེས་རྒྱ་ཆེར" + general reason (4 truths) ; 1287 starts body/gnas ngan len (bhasya)
+- U 4.1.1-4.1.4 @1285 start (toc 7.1.1): quote of l.1 "rgya cher" + overview explaining l.3-4 (4 truths) BEFORE l.1-2 detail (1287 body, 1298 sred rgyu, 1300 gzhi, 1302 chos) -> out of order, one unit
+- 1304/1306 bodhisattva meditation of smrti; 1306 "དྲན་པ་ཉེ་བར་གཞག་པ་བསྒོམ་པའི་འོག་ཏུ་ཡང་དག་པར་སྤོང་བ" opens 7.1.2; quotes 4.2.1-2 at 1308-9
+- U 4.2.1-4.2.3 @1306 phrase above (toc 7.1.2); U 4.2.4 @1311 "བརྩོན་འགྲུས་རྣམ་པ་བཞི་རབ་ཏུ་འབྱུང་ཞེས" (l.3 spong phyir explained mid-sentence w/ l.1-2)
+- U 4.3.1-4.3.2 @1317 start (toc 7.1.3): l.1 & l.2 interleaved in one sentence
+- U 4.3.3-4.3.4 @1319 "ལས་སུ་རུང་བ་དེ་ཡང་དགོས་པ་ནི་གང་།" (toc ""; brief bhasya quote ཉེས་པ་ལྔ་སྤང་བའི་ཕྱིར་འདུ་བྱེད་བསྒོམ་པའི་རྒྱུ)
+- U 4.4.1-4.4.4 @1319 "ཉེས་པ་ལྔ་པོ་དེ་དག་མི་ཤེས་ནས།" (toc 7.1.3.1); 1324 explains l.4 (6->5 faults) before l.1-3
+- U 4.5 @1326 start (toc 7.1.3.2)
+- 4.5.1-2 explained 1326-1333 (unit 4.5.1-4.5.2 @1326 start, toc 7.1.3.2)
+- U 4.5.3-4.6.2 @1335 start "ཉེས་པ་བཞིའི་གཉེན་པོར་གྲངས་བཞིན" — lists all 4 antidotes together (dran, shes bzhin, sems pa, btang snyoms), then 1337 dran/shes bzhin, 1339 btang snyoms before sems pa -> together
+- U 4.6.3-4.6.4 @1339 "རྫུ་འཕྲུལ་གྱི་རྐང་པའི་འོག་ཏུ་དབང་པོ་ལྔ" toc 7.1.4; quote 1341-2
+- U 4.7.1-4.7.2 @1348 start "དམིགས་པ་མི་བརྗེད་པ་ནི་དབང་བྱེད" ; 1350 "gzhan dag na re" revisits all 5 indriyas (inside this unit)
+- U 4.7.3-4.7.4 @1352 "དད་པ་ལ་སོགས་པ་དེ་དག་ཉིད་སྟོབས་དང་ལྡན་པར" toc 7.1.5; l.4 (stobs ldan, phyi ma) explained before l.3 quote -> together
+- U 4.8.1-4.8.2 @1358 "ཐར་པའི་ཆ་དང་མཐུན་པ་བསྐྱེད་ཟིན་པ་ལ་དབང་པོ" ; quote 1360-1; expl to 1369
+- U 4.8.3 @1371 start toc 7.1.6 (quote rang bzhin yan lag gnas yan lag rgya cher); 1375 gives dran=gnas, chos rnam 'byed=rang bzhin
+- U 4.8.4 @1375 "བརྩོན་འགྲུས་ནི་ངེས་པར་འབྱུང་བའི་ཡན་ལག"; U 4.9.1 @1375 "དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག"; U 4.9.2 @1375 "རྣམ་པ་གསུམ་ནི་ཀུན་ནས"; U 4.9.3-4 @1375 "ཡང་ན་ཉོན་མོངས་པ་མེད་པའི་གཞི་དང་།" (l.3-4 split by line not possible: gzhi/gnas/ngo bo nyid one sentence; expl 1380-1384)
+- 1386 start toc 7.1.7: path limbs; quote 4.10.1 rgya cher; first sentence covers l.3-4 (mi mthun gnyen po, 8 limbs in order) then yongs gcod...
+- U 4.10.1 @1386 start toc 7.1.7 (opening sentence previews l.3-4 in general: 8 limbs vs mi mthun phyogs); yongs gcod 1386-88, go byed 1390
+- U 4.10.2-4.11.2 @1390 "གཞན་ཡིད་ཆེས་པར་བྱེད་པའི་ཡན་ལག་ནི་རྣམ་པ་གསུམ་སྟེ།" : 4.11.1-2 quoted (1392) inside l.4.10.2 expl and explained 1397-99 BEFORE 4.10.3 (1401 'three antidote limbs') -> merged
+- U 4.11.3-4.11.4 @1401 "དེ་དག་ཀྱང་མི་མཐུན་པའི་ཕྱོགས་གང་གི་གཉེན་པོ་ཡིན་ཞེ་ན།" quote 1403-4
+- 1406-1410 explain 4.11.3-4 (3 antidotes) -> in U 4.11.3-4
+- U 4.12.1 @1412 start toc 7.2; U 4.12.2 @1414 start; U 4.12.3-4.12.4 @1414 "ཕྱིན་ཅི་ལོག་ཀྱང་མེད་ལ་ཕྱིན་ཅི་ལོག་ཀྱང་རྗེས་སུ" (l.3-4 one sentence)
+- U 4.13.1-4.13.2 @1414 "ད་ནི་ཉན་ཐོས་རྣམས་ལས་བྱང་ཆུབ" toc 7.3 (l.1 only subject); U 4.13.3 @1424 start ('thob: bral ba / mi gnas myang 'das to 1426)
+- U 4.13.4 @1428 start toc 7.4 (rgyu'i gnas 1428, zhugs pa 1432)
+- U 4.14.1 @1434 start (sbyor, 'bras bu); U 4.14.2 @1436 start (bya med, khyad par); U 4.14.3 @1438 start (bla ma, bla na med)
+- U 4.14.4 @1440 start (intro 11 bhumis; mos 1442, 'jug 1444)
+- U 4.15.1 @1444 "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་གོང་མ" ; U 4.15.2 @1446 "བརྗོད་པའི་གནས་ནི་དགུ་པའོ"; U 4.15.3 @1448 start; U 4.15.4 @1450 "བྱ་བ་སྒྲུབ་པའི་གནས་ནི་སྤྲུལ་པའི"
+- U 4.16.1 @1450 "གནས་རྣམ་པ་མང་པོ་འདི་ཐམས་ཅད་ཀྱང་"; U 4.16.2 @1450 "ཇི་ལྟ་ཞེ་ན་དེའི་ཕྱིར།" (quote 1452-3 = 4.16.2-3; expl 1455); U 4.16.3 @1457 start
+- U 4.16.4-4.17.1 @1457 "དེ་དག་གི་རྣམ་པར་གཞག་པ་རྣམ་པ་མང་པོ" ('di las / ji ltar 'os / gang zag interleaved in 1462)
+- U 4.17.2 @1464 start toc 7.5; U 4.17.3 @1464 "སྟོབས་ནི་གང་སྣོད་དུ་གྱུར་པའི"; U 4.17.4 @1466 "འདོད་པ་ནི་གང་སྔོན་གོམས་པར"
+- U 4.18.1 @1468 "འདི་དག་ནི་འབྲས་བུ་རྣམ་པ་ལྔ་དང་གོ་རིམས"; U 4.18.2 @1470 start; U 4.18.3 @1470 "གོམས་པར་བྱ་བའི་འབྲས་བུ་ནི་དེའི"
+- U 4.19.1 @1472 "རྗེས་སུ་མཐུན་པའི་འབྲས་བུ་ནི་རྒྱུ་དངོས་པོས"; U 4.19.2 @1474 "བྲལ་བའི་འབྲས་བུ་ནི་གོམས་པར་བྱས་པའི"; U 4.19.3 @1478 start; U 4.19.4 @1480 "འབྲས་བུ་གཞན་འདི་དག་ནི་མདོར"
+- 1482-1506 summaries 7.6-7.8 (1488-1506 repeats 1470-1480 nearly verbatim) -> no unit
+- 4-a @1506 "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་གཉེན་པོ"

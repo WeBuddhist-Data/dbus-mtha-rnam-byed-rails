@@ -1,0 +1,30 @@
+[
+ {
+  "blocks": [
+   "0-1",
+   "0-2"
+  ],
+  "line": 1,
+  "phrase": null,
+  "evidence": "རྒྱ་གར་སྐད་དུ། མ་དྷྱནྣ་ཏ་བི་བྷཾ་ག་ཊཱི་ཀཱ། བོད་སྐད་དུ། དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།",
+  "note": "The ṭīkā has no discussion of the root title; its own Skt/Tib title line opens the file and is the natural parallel. The only mention of the full root title is a gloss of the bhāṣya's འདི at line 18 (བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ་འདི་ནི), which is not a title treatment."
+ },
+ {
+  "blocks": [
+   "0-3"
+  ],
+  "line": 1,
+  "phrase": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ། །",
+  "evidence": "འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ།",
+  "note": "Identical translator's homage at the head of the ṭīkā (its own, parallel to root ^0-3); the ṭīkā does not otherwise comment on it. Lines 3-31 treat the bhāṣya's opening verse (བསྟན་བཅོས་འདི་ནི་རབ་མཛད་པ།), not the root."
+ },
+ {
+  "blocks": [
+   "1-a"
+  ],
+  "line": 546,
+  "phrase": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་སྟེ་དང་པོའི་འགྲེལ་བཤད་དོ།། །།",
+  "evidence": "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་མཚན་ཉིད་ཀྱི་ལེའུར་བཅད་པ་སྟེ་དང་པོའི་འགྲེལ་བཤད་དོ",
+  "note": "Chapter-1 colophon of the ṭīkā, parallel to root ^1-a."
+ }
+]

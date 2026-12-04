@@ -1,0 +1,48 @@
+# ch3 notes (lines in commentary)
+- 855 start: chapter intro, quotes 3.1.1, ten tattvas overview 855-863 -> unit 3.1.1-3.2.4, toc 6 (lists treated together)
+- 865 start: rtsa ba'i de kho na = 3 natures (toc 6.1) -> 3.3.1 (kun btags discussed at 880)
+- 882 phrase "གཞན་གྱི་དབང་གི་མཚན་ཉིད་ནི་ཡོད་ཀྱང་" -> 3.3.2
+- 884 start (bhasya verse quote yongs grub) -> 3.3.3-3.3.4
+- 887 phrase "ངོ་བོ་ཉིད་གསུམ་གྱི་དེ་ཁོ་ན་ནི་བཤད་ན།" toc 6.2 -> 3.4.1 (chos/gang zag, 889-891)
+- 893 start gzung 'dzin -> 3.4.2
+- 893 phrase "དངོས་པོ་དང་དངོས་པོ་མེད་པར་སྒྲོ་འདོགས་པ" -> 3.4.3-3.5.2 (bhava/abhava 895-899)
+- 908 phrase "དེའི་འོག་ཏུ་བཤད་པའི་ཕྱིར་མཚན་ཉིད་ཀྱི་དེ་ཁོ་ནའི་འོག་ཏུ" toc 6.3 -> 3.5.3-3.6.2 (mi rtag 3 meanings listed together at 912 then "go rims bzhin")
+- 914 start toc 6.3.2 -> 3.6.3-3.6.4 (sdug bsngal, quoted together)
+- 918 start toc 6.3.3 -> 3.7.1-3.7.2 (stong pa, quoted as pair, one explanation 921)
+- 923 start toc 6.3.4 -> 3.7.3 ; 925 start -> 3.7.4 ; 925 phrase "རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པ་ནི་ཡོངས་སུ་གྲུབ་པ" -> 3.8.1 (927-929 summary)
+- 931 start toc 6.4 -> 3.8.2 (sdug bsngal bden pa, quoted 933)
+- 933 phrase "ཀུན་འབྱུང་བའི་དོན་རྣམ་པ་གསུམ་གྱིས་རྩ་བའི" toc 6.4.2 -> 3.8.3-3.8.4
+- 940 phrase "འགོག་པ་རྣམ་པ་གསུམ་གྱིས་རྩ་བའི་དེ་ཁོ་ནར" toc 6.4.3 -> 3.9.1-3.9.2 (quoted as pair)
+- 951 phrase "དེའི་འོག་ཏུ་ལམ་གྱི་བདེན་པ་བསྡུ་བར་བྱ་སྟེ།" toc 6.4.4 -> 3.9.3-3.10.1 (lam bden; one sentence of root)
+- 957 phrase "རགས་པ་དང་ཕྲ་བའི་དེ་ཁོ་ན་ནི་ཞེས་བྱ་བ་ལ།" toc 6.5.1 -> 3.10.2-3.10.3
+- 970 start toc 6.5.2 -> 3.10.4
+- 970 phrase "ཡོངས་སུ་གྲུབ་པ་དེ་ཡང་ཅིའི་ཕྱིར་དོན་དམ་པ་ཞེས་བྱ་ཞེ་ན།" -> 3.11.1-3.11.2
+- 984 phrase "དོན་དམ་པའི་བདེན་པ་ནི་ཡོངས་སུ་གྲུབ་པའི་ངོ་བོ་ཉིད་དུ་བསྟན་ལ།" -> 3.11.3-3.11.4
+- 993 start toc 6.6 -> 3.12.1
+- 995 phrase "གསུམ་གྱིས་རིགས་པའི་གྲགས་པའོ། །ཞེས་བྱ་བ་ནི" -> 3.12.2
+- 1005 start toc 6.7 -> 3.12.3
+- 1011 phrase "རྣམ་པར་དག་པའི་སྤྱོད་ཡུལ་འདི་རྣམ་པ་གཉིས་ནི་ཡོངས་སུ་གྲུབ་པའི" -> 3.12.4
+- 1013 start toc 6.8 -> 3.13.1-3.13.2 (quoted pair)
+- 1033 start -> 3.13.3-3.13.4 (no toc; 6.9 opens 1035)
+- 1035 start toc 6.9 -> 3.14.1 (1035-1039 seven tattvas general; 1041 'jug pa)
+- 1043 phrase "དེ་བཞིན་དུ། གནས་པ་དང་ནི་ངན་པར་ཞུགས།" -> 3.14.2
+- 1045 start -> 3.14.3-3.14.4 (quoted pair)
+- NOTE 1055 (toc 6.10) re-quotes 3.2.3-3.2.4 mkhas pa'i de kho na; cannot place due to root order (already in 855 unit)
+- 1060 phrase "ཕུང་པོ་ལ་སོགས་པ་ལ་བདག་ཏུ་ལྟ་བ་རྣམ་པ་བཅུ་པོ་དེ་ཡང་" -> 3.15.1-3.16.2 (ten views quoted as block, 3.16.2 explained first at 1069)
+   alternative: 1055 start for 3.15.1 (toc 6.10)?
+- 1081 start -> 3.16.3-3.16.4 (+ maybe 3.17)
+- 1102 phrase "བདག་ཏུ་ལྟ་བའི་གཉེན་པོར་ཕུང་པོ་ལ་སོགས་པའི་དོན་ནི་བཤད་དེ།" toc 6.10.1 -> 3.17.1-3.17.2
+- 1109 phrase "ཕུང་པོའི་འོག་ཏུ་ཁམས་རྣམས་བསྟན་ཏེ།" toc 6.10.2 -> 3.17.3-3.17.4
+- 1120 phrase "ཁམས་ཀྱི་དོན་གྱི་འོག་ཏུ་སྐྱེ་མཆེད་རྣམས་ཀྱི་དོན་བརྗོད་པར་བྱ་སྟེ།" toc 6.10.3 -> 3.18.1-3.18.2
+- 1147 start toc 6.10.4 -> 3.18.3-3.18.4
+- 1164 phrase "རྟེན་ཅིང་འབྲེལ་པར་འབྱུང་བའི་དོན་གྱི་འོག་ཏུ་གནས་དང" toc 6.10.5 -> 3.19.1-... (stanza quoted whole; 3.19.4 explained first 1171-1178)
+  -> decided 3.19.1-3.19.4 one unit (3.19.4 gzhan dbang nyid explained first at 1171-1178, then items 1178-1200)
+- 1202 start toc 6.10.6 -> 3.20.1 (quote of pair at 1204; 'dzin 1209, gnas 1211, rgyun 1214)
+- 1216 start -> 3.20.2 (spyod, dag pa gnyis 1216-1218)
+- 1222 phrase "དབང་པོའི་དོན་གྱི་འོག་ཏུ་དུས་གསུམ་གྱི་དོན་བརྗོད་དགོས་པས།" toc 6.10.7 -> 3.20.3-3.20.4
+- 1229 phrase "དུས་གསུམ་གྱི་དོན་གྱི་འོག་ཏུ་བདེན་པ་བཞིའི་དོན་བརྗོད་དགོས་པས།" toc 6.10.8 -> 3.21.1
+- 1238 phrase "དེའི་རྒྱུ་ནི་སྒྲུབ་པ་ཡིན། ཀུན་འབྱུང་བའི་བདེན་པ་སྟེ་ཞེས་བྱ་བ་ལ།" -> 3.21.2-3.22.2 (root 3.21.2 = 3.22.1 duplicated line; kun 'byung 1238 explained before 'gog/lam 3.21.3 at 1240; 3.21.4 not separately glossed)
+- 1240 phrase "བདེན་པ་རྣམས་ཀྱི་དོན་གྱི་འོག་ཏུ་ཐེག་པ་གསུམ་གྱི་དོན་བསྟན་པར་བྱ་སྟེ།" toc 6.10.9 -> 3.22.3-3.23.1 (3 lines quoted together)
+- 1250 phrase "ད་ནི་འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དོན་བསྟན་པའི་ཕྱིར།" toc 6.10.10 -> 3.23.2-3.23.4
+- 6.11 summary at 1275 (no root lines) stays under 3.23.2-3.23.4 unit
+- 3-a at 1281 phrase "བསྟན་བཅོས་དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པ་ལས་དེ་ཁོ་ནའི..."

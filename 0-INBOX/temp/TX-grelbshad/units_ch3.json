@@ -1,0 +1,398 @@
+[
+ {
+  "first": "3.1.1",
+  "last": "3.2.4",
+  "line": 855,
+  "phrase": null,
+  "toc": "6",
+  "gloss": "རྩ་བ་མཚན་ཉིད་དེ་ཁོ་ན། །ཞེས་དེ་ཁོ་ན་བཅུ་རྒྱ་ཆེར་གསུངས་སོ",
+  "note": "Ten tattvas listed and treated only as a set (855-863); 3.2.3-3.2.4 (mkhas pa'i de kho na) is re-quoted and explained at 1055-1060, but root order forces it into this unit."
+ },
+ {
+  "first": "3.3.1",
+  "last": "3.3.1",
+  "line": 865,
+  "phrase": null,
+  "toc": "6.1",
+  "gloss": "རྩ་བའི་དེ་ཁོ་ན་ནི་ངོ་བོ་ཉིད་རྣམ་པ་གསུམ་སྟེ",
+  "note": "Opens root tattva (6.1); 3.3.1 itself is cited at 880 (ངོ་བོ་ཉིད་གསུམ་རྟག་མེད་ཅེས་བྱ་བ་ལ་སོགས་པ)."
+ },
+ {
+  "first": "3.3.2",
+  "last": "3.3.2",
+  "line": 882,
+  "phrase": "གཞན་གྱི་དབང་གི་མཚན་ཉིད་ནི་ཡོད་ཀྱང་ཡང་དག་པར་ན་མ་ཡིན་ཏེ་",
+  "toc": "",
+  "gloss": "གཞན་གྱི་དབང་གི་མཚན་ཉིད་ནི་ཡོད་ཀྱང་ཡང་དག་པར་ན་མ་ཡིན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "3.3.3",
+  "last": "3.3.4",
+  "line": 884,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཡོད་དང་མེད་པ་ཁོ་ན་སྟེ",
+  "note": "3.3.4 (ངོ་བོ་ཉིད་ནི་གསུམ་དུ་འདོད) is not glossed separately."
+ },
+ {
+  "first": "3.4.1",
+  "last": "3.4.1",
+  "line": 887,
+  "phrase": "ངོ་བོ་ཉིད་གསུམ་གྱི་དེ་ཁོ་ན་ནི་བཤད་ན།",
+  "toc": "6.2",
+  "gloss": "འདི་ལ་ཆོས་དང་གང་ཟག་དང་། །ཞེས་རྒྱ་ཆེར་གསུངས་སོ",
+  "note": "3.4.4 and 3.5.1-3.5.2 (sgro 'dogs/skur 'debs; gang shes nas mi 'byung) are applied to each pair in turn (889-903)."
+ },
+ {
+  "first": "3.4.2",
+  "last": "3.4.2",
+  "line": 893,
+  "phrase": null,
+  "toc": "",
+  "gloss": "གཟུང་བ་དང་འཛིན་པ་གཉིས་ལ་སྒྲོ་འདོགས་པ་དང་སྐུར་པ་འདེབས་པར་ལྟ་བ",
+  "note": ""
+ },
+ {
+  "first": "3.4.3",
+  "last": "3.5.2",
+  "line": 893,
+  "phrase": "དངོས་པོ་དང་དངོས་པོ་མེད་པར་སྒྲོ་འདོགས་པ་དང་སྐུར་པ་འདེབས་པར་ལྟ་བ་ཞེས་",
+  "toc": "",
+  "gloss": "དངོས་པོ་དང་དངོས་པོ་མེད་པར་ལྟ་བ་དེ་གཉིས་མི་འབྱུང་བ་ནི་ཡོངས་སུ་གྲུབ་པའི",
+  "note": "3.4.4, 3.5.1-3.5.2 close the stanza and are glossed with the bhāva/abhāva pair and at 908 (གང་ཤེས་ནས་མི་འབྱུང་བ)."
+ },
+ {
+  "first": "3.5.3",
+  "last": "3.6.2",
+  "line": 908,
+  "phrase": "དེའི་འོག་ཏུ་བཤད་པའི་ཕྱིར་མཚན་ཉིད་ཀྱི་དེ་ཁོ་ནའི་འོག་ཏུ་",
+  "toc": "6.3",
+  "gloss": "མི་རྟག་དོན་ནི་མེད་དོན་དང་། །ཞེས་རྒྱ་ཆེར་གསུངས་སོ",
+  "note": "Three senses of impermanence listed together at 912, with 'go rims bzhin' (3.6.2) glossed before the senses are assigned. TOC tree points 6.3 at 910 (+2 offset), but the section opens mid-908."
+ },
+ {
+  "first": "3.6.3",
+  "last": "3.6.4",
+  "line": 914,
+  "phrase": null,
+  "toc": "6.3.2",
+  "gloss": "སྡུག་བསྔལ་བ་ལ་ཡང་རྣམ་པ་གསུམ་སྟེ",
+  "note": "Quoted together; one treatment of the three kinds of suffering."
+ },
+ {
+  "first": "3.7.1",
+  "last": "3.7.2",
+  "line": 918,
+  "phrase": null,
+  "toc": "6.3.3",
+  "gloss": "སྟོང་པ་ཉིད་ནི་རྣམ་པ་གསུམ་སྟེ",
+  "note": "Quoted as a pair; explained in one passage (921)."
+ },
+ {
+  "first": "3.7.3",
+  "last": "3.7.3",
+  "line": 923,
+  "phrase": null,
+  "toc": "6.3.4",
+  "gloss": "བདག་མེད་པ་ཡང་རྣམ་པ་གསུམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "3.7.4",
+  "last": "3.7.4",
+  "line": 925,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དེ་དང་མི་མཐུན་པའི་མཚན་ཉིད་ཅེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "3.8.1",
+  "last": "3.8.1",
+  "line": 925,
+  "phrase": "རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པ་ནི་ཡོངས་སུ་གྲུབ་པ་སྟེ",
+  "toc": "",
+  "gloss": "རང་གི་མཚན་ཉིད་ཀྱིས་བདག་མེད་པ་ནི་ཡོངས་སུ་གྲུབ་པ",
+  "note": "Includes 927-929 (difference between emptiness and selflessness; summary of phyin ci ma log)."
+ },
+ {
+  "first": "3.8.2",
+  "last": "3.8.2",
+  "line": 931,
+  "phrase": null,
+  "toc": "6.4",
+  "gloss": "དེའི་ཕྱིར་སྡུག་བསྔལ་བདེན་པར་འདོད་ཅེས་བྱ་བ་སྨོས་ཏེ",
+  "note": "6.4 opens at 931; 6.4.1 (tree: 933) has no separate unit start."
+ },
+ {
+  "first": "3.8.3",
+  "last": "3.8.4",
+  "line": 933,
+  "phrase": "ཀུན་འབྱུང་བའི་དོན་རྣམ་པ་གསུམ་གྱིས་",
+  "toc": "6.4.2",
+  "gloss": "བག་ཆགས་ཀྱི་ཀུན་འབྱུང་བ་དང་། ཀུན་ནས་བྱུང་བའི་ཀུན་འབྱུང་བ་དང་། མ་བྲལ་བའི་ཀུན་འབྱུང་བའོ",
+  "note": "Quoted as a pair."
+ },
+ {
+  "first": "3.9.1",
+  "last": "3.9.2",
+  "line": 940,
+  "phrase": "འགོག་པ་རྣམ་པ་གསུམ་གྱིས་",
+  "toc": "6.4.3",
+  "gloss": "དེ་ལ་ངོ་བོ་ཉིད་ཀྱིས་མི་སྐྱེ་བ་ནི་ཀུན་བརྟགས་པ་སྟེ",
+  "note": "Quoted as a pair; short single treatment."
+ },
+ {
+  "first": "3.9.3",
+  "last": "3.10.1",
+  "line": 951,
+  "phrase": "དེའི་འོག་ཏུ་ལམ་གྱི་བདེན་པ་བསྡུ་བར་བྱ་སྟེ།",
+  "toc": "6.4.4",
+  "gloss": "ཀུན་བརྟགས་པ་ནི་ཡོངས་སུ་ཤེས་པར་བྱ་བའོ་ཞེས་བྱ་བ་ལ",
+  "note": "One syntactic sentence (parijñā/prahāṇa/sākṣātkriyā → mārgasatya); glossed as a whole."
+ },
+ {
+  "first": "3.10.2",
+  "last": "3.10.3",
+  "line": 957,
+  "phrase": "རགས་པ་དང་ཕྲ་བའི་དེ་ཁོ་ན་ནི་ཞེས་བྱ་བ་ལ།",
+  "toc": "6.5.1",
+  "gloss": "བརྟགས་པ་དང་ཤེས་པ་དང་བརྗོད་པ་རྣམས་ནི་རགས་པའི་དེ་ཁོ་ནར་རིག་པར་བྱའོ",
+  "note": "Quoted as a pair. Node 6.5 opens at the same point; 6.5.1 given as deepest."
+ },
+ {
+  "first": "3.10.4",
+  "last": "3.10.4",
+  "line": 970,
+  "phrase": null,
+  "toc": "6.5.2",
+  "gloss": "དམ་པའི་དོན་ནི་གཅིག་པུའོ། །ཞེས་བྱ་བ་གསུངས་སོ",
+  "note": ""
+ },
+ {
+  "first": "3.11.1",
+  "last": "3.11.2",
+  "line": 970,
+  "phrase": "ཡོངས་སུ་གྲུབ་པ་དེ་ཡང་ཅིའི་ཕྱིར་དོན་དམ་པ་ཞེས་བྱ་ཞེ་ན།",
+  "toc": "",
+  "gloss": "དོན་དམ་པ་ནི་རྣམ་པ་གསུམ་སྟེ",
+  "note": "Quoted as a pair."
+ },
+ {
+  "first": "3.11.3",
+  "last": "3.11.4",
+  "line": 984,
+  "phrase": "དོན་དམ་པའི་བདེན་པ་ནི་ཡོངས་སུ་གྲུབ་པའི་ངོ་བོ་ཉིད་དུ་བསྟན་ལ།",
+  "toc": "",
+  "gloss": "འགྱུར་བ་མེད་པ་དང་། ཕྱིན་ཅི་མ་ལོག་པར་ཡོངས་སུ་གྲུབ་པ་གཉིས",
+  "note": "Placed before the objection that sets up the pair (quoted 986-987)."
+ },
+ {
+  "first": "3.12.1",
+  "last": "3.12.1",
+  "line": 993,
+  "phrase": null,
+  "toc": "6.6",
+  "gloss": "གཅིག་གིས་འཇིག་རྟེན་གྲགས་པ་སྟེ། །ཞེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "3.12.2",
+  "last": "3.12.2",
+  "line": 995,
+  "phrase": "གསུམ་གྱིས་རིགས་པའི་གྲགས་པའོ། །ཞེས་བྱ་བ་ནི",
+  "toc": "",
+  "gloss": "ངོ་བོ་ཉིད་གསུམ་གྱིས་རིགས་པའི་གྲགས་པའི་དེ་ཁོ་ནར་རྣམ་པར་གཞག་གོ",
+  "note": ""
+ },
+ {
+  "first": "3.12.3",
+  "last": "3.12.3",
+  "line": 1005,
+  "phrase": null,
+  "toc": "6.7",
+  "gloss": "རྣམ་པར་དག་པའི་སྤྱོད་ཡུལ་གྱི་དེ་ཁོ་ན་རྣམ་པ་གཉིས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "3.12.4",
+  "last": "3.12.4",
+  "line": 1011,
+  "phrase": "རྣམ་པར་དག་པའི་སྤྱོད་ཡུལ་འདི་རྣམ་པ་གཉིས་ནི་ཡོངས་སུ་གྲུབ་པའི་ངོ་བོ་ཉིད་གཅིག་པུས་བརྗོད་དེ།",
+  "toc": "",
+  "gloss": "ཡོངས་སུ་གྲུབ་པའི་ངོ་བོ་ཉིད་གཅིག་པུས་བརྗོད་དེ",
+  "note": ""
+ },
+ {
+  "first": "3.13.1",
+  "last": "3.13.2",
+  "line": 1013,
+  "phrase": null,
+  "toc": "6.8",
+  "gloss": "གཞན་གྱི་དབང་དང་ཀུན་བརྟགས་པ་གཉིས་སུ་བསྡུའོ",
+  "note": "Quoted as a pair; five dngos po discussed together (1018-1031)."
+ },
+ {
+  "first": "3.13.3",
+  "last": "3.13.4",
+  "line": 1033,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཡང་དག་ཡེ་ཤེས་རབ་ཁོ་ན། །ཞེས་བྱ་བ་ནི",
+  "note": "Quoted line + following line glossed in one passage (ཡོངས་སུ་གྲུབ་པའི་ངོ་བོ་ཉིད་གཅིག་པུས་བསྡུས་སོ)."
+ },
+ {
+  "first": "3.14.1",
+  "last": "3.14.1",
+  "line": 1035,
+  "phrase": null,
+  "toc": "6.9",
+  "gloss": "འཇུག་པ་དེ་ཁོ་ན་རྣམ་པ་གཉིས",
+  "note": "1035-1039 first lists all seven tattvas; 3.14.1 proper at 1041-1043."
+ },
+ {
+  "first": "3.14.2",
+  "last": "3.14.2",
+  "line": 1043,
+  "phrase": "དེ་བཞིན་དུ། གནས་པ་དང་ནི་ངན་པར་ཞུགས།",
+  "toc": "",
+  "gloss": "ལོག་པར་སྒྲུབ་པ་ནི་ངན་པར་ཞུགས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "3.14.3",
+  "last": "3.14.4",
+  "line": 1045,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དེ་ཁོ་ན་འདི་བཞི་ནི་རྩ་བའི་དེ་ཁོ་ན་གཅིག་ཁོ་ན་སྟེ",
+  "note": "Quoted as a pair. Unit also carries 1055-1058, where 6.10 opens by re-quoting 3.2.3-3.2.4."
+ },
+ {
+  "first": "3.15.1",
+  "last": "3.16.2",
+  "line": 1060,
+  "phrase": "ཕུང་པོ་ལ་སོགས་པ་ལ་བདག་ཏུ་ལྟ་བ་རྣམ་པ་བཅུ་པོ་དེ་ཡང་",
+  "toc": "",
+  "gloss": "བདག་མེད་པ་ལ་འཛིན་པ་རྣམ་པ་འདི་བཅུ་ནི",
+  "note": "Six lines quoted as one block (1062-1067); 3.16.2 (འདི་དག་ལ་ནི་བདག་ཏུ་ལྟ) is glossed first (1069-1071), the ten views after (1073-1079): out of order, kept together."
+ },
+ {
+  "first": "3.16.3",
+  "last": "3.16.4",
+  "line": 1081,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཀུན་དུ་རྟོག་དང་རྣམ་རྟོག་དོན། །",
+  "note": "Quoted as a pair; three kinds of form etc. 1086-1102."
+ },
+ {
+  "first": "3.17.1",
+  "last": "3.17.2",
+  "line": 1102,
+  "phrase": "བདག་ཏུ་ལྟ་བའི་གཉེན་པོར་ཕུང་པོ་ལ་སོགས་པའི་དོན་ནི་བཤད་དེ།",
+  "toc": "6.10.1",
+  "gloss": "དུ་མའི་དོན་ནི་གཟུགས་གང་ཅིའང་རུང་སྟེ",
+  "note": "Quoted as a pair. Tree points 6.10.1 at 1107 (after the quotation); the section is announced here."
+ },
+ {
+  "first": "3.17.3",
+  "last": "3.17.4",
+  "line": 1109,
+  "phrase": "ཕུང་པོའི་འོག་ཏུ་ཁམས་རྣམས་བསྟན་ཏེ།",
+  "toc": "6.10.2",
+  "gloss": "ས་བོན་གྱི་དོན་ནི་ཁམས་ཀྱི་དོན་ཏེ",
+  "note": "Quoted as a pair."
+ },
+ {
+  "first": "3.18.1",
+  "last": "3.18.2",
+  "line": 1120,
+  "phrase": "ཁམས་ཀྱི་དོན་གྱི་འོག་ཏུ་སྐྱེ་མཆེད་རྣམས་ཀྱི་དོན་བརྗོད་པར་བྱ་སྟེ།",
+  "toc": "6.10.3",
+  "gloss": "སྐྱེ་བའི་སྒོའི་དོན་ནི་སྐྱེ་མཆེད་ཀྱི་དོན་ཏོ",
+  "note": "Quoted as a pair."
+ },
+ {
+  "first": "3.18.3",
+  "last": "3.18.4",
+  "line": 1147,
+  "phrase": null,
+  "toc": "6.10.4",
+  "gloss": "རྒྱུ་དང་འབྲས་བུ་དང་བྱེད་པ་རྣམས་ལ་སྒྲོ་འདོགས་པ་མེད་པ་དང་",
+  "note": "Quoted as a pair."
+ },
+ {
+  "first": "3.19.1",
+  "last": "3.19.4",
+  "line": 1164,
+  "phrase": "རྟེན་ཅིང་འབྲེལ་པར་འབྱུང་བའི་དོན་གྱི་འོག་ཏུ་གནས་དང་གནས་མ་ཡིན་པའི་དོན་བརྗོད་དགོས་ཏེ།",
+  "toc": "6.10.5",
+  "gloss": "གནས་དང་གནས་མ་ཡིན་པ་ནི་གཞན་གྱི་དབང་ཉིད་རྣམ་པ་བདུན་གྱི་དོན་གྱིས་རིག་པར་བྱ་སྟེ",
+  "note": "Whole stanza quoted (1166-1169); the last line (གཞན་དབང་ཉིད་ཀྱི་དོན) is glossed first (1171-1178), then the seven items (1178-1200): out of order, kept together."
+ },
+ {
+  "first": "3.20.1",
+  "last": "3.20.1",
+  "line": 1202,
+  "phrase": null,
+  "toc": "6.10.6",
+  "gloss": "འཛིན་དང་གནས་དང་རྒྱུན་མི་འཆད། །",
+  "note": "3.20.1-3.20.2 quoted as a pair at 1204-1205; 'dzin/gnas/rgyun mi 'chad treated 1209-1214."
+ },
+ {
+  "first": "3.20.2",
+  "last": "3.20.2",
+  "line": 1216,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཉེ་བར་སྤྱོད་པ་ལ་ནི་ཚོར་བའི་དབང་པོ་རྣམས་ཏེ",
+  "note": "spyod (1216) and dag pa gnyis (1216-1222)."
+ },
+ {
+  "first": "3.20.3",
+  "last": "3.20.4",
+  "line": 1222,
+  "phrase": "དབང་པོའི་དོན་གྱི་འོག་ཏུ་དུས་གསུམ་གྱི་དོན་བརྗོད་དགོས་པས།",
+  "toc": "6.10.7",
+  "gloss": "རྒྱུ་སྤྱད་ཟིན་པ་ནི་འབྲས་བུ་ཕྱུང་ཟིན་པའོ",
+  "note": "Quoted as a pair; three times treated together."
+ },
+ {
+  "first": "3.21.1",
+  "last": "3.21.1",
+  "line": 1229,
+  "phrase": "དུས་གསུམ་གྱི་དོན་གྱི་འོག་ཏུ་བདེན་པ་བཞིའི་དོན་བརྗོད་དགོས་པས།",
+  "toc": "6.10.8",
+  "gloss": "ཚོར་བ་ནི་སྡུག་བསྔལ་གྱི་དོན་ཏོ",
+  "note": "3.21.1-3.21.2 quoted at 1231-1232 'ཞེས་རྒྱ་ཆེར'."
+ },
+ {
+  "first": "3.21.2",
+  "last": "3.22.2",
+  "line": 1238,
+  "phrase": "དེའི་རྒྱུ་ནི་སྒྲུབ་པ་ཡིན། ཀུན་འབྱུང་བའི་བདེན་པ་སྟེ་ཞེས་བྱ་བ་ལ།",
+  "toc": "",
+  "gloss": "སྒྲུབ་པ་གང་གིས་སྡུག་བསྔལ་སྐྱེད་པ་ནི་བསྒྲུབ་པ་སྟེ་ཀུན་འབྱུང་བའོ",
+  "note": "Root 3.21.2 and 3.22.1 are the same line (དེ་ཡི་རྒྱུ་ནི་སྒྲུབ་པ་ཡིན); the commentary cites 'de'i rgyu ni sgrub pa yin, kun 'byung ba'i bden pa ste' (=3.22.1-3.22.2, apparently bhāṣya wording) at 1238 BEFORE glossing 3.21.3 (de zhi ba = nirodha, gnyen po = mārga) at 1240; 3.21.4 not glossed separately. Out of order, kept together."
+ },
+ {
+  "first": "3.22.3",
+  "last": "3.23.1",
+  "line": 1240,
+  "phrase": "བདེན་པ་རྣམས་ཀྱི་དོན་གྱི་འོག་ཏུ་ཐེག་པ་གསུམ་གྱི་དོན་བསྟན་པར་བྱ་སྟེ།",
+  "toc": "6.10.9",
+  "gloss": "ཤེས་པ་ཞེས་བྱ་བའི་སྒྲ་ནི་ཡོན་ཏན་དང་སྐྱོན་ཤེས་པ་དང",
+  "note": "Three lines quoted as one block (1242-1244), glossed together (three yānas)."
+ },
+ {
+  "first": "3.23.2",
+  "last": "3.23.4",
+  "line": 1250,
+  "phrase": "ད་ནི་འདུས་བྱས་དང་འདུས་མ་བྱས་ཀྱི་དོན་བསྟན་པའི་ཕྱིར།",
+  "toc": "6.10.10",
+  "gloss": "དེ་ལ་འདུས་བྱས་ནི་བཏགས་པ་དང་བཅས་ཤིང་རྒྱུ་དང་བཅས་པའི་རྒྱུ་མཚན་གྱིས་རྣམ་པར་གཞག་གོ",
+  "note": "Three lines quoted as one block (1252-1254). Unit also carries the chapter summary (6.11, from 1275) which has no root lines of its own."
+ }
+]

@@ -1,0 +1,308 @@
+[
+ {
+  "first": "2.1.1",
+  "last": "2.1.3",
+  "line": 550,
+  "phrase": null,
+  "toc": "5.1",
+  "gloss": "གཉིས་པོ་དག་གི་སྒྲིབ་པ་ནི་བྱང་ཆུབ་སེམས་དཔའི་རིགས་ཅན་རྣམས་དང་",
+  "note": "Kept together: commentary (554) explains line 3 (གཉིས་ཀྱི་སྒྲིབ་པ) first, then the five terms of lines 1-2 (ཁྱབ 554, ཉི་ཚེ 558, ལྷག/མཉམ 569, ལེན/སྤོང 571); out of order."
+ },
+ {
+  "first": "2.1.4",
+  "last": "2.1.4",
+  "line": 575,
+  "phrase": "གཉི་གའི་སྒྲིབ་པའི་ཉོན་མོངས་པའི་སྒྲིབ་པ་ལ་རྣམ་པ་དུ་ཡོད་པ་དང་།",
+  "toc": "",
+  "gloss": "ཉོན་མོངས་པའི་མཚན་ཉིད་ནི་ཉོན་མོངས་པའི་རང་བཞིན་ནོ",
+  "note": "Root line quoted inline in the same sentence."
+ },
+ {
+  "first": "2.2.1",
+  "last": "2.2.1",
+  "line": 577,
+  "phrase": null,
+  "toc": "5.2",
+  "gloss": "སྡུག་བསྔལ་སྣ་ཚོགས་ལ་ཀུན་དུ་སྦྱོར་བས་ཀུན་དུ་སྦྱོར་བ་རྣམས་སོ",
+  "note": ""
+ },
+ {
+  "first": "2.2.2",
+  "last": "2.2.2",
+  "line": 581,
+  "phrase": null,
+  "toc": "5.2.1",
+  "gloss": "སྐྱོ་བ་ནི་ཡིད་འབྱུང་བའི་རྣམ་གྲངས་སུ་གཏོགས་པ་སྟེ",
+  "note": "Quotation 581-582 contains 2.2.2 and 2.2.3; explanation of 2.2.2 starts 584 (TOC 5.2.1 points there), placed before the quotation per Mode 2."
+ },
+ {
+  "first": "2.2.3",
+  "last": "2.2.3",
+  "line": 589,
+  "phrase": null,
+  "toc": "5.2.3",
+  "gloss": "ལྷག་མ་བདུན་པོ་ནི་དེ་ཁོ་ན་མཐོང་བ་ལ་སྒྲིབ་ཅེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "2.2.4",
+  "last": "2.2.4",
+  "line": 589,
+  "phrase": "དེའི་ཕྱིར་དེ་དག་ནི་གོ་རིམས་བཞིན་དུ།",
+  "toc": "",
+  "gloss": "ང་རྒྱལ་གྱི་ཀུན་དུ་སྦྱོར་བ་ནི་འཇིག་ཚོགས་ལ་ལྟ་བ་ཡོངས་སུ་ཤེས་པ་ལ་བསྒྲིབ་པ་ཡིན་ནོ",
+  "note": "Inline quotation of 2.2.4 ('rgya cher') opens the item-by-item list."
+ },
+ {
+  "first": "2.3.1",
+  "last": "2.3.1",
+  "line": 599,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ལྟ་བའི་ཀུན་དུ་སྦྱོར་བ་ནི། འགོག་པའི་བདེན་པ་ཡོངས་སུ་ཤེས་པ་ལ་སྒྲིབ་བོ",
+  "note": "འགོག 599, ལམ 603, དཀོན་མཆོག 607."
+ },
+ {
+  "first": "2.3.2",
+  "last": "2.3.2",
+  "line": 611,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཕྲག་དོག་གི་ཀུན་དུ་སྦྱོར་བ་ནི་རྙེད་པ་དང་བཀུར་སྟི་ཡོངས་སུ་ཤེས་པ་ལ་སྒྲིབ",
+  "note": ""
+ },
+ {
+  "first": "2.3.3",
+  "last": "2.3.3",
+  "line": 613,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སེར་སྣའི་ཀུན་དུ་སྦྱོར་བ་ནི་ཡོ་བྱད་བསྙུངས་པ་ཡོངས་སུ་ཤེས་པ་ལ་སྒྲིབ་པོ",
+  "note": "615-617 (order of the nine fetters) also stay under this unit."
+ },
+ {
+  "first": "2.3.4",
+  "last": "2.3.4",
+  "line": 619,
+  "phrase": null,
+  "toc": "5.3",
+  "gloss": "བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་སྒྲིབ་པ་ནི། དགེ་བ་ལ་སོགས་པ་བཅུ་ལ་གཞན་སྒྲིབ་པ་གང་ཡིན་པ",
+  "note": ""
+ },
+ {
+  "first": "2.4.1",
+  "last": "2.10.2",
+  "line": 621,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྦྱོར་བ་མེད་པ་ནི་རྩོམ་པ་མེད་པའོ",
+  "note": "Kept together (26 lines): after quoting 2.4.1-2 (621), the commentary explains block 2-9 (the ten objects, 624-635, quoted 624/626-627) and 2.10.1-2 (quoted 637-638) BEFORE explaining the thirty obscurations of blocks 2-4..2-8 in order (640-676), which it arranges under the ten objects of 2-9 (TOC 5.3.1-5.3.10). Out of order, so no root-order split is possible."
+ },
+ {
+  "first": "2.10.3",
+  "last": "2.12.2",
+  "line": 678,
+  "phrase": null,
+  "toc": "5.4",
+  "gloss": "དེ་ལ་དགེ་བ་སྐྱེ་བའི་བྱེད་རྒྱུ་གསུམ་ནི",
+  "note": "Kept together: the ten causes (2.10.3-2.11.2) and their examples (2.11.3-2.12.2) are explained interleaved in prose 678-702 before the verses are quoted as an antaraśloka (704; quotes 706-709, 713-716) with no further explanation."
+ },
+ {
+  "first": "2.12.3",
+  "last": "2.12.4",
+  "line": 718,
+  "phrase": "ཕྱོགས་དང་ཕ་རོལ་ཕྱིན་ས་ལ། །",
+  "toc": "5.5",
+  "gloss": "ཕ་རོལ་ཏུ་ཕྱིན་པ་དང་ས་རྣམས་ནི་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་བྱ་བ་ཐུན་མོང་མ་ཡིན་པ་སྟེ",
+  "note": "Kept together: one two-line quotation, explained as a whole (721-725)."
+ },
+ {
+  "first": "2.13.1",
+  "last": "2.13.1",
+  "line": 725,
+  "phrase": "གཞི་ལ་མི་མཁས་པ་ནི་དྲན་པ་ཉེ་བར་གཞག་པ་རྣམས་ལ་སྒྲིབ་པོ་ཞེས་བྱ་བ་ལ།",
+  "toc": "5.5.1.1",
+  "gloss": "ལེ་ལོ་ནི་ཡང་དག་པར་སྤོང་བ་རྣམས་ལ་སྒྲིབ་བོ",
+  "note": "2.13.1 was already named inline at 721 within the 2.12.3-4 explanation."
+ },
+ {
+  "first": "2.13.2",
+  "last": "2.13.2",
+  "line": 731,
+  "phrase": "གཉིས་ཀྱིས་ཏིང་ངེ་འཛིན་ཉམས་པ་དང་ཞེས་བྱ་བ་ནི།",
+  "toc": "5.5.1.3",
+  "gloss": "འདིས་རྫུ་འཕྲུལ་བྱེད་པས་རྫུ་འཕྲུལ་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "2.13.3",
+  "last": "2.13.3",
+  "line": 737,
+  "phrase": null,
+  "toc": "5.5.1.4",
+  "gloss": "དབང་པོ་དེ་དག་གི་ཉམ་ཆུང་བ་ནི་སྟོབས་རྣམས་ལ་སྒྲིབ་པོ",
+  "note": ""
+ },
+ {
+  "first": "2.13.4",
+  "last": "2.13.4",
+  "line": 741,
+  "phrase": "ལྟ་བའི་ཉེས་པ་ནི་བྱང་ཆུབ་ཀྱི་ཡན་ལག་རྣམས་ལ་སྒྲིབ་པོ། །",
+  "toc": "5.5.1.6",
+  "gloss": "གནས་ངན་ལེན་གྱི་ཉེས་པ་ནི་ལམ་གྱི་ཡན་ལག",
+  "note": ""
+ },
+ {
+  "first": "2.14.1",
+  "last": "2.14.1",
+  "line": 753,
+  "phrase": null,
+  "toc": "5.5.2",
+  "gloss": "ཕྱུག་པོ་དང་བདག་པོ་ལ་སྒྲིབ་ཅེས་བྱ་བ་ལ",
+  "note": "Quotation 755-756 (2.14.1-2, 'rgya cher') and an overview of all ten fruits (760) precede the item-by-item glosses."
+ },
+ {
+  "first": "2.14.2",
+  "last": "2.14.2",
+  "line": 762,
+  "phrase": "སེམས་ཅན་ཡོངས་སུ་མི་གཏོང་བ་ཞེས་བྱ་བ་ནི",
+  "toc": "5.5.2.3",
+  "gloss": "དེའི་སྒྲིབ་པ་ནི་ཁྲོ་བའོ",
+  "note": ""
+ },
+ {
+  "first": "2.14.3",
+  "last": "2.14.4",
+  "line": 764,
+  "phrase": null,
+  "toc": "5.5.2.4",
+  "gloss": "འདུལ་བ་འཛུད་པ་ལ་སྒྲིབ་ཅེས་བྱ་བ་ལ",
+  "note": "Kept together: the item ཉེས་པ་དང་ཡོན་ཏན་འབྲི་ཞིང་འཕེལ་བ spans both lines."
+ },
+ {
+  "first": "2.15.1",
+  "last": "2.15.1",
+  "line": 766,
+  "phrase": null,
+  "toc": "5.5.2.6",
+  "gloss": "སྦྱིན་པ་ལ་སོགས་པ་མི་ཟད་པ་ལ་སྒྲིབ་སྟེ་ཞེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "2.15.2",
+  "last": "2.15.2",
+  "line": 770,
+  "phrase": null,
+  "toc": "5.5.2.8",
+  "gloss": "དགེ་བ་རྒྱུན་མི་འཆད་པ་ནི་ཉིན་རེའམ་སྐད་ཅིག་རེ་རེ་ལ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.15.3",
+  "last": "2.15.4",
+  "line": 772,
+  "phrase": "དགེ་བ་དེ་ཉིད་ངེས་པར་བྱེད་པ་ལ་སྒྲིབ་ཅེས་བྱ་བ་ནི",
+  "toc": "5.5.2.9",
+  "gloss": "བདག་དང་གཞན་ཆོས་ལ་ལོངས་སྤྱོད་པ་དང་ཡོངས་སུ་སྨིན་པར་བྱེད་པ་ལ་སྒྲིབ་ཅེས",
+  "note": "Kept together: ཆོས་རྣམས་ལ at the end of 2.15.3 is the object of ལོངས་སྤྱོད in 2.15.4, glossed together at 774."
+ },
+ {
+  "first": "2.16.1",
+  "last": "2.16.1",
+  "line": 778,
+  "phrase": null,
+  "toc": "5.5.3",
+  "gloss": "ས་དང་པོ་ལ་ནི་ཆོས་ཀྱི་དབྱིངས་ཀུན་དུ་འགྲོ་བའི་དོན་དུ་རྟོགས་ཏེ",
+  "note": "Inline quotation ('rgya cher') at 778; general discussion of the levels 778-795 (incl. non-afflicted ignorance as obscuration, quoting 2.18.2 at 795) precedes ཀུན་འགྲོ (797) and མཆོག (804)."
+ },
+ {
+  "first": "2.16.2",
+  "last": "2.16.2",
+  "line": 808,
+  "phrase": null,
+  "toc": "5.5.3.3",
+  "gloss": "གསུམ་པ་ལ་ནི་དེའི་རྒྱུ་མཐུན་པ་དོན་གྱི་མཆོག་ཏུ་རྟོགས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "2.16.3",
+  "last": "2.16.3",
+  "line": 814,
+  "phrase": null,
+  "toc": "5.5.3.4",
+  "gloss": "བཞི་པ་ལ་ནི་ཡོངས་སུ་གཟུང་བ་མེད་པའི་དོན་དུ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.16.4",
+  "last": "2.16.4",
+  "line": 818,
+  "phrase": null,
+  "toc": "5.5.3.5",
+  "gloss": "ལྔ་པ་ལ་ནི་རྒྱུད་ཐ་དད་པ་མེད་པའི་དོན་དུ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.17.1",
+  "last": "2.17.1",
+  "line": 822,
+  "phrase": null,
+  "toc": "5.5.3.6",
+  "gloss": "དྲུག་པ་ལ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་དང་། རྣམ་པར་བྱང་བ་མ་ཡིན་པའི་དོན་དུ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.17.2",
+  "last": "2.17.2",
+  "line": 826,
+  "phrase": null,
+  "toc": "5.5.3.7",
+  "gloss": "བདུན་པ་ལ་ནི་ཐ་དད་པ་མེད་པའི་དོན་དུ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.17.3",
+  "last": "2.17.3",
+  "line": 828,
+  "phrase": null,
+  "toc": "5.5.3.8",
+  "gloss": "བརྒྱད་པ་ལ་ནི་བྲི་བ་མེད་ཅིང་འཕེལ་བ་མེད་པའི་དོན་དུ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "2.17.4",
+  "last": "2.17.4",
+  "line": 830,
+  "phrase": "དབང་རྣམ་པ་བཞི་སྟེ།",
+  "toc": "",
+  "gloss": "དགུ་པ་ལ་ནི་ཡེ་ཤེས་ལ་དབང་བའི་གནས་ཉིད་དུ་སྟེ",
+  "note": "Four masteries: non-conceptual and field (8th level, 830), wisdom (9th, 832 = TOC 5.5.3.9), action (10th, 834)."
+ },
+ {
+  "first": "2.18.1",
+  "last": "2.18.4",
+  "line": 836,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཉོན་མོངས་པ་ཅན་མ་ཡིན་པའི་མི་ཤེས་པས་རེ་རེ་ལ་ཡང་སྒྲིབ་པ་གང་ཡིན་པ་དེའི་གཉེན་པོར་བྱང་ཆུབ་སེམས་དཔའི་ས་བཅུ་རྣམ་པར་གཞག་གོ",
+  "note": "Kept together: one summarising sentence covers all four lines. Same content is previewed at 782-795 (inside unit 2.16.1)."
+ },
+ {
+  "first": "2.19.1",
+  "last": "2.19.2",
+  "line": 838,
+  "phrase": "སྒྲིབ་པ་རྣམ་པ་དུ་མ་གོང་དུ་མ་བཤད་པ་ཐམས་ཅད་ནི",
+  "toc": "5.6",
+  "gloss": "ཉོན་མོངས་པའི་སྒྲིབ་པ་དང་། ཤེས་བྱའི་སྒྲིབ་པ་ཉིད་དུ་བསྟན་ཞེས་བྱ་བ་སྨོས་སོ",
+  "note": "Kept together: one clause ('two obscurations')."
+ },
+ {
+  "first": "2.19.3",
+  "last": "2.19.4",
+  "line": 840,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སྒྲིབ་པ་ཐམས་ཅད་ལས་གྲོལ་བར་འདོད་དེ",
+  "note": "Kept together: 840 quotes 2.19.3 and glosses 2.19.4; 842-847 re-quote both lines (844-845) for an alternative reading (Buddha-level obscuration), i.e. 2.19.3 is treated again after 2.19.4. Chapter summary 847-853 (TOC 5.7, mid-847) stays under this unit."
+ }
+]

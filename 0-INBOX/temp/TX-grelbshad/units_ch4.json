@@ -1,0 +1,434 @@
+[
+ {
+  "first": "4.1.1",
+  "last": "4.1.4",
+  "line": 1285,
+  "phrase": null,
+  "toc": "7.1.1",
+  "gloss": "བདེན་པ་བཞི་ལ་འཇུག་པར་བྱ་བའི་ཕྱིར་དྲན་པ་ཉེ་བར་གཞག་པ་བསྒོམ་པ་ཉིད་ཐོག་མར་བཤད་དོ",
+  "note": "Kept as one stanza: 1285 quotes l.1 'rgya cher' and first explains l.3-4 (entry into the four truths), only then 1287-1302 take l.1-2 term by term (body, feeling, mind, dharmas) -> out of order."
+ },
+ {
+  "first": "4.2.1",
+  "last": "4.2.3",
+  "line": 1306,
+  "phrase": "དྲན་པ་ཉེ་བར་གཞག་པ་བསྒོམ་པའི་འོག་ཏུ་ཡང་དག་པར་སྤོང་བ",
+  "toc": "7.1.2",
+  "gloss": "ཁམས་དང་སའི་སྤངས་པ་དང་། སྤྱིའི་མཚན་ཉིད་ལ་སོགས་པའི་རྣམ་པ",
+  "note": "l.3 (spong phyir) is explained inside the same sentence as l.1-2 (yongs su shes na ... rgyun chad pa), no shad boundary."
+ },
+ {
+  "first": "4.2.4",
+  "last": "4.2.4",
+  "line": 1311,
+  "phrase": "བརྩོན་འགྲུས་རྣམ་པ་བཞི་རབ་ཏུ་འབྱུང་ཞེས",
+  "toc": "",
+  "gloss": "བརྩོན་འགྲུས་རྣམ་པ་བཞི་འབྱུང་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.3.1",
+  "last": "4.3.2",
+  "line": 1317,
+  "phrase": null,
+  "toc": "7.1.3",
+  "gloss": "སེམས་གནས་པའི་ལས་སུ་རུང་བ་ཉིད་ནི་དོན་ཐམས་ཅད་འབྱོར་པར་ནུས་པ་ཉིད",
+  "note": "l.1 (las su rung ba) and l.2 (don thams cad 'byor) are glossed in one sentence."
+ },
+ {
+  "first": "4.3.3",
+  "last": "4.3.4",
+  "line": 1319,
+  "phrase": "ལས་སུ་རུང་བ་དེ་ཡང་དགོས་པ་ནི་གང་།",
+  "toc": "",
+  "gloss": "ཉེས་པ་ལྔ་སྤང་བའི་ཕྱིར་འདུ་བྱེད་བསྒོམ་པའི་རྒྱུ་ལས་བྱུང་བར་རིག་པར་བྱའོ",
+  "note": "Brief: only the bhasya sentence covering both lines is cited."
+ },
+ {
+  "first": "4.4.1",
+  "last": "4.4.4",
+  "line": 1319,
+  "phrase": "ཉེས་པ་ལྔ་པོ་དེ་དག་མི་ཤེས་ནས།",
+  "toc": "7.1.3.1",
+  "gloss": "བྱིང་བ་དང་རྒོད་པ་ནི་ཉེས་པ་གཅིག་ཏུ་བསྡུའོ",
+  "note": "Kept as one stanza: quote of l.1-2 'rgya cher'; 1324 first explains l.4 (six reduced to five faults) and then l.1-3."
+ },
+ {
+  "first": "4.5.1",
+  "last": "4.5.2",
+  "line": 1326,
+  "phrase": null,
+  "toc": "7.1.3.2",
+  "gloss": "རྩོལ་བའི་གནས་ནི་འདུན་པའོ",
+  "note": "Quote 1328-1329; gnas / de la gnas pa / rgyu / 'bras bu treated together (antidotes of laziness)."
+ },
+ {
+  "first": "4.5.3",
+  "last": "4.6.2",
+  "line": 1335,
+  "phrase": null,
+  "toc": "",
+  "gloss": "དྲན་པ་ནི་གདམས་ངག་བརྗེད་པའི་གཉེན་པོའོ",
+  "note": "Crosses the stanza boundary: 1335 lists all four remaining antidotes (dran pa, shes bzhin, sems pa, btang snyoms) at once; 1339 then treats btang snyoms (4.6.2) before/with sems pa (4.6.1)."
+ },
+ {
+  "first": "4.6.3",
+  "last": "4.6.4",
+  "line": 1339,
+  "phrase": "རྫུ་འཕྲུལ་གྱི་རྐང་པའི་འོག་ཏུ་དབང་པོ་ལྔ",
+  "toc": "7.1.4",
+  "gloss": "ཐར་པའི་ཆ་དང་མཐུན་པའི་དགེ་བའི་རྩ་བ་བསྐྱེད་ནས་ཞེས་བྱ་བ་ནི",
+  "note": "Quote 1341-1342; 1344-1346 cover 'dun and sbyor ba."
+ },
+ {
+  "first": "4.7.1",
+  "last": "4.7.2",
+  "line": 1348,
+  "phrase": null,
+  "toc": "",
+  "gloss": "མི་འཕྲོ་བ་ནི་ཏིང་ངེ་འཛིན་གྱི་དབང་པོའོ",
+  "note": "1350 ('gzhan dag na re') goes back over all five faculties, including 4.6.3-4."
+ },
+ {
+  "first": "4.7.3",
+  "last": "4.7.4",
+  "line": 1352,
+  "phrase": "དད་པ་ལ་སོགས་པ་དེ་དག་ཉིད་སྟོབས་དང་ལྡན་པར",
+  "toc": "7.1.5",
+  "gloss": "མི་མཐུན་ཕྱོགས་ནི་བསྲབས་པའི་ཕྱིར། །ཞེས་བྱ་བ་གསུངས་ཏེ",
+  "note": "l.4 (stobs ldan, after the faculties) is explained before l.3 is quoted -> together."
+ },
+ {
+  "first": "4.8.1",
+  "last": "4.8.2",
+  "line": 1358,
+  "phrase": "ཐར་པའི་ཆ་དང་མཐུན་པ་བསྐྱེད་ཟིན་པ་ལ་དབང་པོ",
+  "toc": "",
+  "gloss": "དྲོ་བར་གྱུར་པ་རྣམས་དང་རྩེ་མོ་དག་གི་ཚེ་ནི་དབང་པོ་རྣམས་སོ",
+  "note": "Quote 1360-1361; explanation runs to 1369."
+ },
+ {
+  "first": "4.8.3",
+  "last": "4.8.3",
+  "line": 1371,
+  "phrase": null,
+  "toc": "7.1.6",
+  "gloss": "ཆོས་རྣམ་པར་འབྱེད་པ་ནི་རྟོགས་པའི་བདག་ཉིད་པས་ན་བྱང་ཆུབ་སྟེ",
+  "note": "Quote of l.3 'rgya cher'; gnas yan lag (dran pa) and rang bzhin yan lag are paired at the start of 1375."
+ },
+ {
+  "first": "4.8.4",
+  "last": "4.8.4",
+  "line": 1375,
+  "phrase": "བརྩོན་འགྲུས་ནི་ངེས་པར་འབྱུང་བའི་ཡན་ལག",
+  "toc": "",
+  "gloss": "བརྩོན་འགྲུས་ཀྱིས་སོ་སོའི་སྐྱེ་བོའི་ས་ལས་ཤིན་ཏུ་འདའ་བའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "4.9.1",
+  "last": "4.9.1",
+  "line": 1375,
+  "phrase": "དགའ་བ་ནི་ཕན་ཡོན་གྱི་ཡན་ལག",
+  "toc": "",
+  "gloss": "དེས་ལུས་དང་སེམས་ལ་ཕན་འདོགས་པའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "4.9.2",
+  "last": "4.9.2",
+  "line": 1375,
+  "phrase": "རྣམ་པ་གསུམ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་མེད་པའི་ཡན་ལག",
+  "toc": "",
+  "gloss": "ཤིན་ཏུ་སྦྱངས་པ་དང་ཏིང་ངེ་འཛིན་དང་བཏང་སྙོམས་སོ",
+  "note": ""
+ },
+ {
+  "first": "4.9.3",
+  "last": "4.9.4",
+  "line": 1375,
+  "phrase": "ཡང་ན་ཉོན་མོངས་པ་མེད་པའི་གཞི་དང་།",
+  "toc": "",
+  "gloss": "ཤིན་ཏུ་སྦྱངས་པ་ནི་ཀུན་ནས་ཉོན་མོངས་པ་མེད་པའི་གཞི་སྟེ",
+  "note": "gzhi / gnas / ngo bo nyid (l.3) and bstan pa (l.4) form one sentence; quote 1377-1378, explanation to 1384."
+ },
+ {
+  "first": "4.10.1",
+  "last": "4.10.1",
+  "line": 1386,
+  "phrase": null,
+  "toc": "7.1.7",
+  "gloss": "བསྒོམ་པ་ཡོངས་སུ་གཅོད་པའི་ཡན་ལག་ནི་ཡང་དག་པའི་ལྟ་བའོ",
+  "note": "Opening sentence of 1386 previews l.3-4 in general (eight limbs against the adverse side) before taking l.1; yongs gcod 1386-1388, go byed 1390."
+ },
+ {
+  "first": "4.10.2",
+  "last": "4.11.2",
+  "line": 1390,
+  "phrase": "གཞན་ཡིད་ཆེས་པར་བྱེད་པའི་ཡན་ལག་ནི་རྣམ་པ་གསུམ་སྟེ།",
+  "toc": "",
+  "gloss": "ཡང་དག་པའི་ལས་ཀྱི་མཐའ་ནི་ཚུལ་ཁྲིམས་ལ་སྟེ",
+  "note": "Crosses the stanza boundary: 4.11.1-2 are quoted (1392-1393) inside the treatment of 4.10.2 and explained (1395-1399) before 4.10.3 is taken up at 1401 ('mi mthun pa'i phyogs kyi gnyen po'i yan lag rnam gsum')."
+ },
+ {
+  "first": "4.11.3",
+  "last": "4.11.4",
+  "line": 1401,
+  "phrase": "དེ་དག་ཀྱང་མི་མཐུན་པའི་ཕྱོགས་གང་གི་གཉེན་པོ་ཡིན་ཞེ་ན།",
+  "toc": "",
+  "gloss": "དང་པོའི་གཉེན་པོ་ནི་ཡང་དག་པའི་རྩོལ་བ་སྟེ",
+  "note": "Quote 1403-1404; explanation 1406-1410."
+ },
+ {
+  "first": "4.12.1",
+  "last": "4.12.1",
+  "line": 1412,
+  "phrase": null,
+  "toc": "7.2",
+  "gloss": "ཕྱིན་ཅི་མ་ལོག་པ་ནི་མཐོང་བའི་ལམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.12.2",
+  "last": "4.12.2",
+  "line": 1414,
+  "phrase": null,
+  "toc": "",
+  "gloss": "སློབ་མ་རྣམས་ཀྱི་བྱང་ཆུབ་ཀྱི་ཡན་ལག་བསྒོམ་པ་དང་། ལམ་བསྒོམ་པ",
+  "note": ""
+ },
+ {
+  "first": "4.12.3",
+  "last": "4.12.4",
+  "line": 1414,
+  "phrase": "ཕྱིན་ཅི་ལོག་ཀྱང་མེད་ལ་ཕྱིན་ཅི་ལོག་ཀྱང་རྗེས་སུ",
+  "toc": "",
+  "gloss": "དགྲ་བཅོམ་པ་མི་སློབ་པའི་བསྒོམ་པ",
+  "note": "l.3-4 glossed as one phrase (arhat's cultivation)."
+ },
+ {
+  "first": "4.13.1",
+  "last": "4.13.2",
+  "line": 1414,
+  "phrase": "ད་ནི་ཉན་ཐོས་རྣམས་ལས་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་གཉེན་པོ་བསྒོམ་པ་ཁྱད་པར",
+  "toc": "7.3",
+  "gloss": "དམིགས་པ་ཁྱད་པར་དུ་འཕགས་པ་ནི",
+  "note": "l.1 is only the subject; quote 1416-1418 covers 4.13.1-3."
+ },
+ {
+  "first": "4.13.3",
+  "last": "4.13.3",
+  "line": 1424,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཅི་ནས་ཀྱང་མི་གནས་པའི་མྱ་ངན་ལས་འདས་པའི་ཕྱིར་བསྒོམ་མོ",
+  "note": ""
+ },
+ {
+  "first": "4.13.4",
+  "last": "4.13.4",
+  "line": 1428,
+  "phrase": null,
+  "toc": "7.4",
+  "gloss": "རྒྱུའི་གནས་ནི་གང་རིགས་ལ་གནས་པའི་གང་ཟག་གོ",
+  "note": "Quoted as 'rgyu yi gnas skabs zhugs pa dang' 'rgya cher'; zhugs pa'i gnas at 1432."
+ },
+ {
+  "first": "4.14.1",
+  "last": "4.14.1",
+  "line": 1434,
+  "phrase": null,
+  "toc": "",
+  "gloss": "འབྲས་བུའི་གནས་ནི་ཐོབ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.14.2",
+  "last": "4.14.2",
+  "line": 1436,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཁྱད་པར་གྱི་གནས་ནི་མངོན་པར་ཤེས་པ་ལ་སོགས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.14.3",
+  "last": "4.14.3",
+  "line": 1438,
+  "phrase": null,
+  "toc": "",
+  "gloss": "བླ་ན་མེད་པའི་གནས་ནི་སངས་རྒྱས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "4.14.4",
+  "last": "4.14.4",
+  "line": 1440,
+  "phrase": null,
+  "toc": "",
+  "gloss": "མོས་པའི་གནས་ནི་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་མོས་པས་སྤྱོད་པའི་ས་ཐམས་ཅད་དོ",
+  "note": "1440 introduces the bodhisattva bhumi series (mos pa ... dbang bskur) before 1442 mos pa, 1444 'jug pa."
+ },
+ {
+  "first": "4.15.1",
+  "last": "4.15.1",
+  "line": 1444,
+  "phrase": "ངེས་པར་འབྱུང་བའི་གནས་ནི་དེའི་གོང་མ",
+  "toc": "",
+  "gloss": "ལུང་བསྟན་པའི་གནས་ནི་ས་བརྒྱད་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.15.2",
+  "last": "4.15.2",
+  "line": 1446,
+  "phrase": "བརྗོད་པའི་གནས་ནི་དགུ་པའོ",
+  "toc": "",
+  "gloss": "དབང་བསྐུར་བའི་གནས་ནི་བཅུ་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.15.3",
+  "last": "4.15.3",
+  "line": 1448,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཕྱིན་པའི་གནས་ནི་སངས་རྒྱས་རྣམས་ཀྱི་ཆོས་ཀྱི་སྐུའོ",
+  "note": ""
+ },
+ {
+  "first": "4.15.4",
+  "last": "4.15.4",
+  "line": 1450,
+  "phrase": "བྱ་བ་སྒྲུབ་པའི་གནས་ནི་སྤྲུལ་པའི",
+  "toc": "",
+  "gloss": "འདུལ་བའི་ཕྱིར་བྱ་བ་ལ་ཞུགས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.16.1",
+  "last": "4.16.1",
+  "line": 1450,
+  "phrase": "གནས་རྣམ་པ་མང་པོ་འདི་ཐམས་ཅད་ཀྱང་",
+  "toc": "",
+  "gloss": "ཆོས་ཀྱི་དབྱིངས་ལ་རྣམ་པ་གསུམ་སྟེ་ཞེས་བྱ་བར་རིག་པར་བྱའོ",
+  "note": "One-sentence unit."
+ },
+ {
+  "first": "4.16.2",
+  "last": "4.16.2",
+  "line": 1450,
+  "phrase": "ཇི་ལྟ་ཞེ་ན་དེའི་ཕྱིར།",
+  "toc": "",
+  "gloss": "མ་དག་པའི་གནས་ནི་རྒྱུའི་གནས་ནས་ཉེ་བར་བཟུང་སྟེ",
+  "note": "The quotation 1452-1453 under this unit also contains 4.16.3, which is explained at 1457."
+ },
+ {
+  "first": "4.16.3",
+  "last": "4.16.3",
+  "line": 1457,
+  "phrase": null,
+  "toc": "",
+  "gloss": "རྣམ་པར་དག་པའི་གནས་ནི་མི་སློབ་པ་རྣམས་སོ",
+  "note": ""
+ },
+ {
+  "first": "4.16.4",
+  "last": "4.17.1",
+  "line": 1457,
+  "phrase": "དེ་དག་གི་རྣམ་པར་གཞག་པ་རྣམ་པ་མང་པོ",
+  "toc": "",
+  "gloss": "འདི་ལས་ཞེས་བྱ་བ་ནི་གནས་རབ་ཏུ་དབྱེ་བ་ལས་ཞེས་བྱ་བའི་ཐ་ཚིག་གོ",
+  "note": "Crosses the stanza boundary: the couplet is one sentence, quoted together (1459-1460) and glossed interleaved in 1462 ('di las / ji ltar 'os 'os su / list of persons)."
+ },
+ {
+  "first": "4.17.2",
+  "last": "4.17.2",
+  "line": 1464,
+  "phrase": null,
+  "toc": "7.5",
+  "gloss": "སྣོད་དུ་གྱུར་པ་ནི་གང་དགེ་བ་དང་རྗེས་སུ་མཐུན་པའི་རྣམ་པར་སྨིན་པའོ",
+  "note": "1464 also lists all five results (4.17.2-4) before glossing them in order."
+ },
+ {
+  "first": "4.17.3",
+  "last": "4.17.3",
+  "line": 1464,
+  "phrase": "སྟོབས་ནི་གང་སྣོད་དུ་གྱུར་པའི",
+  "toc": "",
+  "gloss": "དགེ་བ་ཤས་ཆེར་གྱུར་པ་དེ་རྒྱས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.17.4",
+  "last": "4.17.4",
+  "line": 1466,
+  "phrase": "འདོད་པ་ནི་གང་སྔོན་གོམས་པར",
+  "toc": "",
+  "gloss": "རྣམ་པར་དག་པ་ནི་གང་སྒྲིབ་པ་སྤངས་པའོ",
+  "note": "'dod, 'phel (1466) and rnam dag (1468) in one line, no split possible by line."
+ },
+ {
+  "first": "4.18.1",
+  "last": "4.18.1",
+  "line": 1468,
+  "phrase": "འདི་དག་ནི་འབྲས་བུ་རྣམ་པ་ལྔ་དང་གོ་རིམས",
+  "toc": "",
+  "gloss": "བྲལ་བའི་འབྲས་བུ་ནི་གང་སྒྲིབ་པ་སྤངས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.18.2",
+  "last": "4.18.2",
+  "line": 1470,
+  "phrase": null,
+  "toc": "",
+  "gloss": "ཐོག་མའི་འབྲས་བུ་ནི་དང་པོར་འཇིག་རྟེན་ལས་འདས་པའི་ཆོས་ཐོབ་པའོ",
+  "note": "Quote at 1470 'rgya cher' covers 4.18.2-4.19.4; explanation then runs in root order."
+ },
+ {
+  "first": "4.18.3",
+  "last": "4.18.3",
+  "line": 1470,
+  "phrase": "གོམས་པར་བྱ་བའི་འབྲས་བུ་ནི་དེའི",
+  "toc": "",
+  "gloss": "རྫོགས་པའི་འབྲས་བུ་ནི་མི་སློབ་པའི་ཆོས་རྣམས་སོ",
+  "note": ""
+ },
+ {
+  "first": "4.19.1",
+  "last": "4.19.1",
+  "line": 1472,
+  "phrase": "རྗེས་སུ་མཐུན་པའི་འབྲས་བུ་ནི་རྒྱུ་དངོས་པོས",
+  "toc": "",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་ཀྱི་འབྲས་བུ་ནི་སྤོང་བའི་ལམ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "4.19.2",
+  "last": "4.19.2",
+  "line": 1474,
+  "phrase": "བྲལ་བའི་འབྲས་བུ་ནི་གོམས་པར་བྱས་པའི",
+  "toc": "",
+  "gloss": "ཁྱད་པར་གྱི་འབྲས་བུ་ནི་མངོན་པར་ཤེས་པ་ལ་སོགས་པ",
+  "note": ""
+ },
+ {
+  "first": "4.19.3",
+  "last": "4.19.3",
+  "line": 1478,
+  "phrase": null,
+  "toc": "",
+  "gloss": "བླ་མའི་འབྲས་བུ་ནི་བྱང་ཆུབ་སེམས་དཔའི་ས་རྣམས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "4.19.4",
+  "last": "4.19.4",
+  "line": 1480,
+  "phrase": "འབྲས་བུ་གཞན་འདི་དག་ནི་མདོར",
+  "toc": "",
+  "gloss": "རྒྱས་པར་བྱ་ན་དཔག་ཏུ་མེད་དོ",
+  "note": "Last unit runs to the colophon and so also covers the summaries 7.6-7.8 (1482-1506); 1488-1506 largely repeat 1470-1480."
+ }
+]
