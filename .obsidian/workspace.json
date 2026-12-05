@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
+                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "འགྲེལ་པ།-transcluded"
+              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.7064552307129,
-    "collapsed": true
+    "width": 345.7064552307129
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -199,14 +198,19 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "4d902f5422e5b6c4",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-grelbshad/superseded-root-only/རྩ་བ། འགྲེལ་བཤད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-grelbshad/superseded-root-only/འགྲེལ་བཤད།-transcluded.md",
+    "0-INBOX/temp/TX-grelbshad/superseded-root-only/འགྲེལ་བཤད།-review-notes.md",
+    "0-INBOX/temp/TX-grelbshad/superseded-root-only",
+    "0-INBOX/temp/TX-gp-into-tika.json",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-grelpa-locate.json",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/temp/toc-tree-qc-source-grel-pa.md",
     "0-INBOX/temp/toc-tree-qc-grel-pa.md",
@@ -229,13 +233,8 @@
     "0-INBOX/temp/TOC-grel-pa/candidates",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md.tmp.20440.f3d520ba0cca",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_002.md",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md.tmp.20440.461995a1535f",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_001.md",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_007.md.tmp.20440.b7648f85ac4c",
-    "0-INBOX/temp/TOC-grel-pa/enumerations",
-    "0-INBOX/temp/TOC-grel-pa/chunk-index.tsv",
-    "0-INBOX/temp/TOC-grel-pa"
+    "0-INBOX/temp/TOC-grel-pa/enumerations"
   ]
 }
