@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded  Just TEST.md",
+                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འགྲེལ་བཤད།-transcluded  Just TEST"
+              "title": "མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised"
             }
           }
         ]
@@ -202,6 +202,7 @@
   },
   "active": "4d902f5422e5b6c4",
   "lastOpenFiles": [
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded  Just TEST.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/རྩ་བ། འགྲེལ་བཤད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/འགྲེལ་བཤད།-transcluded.md",
@@ -233,7 +234,6 @@
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_007.md.tmp.20440.ec6cc47b215c",
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_000.md",
     "0-INBOX/temp/TOC-grel-pa/candidates",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md.tmp.20440.f3d520ba0cca",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md.tmp.20440.461995a1535f",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_007.md.tmp.20440.b7648f85ac4c",
