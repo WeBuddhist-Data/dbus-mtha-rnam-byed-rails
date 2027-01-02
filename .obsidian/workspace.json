@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
+                "file": "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised"
+              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.7064552307129
+    "width": 426.6052894592285
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -200,8 +200,20 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "4d902f5422e5b6c4",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ། TOC.md",
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད། TOC.md",
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ། TOC.md",
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན། TOC.md",
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ། TOC.md",
+    "0-INBOX/Toc/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
+    "0-INBOX/Toc/འགྲེལ་བཤད། TOC Tree.md",
+    "0-INBOX/Toc/འགྲེལ་པ། TOC Tree.md",
+    "0-INBOX/Toc/མཆན་འགྲེལ། TOC Tree.md",
+    "0-INBOX/Toc/འོད་ཟེར་ཕྲེང་བ། TOC Tree.md",
+    "0-INBOX/Toc",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded  Just TEST.md",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/རྩ་བ། འགྲེལ་བཤད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
@@ -220,23 +232,11 @@
     "0-INBOX/temp/toc-tree-grel-pa.md",
     "0-INBOX/temp/toc-enumerations-grel-pa.md",
     "0-INBOX/temp/toc-candidates-grel-pa.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_003.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_004.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_001.md",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_006.md",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_003.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_005.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_002.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_006.md",
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_006.md.tmp.20440.c865722f285e",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_005.md",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_007.md",
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_007.md.tmp.20440.ec6cc47b215c",
-    "0-INBOX/temp/TOC-grel-pa/candidates/chunk_000.md",
     "0-INBOX/temp/TOC-grel-pa/candidates",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md.tmp.20440.f3d520ba0cca",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md.tmp.20440.461995a1535f",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_007.md.tmp.20440.b7648f85ac4c",
-    "0-INBOX/temp/TOC-grel-pa/enumerations"
+    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_007.md.tmp.20440.b7648f85ac4c"
   ]
 }
