@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "34ff80f39f680b3d",
+        "id": "15446a851e0d1a72",
         "type": "tabs",
         "children": [
           {
-            "id": "4d902f5422e5b6c4",
+            "id": "8efea0e87615ccf7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
+              "title": "དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།"
             }
           }
         ]
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,9 +179,19 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "d9e54119370bd854",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -202,9 +212,16 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ། TOC.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
+    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་ཚིགས་བཅད་ཕྱེད།.md",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
+    "Untitled.base",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།.md",
+    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ།.md",
+    "1-SOURCES/Text/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་འོད་ཟེར་ཕྲེང་བ། TOC.md",
     "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད། TOC.md",
-    "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ། TOC.md",
     "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན། TOC.md",
     "0-INBOX/Toc/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུ་བྱས་པ་ཞེས་བྱ་བའི་མཆན་འགྲེལ། TOC.md",
     "0-INBOX/Toc/མི་ཕམ་དགོངས་རྒྱན། TOC Tree.md",
@@ -215,7 +232,6 @@
     "0-INBOX/Toc",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་རྣམ་པར་བཤད་པ་མི་ཕམ་དགོངས་རྒྱན།/མི་ཕམ་དགོངས་རྒྱན།-transcluded Revised.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།/འགྲེལ་བཤད།-transcluded  Just TEST.md",
-    "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/རྩ་བ། འགྲེལ་བཤད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/འགྲེལ་བཤད།-transcluded.md",
     "0-INBOX/temp/TX-grelbshad/superseded-root-only/འགྲེལ་བཤད།-review-notes.md",
@@ -223,20 +239,13 @@
     "0-INBOX/temp/TX-gp-into-tika.json",
     "1-SOURCES/Commentaries/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་བཤད།.md",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
-    "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-grelpa-locate.json",
     "0-INBOX/དབུས་དང་མཐའ་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "0-INBOX/temp/toc-tree-qc-source-grel-pa.md",
-    "0-INBOX/temp/toc-tree-qc-grel-pa.md",
-    "0-INBOX/temp/toc-tree-grel-pa.md",
-    "0-INBOX/temp/toc-enumerations-grel-pa.md",
-    "0-INBOX/temp/toc-candidates-grel-pa.md",
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_006.md.tmp.20440.c865722f285e",
     "0-INBOX/temp/TOC-grel-pa/candidates/chunk_007.md.tmp.20440.ec6cc47b215c",
     "0-INBOX/temp/TOC-grel-pa/candidates",
     "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_004.md.tmp.20440.f3d520ba0cca",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md.tmp.20440.461995a1535f",
-    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_007.md.tmp.20440.b7648f85ac4c"
+    "0-INBOX/temp/TOC-grel-pa/enumerations/chunk_000.md.tmp.20440.461995a1535f"
   ]
 }
